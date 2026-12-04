@@ -1,0 +1,260 @@
+Display Type:Rental LED Screen
+This Product_type 有 3 种不同配置的产品
+{
+"Product_type": "TW31‑IR Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1515","SMD1921/2121/1515","SMD1921/2121"],
+"Pixel_Pitch": [1.953, 2.604, 3.91],
+"Module_Resolution":[128*128, 96*96, 64*64],
+"Best_Viewing_Distance (m)": [],
+"Refresh_Rate (Hz)": "≤3840 (Configurable)",
+"IP Level": "IP20",
+"Brightness (cd/m^2)": ["800‑1000","800‑1000","3000‑4500"],
+"Cabinet Size": ["1250/1000/750x250","1250/1000/750x250","1250/1000/750x250"],
+"Scanning (s)": [],
+}
+Display Type:Rental LED Screen
+This Product_type 有 3 种不同配置的产品
+{
+"Product_type": "TW31‑IRHD Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD2020","SMD2020","SMD1515"],
+"Pixel_Pitch": [3.906, 2.97, 2.604],
+"Module_Resolution":[128*32, 168*42, 192*48],
+"Best_Viewing_Distance(m)": ["4m and upwards","3m and upwards","2.6m and upwards"],
+"Refresh_Rate(Hz)": "3840Hz/7680Hz",
+"IP Level": "",
+"Brightness(cd/m^2)": ["≥800","≥800","≥800"],
+"Cabinet Size": ["500*500*85","500*500*85","500*500*85"],
+"Scanning (s)": ["1/28","1/32","1/16"],
+}
+Display Type:Rental LED Screen
+This Product_type 有 4 种不同配置的产品
+{
+"Product_type": "TW21‑IR Series",
+"Scenario": "indoor",
+"Lamp_type": ["","","",""],
+"Pixel_Pitch": [2.604, 2.976, 3.91, 4.81],
+"Module_Resolution":[96*96, 84*84, 64*64, 52*52],
+"Best_Viewing_Distance (m)": ["3‑38","3‑50","3‑60","4‑70"],
+"Refresh_Rate (Hz)": "1920Hz/3840Hz",
+"IP Level": "IP40",
+"Brightness (cd/m^2)": ["600","600","600","600"],
+"Cabinet Size": ["500x500","500x500","500x500","500x500"],
+"Scanning (s)": ["1/32","1/28","1/16","1/13"],
+}
+Display Type:Rental LED Screen
+This Product_type 有 3 种不同配置的产品
+{
+"Product_type": "TW21‑OR Series",
+"Scenario": "outdoor",
+"Lamp_type": ["","",""],
+"Pixel_Pitch": [2.976, 3.91, 4.81],
+"Module_Resolution":[84*84, 64*64, 52*52],
+"Best_Viewing_Distance (m)": ["3‑50","3‑60","4‑70"],
+"Refresh_Rate (Hz)": "1920Hz/3840Hz",
+"IP Level": "IP65",
+"Brightness (cd/m^2)": ["3500","3500","3500"],
+"Cabinet Size": ["500×500/500×1000","500×500/500×1000","500×500/500×1000"],
+"Scanning (s)": ["1/21","1/16","1/13"],
+}
+Display Type:Rental LED Screen
+This Product_type 有 5 种不同配置的产品
+{
+"Product_type": "TW31‑XR Series Indoor",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1212","SMD1515","SMD1515","SMD1515","SMD1515"],
+"Pixel_Pitch": [1.524, 1.83, 1.95, 2.5, 2.6],
+"Module_Resolution":[164*164, 136*136, 128*128, 100*100, 96*96],
+"Best_Viewing_Distance (m)": [],
+"Refresh_Rate (Hz)": "1920~7680Hz",
+"IP Level": "IP54/IP45",
+"Brightness (cd/m^2)": ["600‑900","600‑900","1500","1500","1500"],
+"Cabinet Size": ["500x500x60","500x500x60","500x500x60","500x500x60","500x500x60"],
+"Scanning (s)": ["1/41","1/34","1/32","1/25","1/16"],
+}
+Display Type:Rental LED Screen
+This Product_type 有 4 种不同配置的产品
+{
+"Product_type": "TW31‑XR Series Outdoor",
+"Scenario": "outdoor",
+"Lamp_type": ["SMD1921","SMD1921","SMD1921","SMD1921"],
+"Pixel_Pitch": [3.91, 4.81, 5.2, 6.25],
+"Module_Resolution":[64*64, 52*52, 48*48, 40*40],
+"Best_Viewing_Distance(m)": [],
+"Refresh_Rate(Hz)": "1920~7680Hz",
+"IP Level": "IP54/IP45",
+"Brightness(cd/m^2)": ["4000","4000","4000","4000"],
+"Cabinet Size": ["500x500x60","500x500x60","500x500x60","500x500x60"],
+"Scanning(s)": ["1/16","1/13","1/12","1/10"],
+}
+
+Display Type:Dedicated LED Screen
+This Product_type 有 8 种不同配置的产品
+{
+"Product_type": "TW11‑6448 Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1010","SMD1212","SMD1212","SMD1515","SMD1515","SMD2020","SMD2020","SMD2020"],
+"Pixel_Pitch": [1.25, 1.53, 1.667, 1.86, 2.0, 2.5, 3.076, 4.0],
+"Module_Resolution":[512*384, 416*384, 384*288, 344*258, 320*240, 256*192, 208*156, 160*120],
+"Best_Viewing_Distance (m)": ["1.2‑15","1.5‑20","1.5‑20","1.8‑28","2.0‑25","2.5‑30","3.0‑40","4.0‑40"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["500","500","500","500","500","500","500","500"],
+"Cabinet Size": ["640×480","640×480","640×480","640×480","640×480","640×480","640×480","640×480"],
+"Scanning (s)": ["1/64","1/52","1/48","1/43","1/40","1/32","1/26","1/20"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 8 种不同配置的产品
+{
+"Product_type": "TW11‑3216 Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1010","SMD1212","SMD1212","SMD1515","SMD1515","SMD2020","SMD2020","SMD2020"],
+"Pixel_Pitch": [1.25, 1.53, 1.667, 1.86, 2.0, 2.5, 3.076, 4.0],
+"Module_Resolution":[256*128, 208*104, 192*96, 172*86, 160*80, 128*64, 104*52, 80*40],
+"Best_Viewing_Distance (m)": ["1.2‑15","1.5‑20","1.5‑20","1.8‑28","2.0‑25","2.5‑30","3.0‑40","4.0‑40"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["500","500","500","500","500","500","500","500"],
+"Cabinet Size": ["320×160","320×160","320×160","320×160","320×160","320×160","320×160","320×160"],
+"Scanning (s)": ["1/64","1/52","1/48","1/43","1/40","1/32","1/26","1/20"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 8 种不同配置的产品
+{
+"Product_type": "TW21‑6448 Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1010","SMD1212","SMD1212","SMD1515","SMD1515","SMD2020","SMD2020","SMD2020"],
+"Pixel_Pitch": [1.25, 1.53, 1.667, 1.86, 2.0, 2.5, 3.076, 4.0],
+"Module_Resolution":[512*384, 416*312, 384*288, 344*258, 320*240, 256*192, 208*156, 160*120],
+"Best_Viewing_Distance (m)": ["1.2‑15","1.5‑20","1.5‑20","1.8‑28","2.0‑25","2.5‑30","3.0‑40","4.0‑40"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["600","600","600","600","600","600","600","600"],
+"Cabinet Size": ["640×480","640×480","640×480","640×480","640×480","640×480","640×480","640×480"],
+"Scanning (s)": ["1/64","1/52","1/48","1/43","1/40","1/32","1/26","1/20"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 8 种不同配置的产品
+{
+"Product_type": "TW21‑3216 Series",
+"Scenario": "indoor",
+"Lamp_type": ["SMD1010","SMD1212","SMD1212","SMD1515","SMD1515","SMD2020","SMD2020","SMD2020"],
+"Pixel_Pitch": [1.25, 1.53, 1.667, 1.86, 2.0, 2.5, 3.076, 4.0],
+"Module_Resolution":[256*128, 208*104, 192*96, 172*86, 160*80, 128*64, 104*52, 80*40],
+"Best_Viewing_Distance (m)": ["1.2‑15","1.5‑20","1.5‑20","1.8‑28","2.0‑25","2.5‑30","3.0‑40","4.0‑40"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["600","600","600","600","600","600","600","600"],
+"Cabinet Size": ["320×160","320×160","320×160","320×160","320×160","320×160","320×160","320×160"],
+"Scanning (s)": ["1/64","1/52","1/48","1/43","1/40","1/32","1/26","1/20"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 4 种不同配置的产品
+{
+"Product_type": "TW21‑1516 Series",
+"Scenario": "indoor",
+"Lamp_type": ["","","",""],
+"Pixel_Pitch": [1.25, 1.5625, 1.875, 2.5],
+"Module_Resolution":[240*135, 192*108, 160*90, 120*67],
+"Best_Viewing_Distance (m)": ["1.5~3","1.8~3","2~3","3~10"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["600","600","600","600"],
+"Cabinet Size": ["600×337.5","600×337.5","600×337.5","600×337.5"],
+"Scanning (s)": [],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 7 种不同配置的产品
+{
+"Product_type": "TW21‑SP Series Flexible",
+"Scenario": "indoor",
+"Lamp_type": ["","","","","","",""],
+"Pixel_Pitch": [1.25, 1.538, 1.86, 2.0, 2.5, 3.076, 4.0],
+"Module_Resolution":[256*128, 208*104, 172*86, 160*80, 128*64, 104*52, 80*40],
+"Best_Viewing_Distance (m)": ["1.25~32","1.5~32","1.8~32","2~32","2.5~32","3~32","4~32"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": ["600","600","600","600","600","600","600"],
+"Cabinet Size": ["320×160","320×160","320×160","320×160","320×160","320×160","320×160"],
+"Scanning (s)": ["1/64","1/52","1/43","1/40","1/32","1/26","1/20"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 6 种不同配置的产品
+{
+"Product_type": "TW11‑OD Series Outdoor Fixed",
+"Scenario": "outdoor",
+"Lamp_type": ["SMD1415","SMD1921","SMD1921","SMD2727","SMD3535","SMD3535"],
+"Pixel_Pitch": [2.5, 3, 4, 6.67, 6, 10],
+"Module_Resolution":[128*64, 104*52, 80*40, 64*32, 48*24, 32*16],
+"Best_Viewing_Distance (m)": ["2.5‑50","3‑50","4‑65","5‑72","6‑80","10‑100"],
+"Refresh_Rate (Hz)": "1920Hz/3840Hz",
+"IP Level": "IP65",
+"Brightness (cd/m^2)": ["4500","4500","4500","4500","5500","4500"],
+"Cabinet Size": ["960×960","960×960","960×960","960×960","960×960","960×960"],
+"Scanning (s)": ["1/16","1/16","1/10","1/8","1/6","1/2"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 7 种不同配置的产品
+{
+"Product_type": "TW21‑OD Series Outdoor Fixed",
+"Scenario": "outdoor",
+"Lamp_type": ["SMD1415","SMD1921","SMD1921","SMD2727","SMD3535","SMD3535","SMD3535"],
+"Pixel_Pitch": [2.5, 3, 4, 5, 6.67, 8, 10],
+"Module_Resolution":[128*64, 104*52, 80*40, 64*32, 48*24, 40*20, 32*16],
+"Best_Viewing_Distance (m)": ["2.5‑50","3‑50","4‑65","5‑72","6‑80","8‑90","10‑100"],
+"Refresh_Rate (Hz)": "1920Hz/3840Hz",
+"IP Level": "IP65",
+"Brightness (cd/m^2)": ["4500","4500","4500","4500","4500","4500","5500"],
+"Cabinet Size": ["960×960","960×960","960×960","960×960","960×960","960×960","960×960"],
+"Scanning (s)": ["1/16","1/16","1/10","1/8","1/6","1/5","1/2"],
+}
+Display Type:Dedicated LED Screen
+This Product_type 有 4 种不同配置的产品
+{
+"Product_type": "TW31‑HOD Series High Bright Outdoor",
+"Scenario": "outdoor",
+"Lamp_type": ["SMD2727","SMD2727","SMD2727","SMD2727"],
+"Pixel_Pitch": [5.7, 6.67, 8, 10],
+"Module_Resolution":[84*56, 72*48, 60*40, 48*32],
+"Best_Viewing_Distance(m)": [">5",">5",">5",">5"],
+"Refresh_Rate(Hz)": "≥3840HZ",
+"IP Level": "IP65",
+"Brightness(cd/m^2)": ["7500","9000","10000","10000"],
+"Cabinet Size": ["960*960*77","960*960*77","960*960*77","960*960*77"],
+"Scanning(s)": ["1/7S","1/6S","1/4S","1/2S"],
+}
+
+Display Type:COB Screen
+This Product_type 有 6 种不同配置的产品
+{
+"Product_type": "TW21‑COB Series",
+"Scenario": "indoor",
+"Lamp_type": [],
+"Pixel_Pitch": [0.625, 0.78125, 0.9375, 1.25, 1.5625, 1.875],
+"Module_Resolution":[240*270, 192*216, 160*180, 120*135, 96*108, 80*90],
+"Best_Viewing_Distance (m)": ["0.8~3","1~3","1~3","1.5~3","1.8~3","2~3.5"],
+"Refresh_Rate (Hz)": "3840Hz",
+"IP Level": "",
+"Brightness (cd/m^2)": [600, 600, 600, 600, 600, 600],
+"Cabinet Size": ["600mm (W) x337.5mm (H)","600mm (W) x337.5mm (H)","600mm (W) x337.5mm (H)","600mm (W) x337.5mm (H)","600mm (W) x337.5mm (H)","600mm (W) x337.5mm (H)"],
+"Scanning (s)": [],
+}
+Display Type:COB Screen
+This Product_type 有 4 种不同配置的产品
+{
+"Product_type": "TW31‑COB Series HDR",
+"Scenario": "indoor",
+"Lamp_type": [],
+"Pixel_Pitch": [0.78125, 0.9375, 1.25, 1.5625],
+"Module_Resolution":[192*216, 160*180, 120*135, 96*108],
+"Best_Viewing_Distance(m)": ["1~3","1~3","1.5~3","1.8~3"],
+"Refresh_Rate(Hz)": "3840Hz",
+"IP Level": "",
+"Brightness(cd/m^2)": [800,1000,1000,1000],
+"Cabinet Size": ["600mm(W)x337.5mm(H)x37.7mm(D)","600mm(W)x337.5mm(H)x37.7mm(D)","600mm(W)x337.5mm(H)x37.7mm(D)","600mm(W)x337.5mm(H)x37.7mm(D)"],
+"Scanning(s)": [],
+}
+
+
+

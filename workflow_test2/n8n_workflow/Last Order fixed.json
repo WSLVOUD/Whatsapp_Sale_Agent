@@ -1,0 +1,3761 @@
+{
+  "updatedAt": "2026-11-13T10:18:10.652Z",
+  "createdAt": "2026-08-03T05:40:47.642Z",
+  "id": "78GoyCvmyAV6zO8Q",
+  "name": "Last Order fixed",
+  "description": null,
+  "active": true,
+  "isArchived": false,
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "ai",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        18512,
+        5464
+      ],
+      "id": "86103536-8eeb-4a68-a810-38a8987d4a41",
+      "name": "接收消息",
+      "webhookId": "b9fc6721-9ee4-4937-b2c8-50930262e977"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/send",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ ($('接收消息').item.json.body.ChatID) }}"
+            },
+            {
+              "name": "text",
+              "value": "={{ $('Turing').item.json.message }}"
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        26352,
+        5440
+      ],
+      "id": "84d8f1a8-e2ae-4fea-b84c-5de89d74fe6e",
+      "name": "回复用户"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/chat_history",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "limit",
+              "value": "100"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        20752,
+        5488
+      ],
+      "id": "0b2db056-3613-4e91-9b76-79c5a0d00b57",
+      "name": "获取历史"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/info",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        21200,
+        5488
+      ],
+      "id": "93aaca37-be3b-41fd-a3c3-aaf00ade0b0b",
+      "name": "读取客户信息"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.body.type }}",
+                    "rightValue": "image",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "4c33d5f5-2e13-467a-b74b-67decd4cadfa"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "解析图片"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "7f7d59a9-7dc3-4589-bbc2-47e03bc08e02",
+                    "leftValue": "={{ $json.body.type }}",
+                    "rightValue": "chat",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "纯文本"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "e1ba075a-c607-4f07-953c-48ea7a6a8838",
+                    "leftValue": "={{ $json.body.type }}",
+                    "rightValue": "ptt",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "语音识别"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "05fdd753-2c9a-4549-9676-2ef438de9134",
+                    "leftValue": "={{ $json.body.type }}",
+                    "rightValue": "video",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "解析视频"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "747e3c33-0b97-4922-bdd4-2f20823993df",
+                    "leftValue": "={{ $json.body.type }}",
+                    "rightValue": "document",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "解析pdf"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        20304,
+        5488
+      ],
+      "id": "48ddcd13-0b52-4d43-bc45-f17b28fbfa21",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "7eb54987-6f30-44d5-af88-ff39752d509b",
+              "name": "total_input",
+              "value": "=ChatID: {{ $('接收消息').item.json.body.data.from }}\nRecorded customer info: {{ $('读取客户信息1').item.json.user_info }}\nRecorded project info: {{ $('读取客户信息1').item.json.project_info.details }} {{ $('读取客户信息1').item.json.project_info.follow_time }}\nchat_history: {{ $('获取历史1').item.json.data }}",
+              "type": "string"
+            },
+            {
+              "id": "04cdbcd4-3998-4b62-93f1-f91438e5ef15",
+              "name": "route",
+              "value": "video",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        24112,
+        5056
+      ],
+      "id": "8c0111ca-2be3-40c6-91a7-c44b1b468ca0",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/chat_history",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "limit",
+              "value": "50"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23440,
+        5056
+      ],
+      "id": "5a7f1525-048d-4a21-b4e3-6016d7a219c1",
+      "name": "获取历史1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "7eb54987-6f30-44d5-af88-ff39752d509b",
+              "name": "total_input",
+              "value": "=ChatID: {{ $('接收消息').item.json.body.ChatID }}\nRecorded customer info: {{ $('读取客户信息').item.json.user_info }}\nRecorded project info: {{ $('读取客户信息').item.json.project_info.details }} {{ $('读取客户信息').item.json.project_info.follow_time }}\nchat_history: {{ $('获取历史').item.json.data }}",
+              "type": "string"
+            },
+            {
+              "id": "d0e6f7c4-3174-455e-ba08-0595b1e1c9f6",
+              "name": "route",
+              "value": "={{ $('豆包').item.json.message }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        24112,
+        5632
+      ],
+      "id": "17b514c9-ab9a-4f3d-a4db-d2b99cb909f2",
+      "name": "Edit Fields1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/chat/media",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "url",
+              "value": "={{ ($('接收消息').item.json.body.data.media || ($('接收消息').item.json.body.media || $('接收消息').item.json.body.data.media || '') || '') }}"
+            },
+            {
+              "name": "media_type",
+              "value": "={{ $('接收消息').item.json.body.type }}"
+            },
+            {
+              "name": "context",
+              "value": "={{ $('历史上下文').item.json.data }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        22544,
+        5056
+      ],
+      "id": "0258f66e-cbb8-4711-8fc2-02c9cf2c0665",
+      "name": "解析多媒体",
+      "retryOnFail": false,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/chat/voice",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "audio_url",
+              "value": "={{ ($('接收消息').item.json.body.data.media || ($('接收消息').item.json.body.media || $('接收消息').item.json.body.data.media || '') || '') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22992,
+        5872
+      ],
+      "id": "acbbe61c-7ca4-4fd1-9556-681fe3959070",
+      "name": "语音识别"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/info",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23440,
+        5872
+      ],
+      "id": "a0c76d6e-5d88-4c86-989b-f3369f623897",
+      "name": "读取客户信息2"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/chat_history",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "limit",
+              "value": "50"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23664,
+        5872
+      ],
+      "id": "0fe087b8-29f3-486f-ae24-f13108d296d2",
+      "name": "获取历史2"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "7eb54987-6f30-44d5-af88-ff39752d509b",
+              "name": "total_input",
+              "value": "=ChatID: {{ $('接收消息').item.json.body.ChatID }}\nRecorded customer info: {{ $('读取客户信息2').item.json.user_info }}\nRecorded project info: {{ $('读取客户信息2').item.json.project_info.details }} {{ $('读取客户信息2').item.json.project_info.follow_time }}\nchat_history: {{ $('获取历史2').item.json.data }}",
+              "type": "string"
+            },
+            {
+              "id": "5e5e6df0-c39d-4564-9c4d-1758acbbb8f2",
+              "name": "route",
+              "value": "tts",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        24112,
+        5872
+      ],
+      "id": "36227446-45ac-40a5-8baf-86aa3c45bdb3",
+      "name": "Edit Fields2"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/chat_history",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "limit",
+              "value": "6"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        22096,
+        5056
+      ],
+      "id": "6a9ab141-55cc-4775-8630-dc171161dfe8",
+      "name": "历史上下文"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/chat/pdf",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "pdf_url",
+              "value": "={{ ($('接收消息').item.json.body.data.media || ($('接收消息').item.json.body.media || $('接收消息').item.json.body.data.media || '') || '') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        23216,
+        6064
+      ],
+      "id": "c8682711-a1d9-4718-a803-31700a0b3767",
+      "name": "pdf转md"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f9313175-2f22-4a22-82fa-0d49c0818e93",
+              "name": "=total_input",
+              "value": "=ChatID: {{ $('接收消息').item.json.body.data.from }}\nchat_history: {{ $('获取历史3').item.json.data }}\nCustomer send a pdf.\npdf_text: {{ $('pdf转md').item.json.text }}\n\nhint: If it's a project proposal, no need to ask for various info. Just call tool 'business_card' and reply 'our technicians will prepare a solution based on your project requirements.'\n\nProhibit outputting your thought process, reasoning steps, or internal monologue in the reply.",
+              "type": "string"
+            },
+            {
+              "id": "a528e1f0-01ce-42d4-8c4a-e91d9c84063c",
+              "name": "route",
+              "value": "docx",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        24112,
+        6064
+      ],
+      "id": "c08778eb-b28f-48b0-a364-190b958cb84c",
+      "name": "Edit Fields4"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/chat_history",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "limit",
+              "value": "6"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23664,
+        6064
+      ],
+      "id": "a71831e2-f34a-4324-b10a-d63304c9820c",
+      "name": "获取历史3"
+    },
+    {
+      "parameters": {
+        "amount": 12
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        22320,
+        5488
+      ],
+      "id": "3795f24c-d460-4833-968d-3dec33ff3876",
+      "name": "Wait1",
+      "webhookId": "04afac23-2755-41b2-a6d5-95fc0f0079b5"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "0"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "8"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        26128,
+        5440
+      ],
+      "id": "34943577-fbe7-40f1-a768-68fe16a77042",
+      "name": "解锁"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $('存储URL').item.json.record_id }}"
+            },
+            {
+              "name": "value",
+              "value": "=user: [send a {{ $('接收消息').item.json.body.type }}, which analysis as:]{{ $('解析多媒体').item.json.description }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22768,
+        5056
+      ],
+      "id": "12852f35-280a-4b81-bfb4-5bd48c41b340",
+      "name": "写入多媒体信息"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=ai: 临时存储ai消息"
+            },
+            {
+              "name": "role",
+              "value": "ai"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "msg_id",
+              "value": "={{ $json.body.data.id || '' }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        24784,
+        5440
+      ],
+      "id": "0e2ac3d4-a58e-40f4-90ed-c06feb470b0c",
+      "name": "临时存储ai消息"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $('临时存储ai消息').item.json.record_id }}"
+            },
+            {
+              "name": "value",
+              "value": "=ai: {{ $json.message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        25904,
+        5440
+      ],
+      "id": "6b81cf27-3a74-4374-8500-54ba76da082f",
+      "name": "更新ai消息"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f633be99-3571-45e9-9689-ba37e570e86a",
+              "name": "=total_input",
+              "value": "={{ $json.total_input }}",
+              "type": "string"
+            },
+            {
+              "id": "90c6e4a4-49be-4487-a03a-55ff708a2596",
+              "name": "route",
+              "value": "={{ $json.route }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        24560,
+        5440
+      ],
+      "id": "bfaf29be-ba95-4b32-a03b-9f8a08307c8a",
+      "name": "final_input"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/info",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        22992,
+        5056
+      ],
+      "id": "0b794c7c-5b39-4b37-ba6c-1dc07196da44",
+      "name": "读取客户信息1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/doubao",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "latest_msg",
+              "value": "={{ ($('接收消息').item.json.body.content || $('接收消息').item.json.body.data.body || '') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22096,
+        5488
+      ],
+      "id": "0c4aa5bd-5a08-44a1-a63e-3d8723409815",
+      "name": "豆包"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        22544,
+        5488
+      ],
+      "id": "db77987b-93b6-4a90-a8af-6b3981f3b538",
+      "name": "获取最新user消息"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $('存储URL1').item.json.record_id }}"
+            },
+            {
+              "name": "value",
+              "value": "=user: {{ $('语音识别').item.json.message }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        23216,
+        5872
+      ],
+      "id": "bf1d4609-efb8-4168-8f65-20e658ac498b",
+      "name": "写入多媒体信息1"
+    },
+    {
+      "parameters": {
+        "method": "PATCH",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "id",
+              "value": "={{ $('存储URL2').item.json.record_id }}"
+            },
+            {
+              "name": "value",
+              "value": "=user: "
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        23440,
+        6064
+      ],
+      "id": "01223b28-79e1-43fe-b2bb-434d39931e3e",
+      "name": "写入多媒体信息2"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "ea0b05b8-5185-47c0-a023-b5376b49c20b",
+              "leftValue": "={{ $('获取历史1').item.json.data }}",
+              "rightValue": "parsing in progress",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        23888,
+        5056
+      ],
+      "id": "c66dee33-3d6e-4aea-90c9-2e2b9759e2f6",
+      "name": "If3"
+    },
+    {
+      "parameters": {
+        "amount": 1
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        23216,
+        5056
+      ],
+      "id": "d8e33a2f-403f-4ec8-9dbd-fa4824334ee7",
+      "name": "Wait",
+      "webhookId": "02d5077b-d635-490a-843d-64aa1fa0b374"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "40b85f3b-8948-4135-95ce-4abe920be82d",
+              "leftValue": "={{ $('读取客户信息').item.json.ai_state }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        21424,
+        5488
+      ],
+      "id": "834e5317-4d44-4a92-8c66-cec3e2dbaa4a",
+      "name": "名片为空"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=user: [sent an image/video] parsing in progress"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22320,
+        5056
+      ],
+      "id": "07c22cac-6773-4521-a2e8-1b49d3cbbf53",
+      "name": "存储URL"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/sales",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "input",
+              "value": "={{ $('final_input').item.json.total_input }}"
+            },
+            {
+              "name": "ai_response",
+              "value": "={{ $('final_input').item.json.route }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        25456,
+        5440
+      ],
+      "id": "9694870f-f66a-4e12-8f21-780cb4941b23",
+      "name": "Turing"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/info",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        20304,
+        4912
+      ],
+      "id": "423fa300-7542-401d-894f-763b9069ffbf",
+      "name": "读取印尼客户信息"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "40b85f3b-8948-4135-95ce-4abe920be82d",
+              "leftValue": "={{ $('读取印尼客户信息').item.json.ai_state }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        20528,
+        4912
+      ],
+      "id": "c0800e68-a813-46f4-bec7-1b0581460e07",
+      "name": "名片为空1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/client/contact",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "to",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "contact",
+              "value": "8615818612762@c.us"
+            },
+            {
+              "name": "instance",
+              "value": "={{ $('接收消息').item.json.body.instance }}"
+            },
+            {
+              "name": "token",
+              "value": "={{ $('接收消息').item.json.body.token }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        20976,
+        4912
+      ],
+      "id": "aa2f10b5-40e9-40ed-b577-a4d513d10e7b",
+      "name": "发联系方式+标记"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "ea0b05b8-5185-47c0-a023-b5376b49c20b",
+              "leftValue": "={{ $('获取历史').item.json.data }}",
+              "rightValue": "parsing in progress",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        20976,
+        5488
+      ],
+      "id": "1b8d23aa-ce25-4e93-980b-8298dd866703",
+      "name": "是否有正在解析的多媒体"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/video",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "instance",
+              "value": "={{ $('接收消息').item.json.body.instance }}"
+            },
+            {
+              "name": "token",
+              "value": "={{ $('接收消息').item.json.body.token }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        23440,
+        5536
+      ],
+      "id": "388df628-c690-4bce-8d32-f4d79c1a9b33",
+      "name": "发案例视频"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b1a2c3d4-0001-4a11-9b22-00000000a001",
+              "leftValue": "={{ $('获取历史').item.json.data }}",
+              "rightValue": "reaching out to iSEMC",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            },
+            {
+              "id": "b1a2c3d4-0002-4a11-9b22-00000000a002",
+              "leftValue": "={{ $('获取历史').item.json.data }}",
+              "rightValue": "Here are the videos to show you",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        23216,
+        5632
+      ],
+      "id": "5b27e219-2272-42ab-8412-7c970536562a",
+      "name": "是否发案例视频"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/send",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ ($('接收消息').item.json.body.ChatID) }}"
+            },
+            {
+              "name": "text",
+              "value": "=Here are the videos to show you what we're all about"
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23664,
+        5536
+      ],
+      "id": "fbe88278-892f-408c-8e00-b69e86f0d0f3",
+      "name": "回复视频说明"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=ai: Here are the videos to show you what we're all about"
+            },
+            {
+              "name": "role",
+              "value": "ai"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23888,
+        5536
+      ],
+      "id": "0cc1d8d6-ee53-4780-87c8-1d30f9d6f0b7",
+      "name": "存储视频记录"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=ai: Hello! Thank you for reaching out to iSEMC\nI am {{ $('接收消息').item.json.body.name }}. How can i help your display project?"
+            },
+            {
+              "name": "role",
+              "value": "ai"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "msg_id",
+              "value": "={{ $json.body.data.id || '' }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23664,
+        5248
+      ],
+      "id": "901ea691-a03d-40d8-b9ea-43adf29a3e07",
+      "name": "存储开场白"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/send",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ ($('接收消息').item.json.body.ChatID) }}"
+            },
+            {
+              "name": "text",
+              "value": "=Hello! Thank you for reaching out to iSEMC"
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23440,
+        5248
+      ],
+      "id": "caa82354-2346-4a22-9505-ae41ba004090",
+      "name": "回复用户2"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/send",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ ($('接收消息').item.json.body.ChatID) }}"
+            },
+            {
+              "name": "text",
+              "value": "=I am {{ $('接收消息').item.json.body.name }}. May I know your name and what you're looking for in your display project?"
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23888,
+        5248
+      ],
+      "id": "39a4fc3e-6fb3-4663-9ab6-6acb8668b525",
+      "name": "回复用户3"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23216,
+        5248
+      ],
+      "id": "3e77d41c-3e6a-4c7b-b01c-ad748eed93a7",
+      "name": "上锁2"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "locker",
+              "value": "0"
+            },
+            {
+              "name": "limit",
+              "value": "8"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        24560,
+        5632
+      ],
+      "id": "d89bab1f-a1da-4795-86a8-2edab1cc7a9c",
+      "name": "解锁2"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23888,
+        5872
+      ],
+      "id": "42e91cf3-b66b-4bed-9e1e-bb45eb1fda8d",
+      "name": "上锁3"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23664,
+        5056
+      ],
+      "id": "40b383cf-6044-4dea-aaac-6166dd863df8",
+      "name": "上锁4"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        23888,
+        6064
+      ],
+      "id": "a1a89ed4-4182-4389-b1b0-acafd0fe706b",
+      "name": "上锁5"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $json.body.ChatID }}"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "chat",
+              "value": "=user: {{ ($json.body.content || $json.body.data.body || '') }}{{ (() => { const d = $json.body.data; if (!d || d.type === 'chat') return ''; const c = d.caption || (d.body && d.body !== ($json.body.content || $json.body.data.body || '') ? d.body : ''); return c ? '\\n' + c : ''; })() }}"
+            },
+            {
+              "name": "sender_name",
+              "value": "={{ $json.body.ChatID.includes('@g.us') ? (($json.body.data.pushname || $json.body.data.author || $json.body.data.from || '').replace('@c.us','').replace('@lid','')) : '' }}"
+            },
+            {
+              "name": "msg_id",
+              "value": "={{ $json.body.data.id || '' }}"
+            },
+            {
+              "name": "filename",
+              "value": "={{ $json.body.data.filename || $json.body.data.filename_original || '' }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        20528,
+        5488
+      ],
+      "id": "bdbaf329-ae91-4348-95d6-a6bfb9eb913c",
+      "name": "存储客户消息"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        22992,
+        5632
+      ],
+      "id": "065a5984-2cce-4c07-b6fe-ba03955d5d6c",
+      "name": "上锁"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "locker",
+              "value": "1"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "limit",
+              "value": "5"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        20752,
+        4912
+      ],
+      "id": "be85086b-3bce-4e99-bf4e-5ff123a66629",
+      "name": "上锁1"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/dbchat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "web",
+              "value": "isemc"
+            },
+            {
+              "name": "locker",
+              "value": "0"
+            },
+            {
+              "name": "limit",
+              "value": "8"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        21200,
+        4912
+      ],
+      "id": "652cd57e-222b-4a66-8978-3f9352c43ff9",
+      "name": "解锁1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/send",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ ($('接收消息').item.json.body.ChatID) }}"
+            },
+            {
+              "name": "text",
+              "value": "=Terima kasih telah menghubungi iSEMC Teknologi Indonesia. Pesan Anda telah masuk ke dalam sistem kami.\n\nPerwakilan dari tim kami akan segera menghubungi Anda kembali. Untuk mempercepat proses tindak lanjut, mohon sertakan nama instansi/perusahaan dan detail keperluan Anda."
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        21424,
+        4912
+      ],
+      "id": "c26923c8-fe1c-41b0-acd9-21ae360a08af",
+      "name": "回复用户1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $json.body.ChatID }}"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "chat",
+              "value": "=user: {{ ($json.body.content || $json.body.data.body || '') }}{{ (() => { const d = $json.body.data; if (!d || d.type === 'chat') return ''; const c = d.caption || (d.body && d.body !== ($json.body.content || $json.body.data.body || '') ? d.body : ''); return c ? '\\n' + c : ''; })() }}"
+            },
+            {
+              "name": "sender_name",
+              "value": "={{ $json.body.ChatID.includes('@g.us') ? (($json.body.data.pushname || $json.body.data.author || $json.body.data.from || '').replace('@c.us','').replace('@lid','')) : '' }}"
+            },
+            {
+              "name": "msg_id",
+              "value": "={{ $json.body.data.id || '' }}"
+            },
+            {
+              "name": "filename",
+              "value": "={{ $json.body.data.filename || $json.body.data.filename_original || '' }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        21872,
+        5056
+      ],
+      "id": "40f10911-a816-473a-8726-811d9795be4f",
+      "name": "存储客户消息1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=user: [sent a voice] parsing in progress"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22768,
+        5872
+      ],
+      "id": "2198f704-fbd0-4880-a600-78da57285598",
+      "name": "存储URL1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/new_chat",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "userID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "chat",
+              "value": "=user: [sent a pdf] parsing in progress"
+            },
+            {
+              "name": "role",
+              "value": "user"
+            },
+            {
+              "name": "table",
+              "value": "conversations"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        22992,
+        6064
+      ],
+      "id": "324dbaf6-d4b3-4b3b-889e-1d328e8b0591",
+      "name": "存储URL2"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:6003/agents/outbox_send",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/x-www-form-urlencoded"
+            },
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "instance",
+              "value": "={{ $('接收消息').item.json.body.instance }}"
+            },
+            {
+              "name": "to",
+              "value": "=8615818612762@c.us"
+            },
+            {
+              "name": "text",
+              "value": "=这是ai自动发送的消息，刚刚收到新的印尼客户询盘。已经告知他联系你了\n客户的WhatsApp号码是：{{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "source",
+              "value": "n8n"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        21648,
+        4912
+      ],
+      "id": "ef8439a5-24ea-49f2-aa21-d535a6533287",
+      "name": "通知Crystal"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/agents/image",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "instance",
+              "value": "={{ $('接收消息').item.json.body.instance }}"
+            },
+            {
+              "name": "token",
+              "value": "={{ $('接收消息').item.json.body.token }}"
+            },
+            {
+              "name": "name",
+              "value": "={{ $('接收消息').item.json.body.name }}"
+            }
+          ]
+        },
+        "options": {},
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-Internal-Token",
+              "value": "={{ $env.AGENT_INTERNAL_TOKEN }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        24336,
+        5632
+      ],
+      "id": "7515ffca-d9b8-4188-88f4-0829da53ecf7",
+      "name": "发名片"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "1e6a06b8-3bfa-408a-96ad-d5c2da99ca1d",
+              "leftValue": "={{ ($('接收消息').item.json.body.content || $('接收消息').item.json.body.data.body || '') }}",
+              "rightValue": "service code is",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            },
+            {
+              "id": "8b7f0f2c-6d3a-4d1e-9c5e-2a4f7b9c1d30",
+              "leftValue": "={{ $('获取历史').item.json.data }}",
+              "rightValue": "service code is",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        22992,
+        5392
+      ],
+      "id": "9c063b05-c66b-4e74-a1b2-3a9c1ed10c7e",
+      "name": "code"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/client/human",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "ChatID",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            },
+            {
+              "name": "quoted_text",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; if (q.id || q.sid) return String(q.id || q.sid).slice(0, 120); const t = (q.type && q.type !== 'chat') ? ('[' + (q.type === 'image' ? '图片' : q.type === 'video' ? '视频' : (q.type === 'ptt' || q.type === 'audio') ? '语音' : (q.filename || '文件')) + '] ' + (q.media || q.url || '')).trim() : (q.body || q.text || q.caption || ''); return typeof t === 'string' ? t.slice(0, 500) : ''; } catch (e) { return ''; } })() }}"
+            },
+            {
+              "name": "quoted_sender",
+              "value": "={{ (() => { try { const q = $('接收消息').item.json.body.data.quotedMsg; if (!q || typeof q !== 'object') return ''; const n = q.pushname || q.author || q.sender || q.from || ''; return typeof n === 'string' ? n.replace(/@c\\.us|@lid|@g\\.us/g, '').slice(0, 100) : ''; } catch (e) { return ''; } })() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        23216,
+        5440
+      ],
+      "id": "49afa918-2aab-4bbc-808e-7e677214cac1",
+      "name": "暂停ai"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b39b1810-e8e2-415d-90fc-04eb1d3fce1c",
+              "leftValue": "={{ $json.body.ChatID }}",
+              "rightValue": "62",
+              "operator": {
+                "type": "string",
+                "operation": "startsWith"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        20080,
+        5368
+      ],
+      "id": "c0ec6923-9488-4c75-ace1-c7392ece18a3",
+      "name": "判断62印尼客户"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "3ce19d52-76eb-4e5f-afef-eae20380cbfe",
+              "leftValue": "={{ $json.total_input }}",
+              "rightValue": "ai: ",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "ae82881a-db5e-492f-9cbf-9760517b651a",
+      "name": "首次多媒体静默",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        24336,
+        5440
+      ],
+      "notes": "第一条消息如果是图片/文件/语音/视频：历史里没有 'ai: '，就不调 AI，直接停"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6003/follower/first_contact",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone",
+              "value": "={{ $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient"
+            },
+            {
+              "name": "source",
+              "value": "ai"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        24112,
+        5248
+      ],
+      "id": "6d7bee4b-3774-4d0c-806c-d05eb20918b3",
+      "name": "记建联"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "38756984-04d5-4326-b217-1d135b57544f",
+              "leftValue": "={{ $('获取历史').item.json.data }}",
+              "rightValue": "ai: ",
+              "operator": {
+                "type": "string",
+                "operation": "notContains"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        22768,
+        5488
+      ],
+      "id": "6572ebca-a7ce-4096-b73c-22e25f4d7e95",
+      "name": "是否为第一句话"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "60056df7-a3cf-4d3a-be6d-be065daf303c",
+              "leftValue": "={{ $json.state }}",
+              "rightValue": "sucess",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        25680,
+        5440
+      ],
+      "id": "23ec30ec-0243-40fe-b02b-a559e61a07a1",
+      "name": "是否被暂停"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "gate-customer-msg",
+              "leftValue": "={{ ($json.body.event_type !== 'message_ack') && ($json.body.data?.fromMe !== true) }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "只处理客户消息",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        19856,
+        5368
+      ],
+      "id": "93f673ef-f28e-4d35-a79d-4d7c41b07e8c"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/claim_msg",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "msgid",
+              "value": "={{ ($('接收消息').item.json.body.data.id || $('接收消息').item.json.body.id || '') }}"
+            },
+            {
+              "name": "instance",
+              "value": "={{ ($('接收消息').item.json.body.instance || $('接收消息').item.json.body.instanceId || '') }}"
+            },
+            {
+              "name": "event_type",
+              "value": "={{ ($('接收消息').item.json.body.event_type || $('接收消息').item.json.body.type || '') }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "查重消息",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        19184,
+        5368
+      ],
+      "id": "4783eaee-1aca-4528-ac68-fd3cf0fedcaa"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "fresh-msg",
+              "leftValue": "={{ $json.fresh }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "是新消息吗",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        19632,
+        5368
+      ],
+      "id": "e65e54b9-d5ea-4c42-95dc-f656c7e2af00"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 查重接口的返回把原始 webhook 数据顶掉了，这里还原回去，\n// 否则后面的节点读不到 $json.body（会报错或判断失效）。\nconst hook = $('接收消息').item.json;\nconst claim = $json || {};\nreturn [{ json: Object.assign({}, hook, { fresh: claim.fresh === true }) }];\n"
+      },
+      "name": "还原消息",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        19408,
+        5368
+      ],
+      "id": "b465fab6-ab81-4e71-a33f-379057f7c1d3"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/durable_event",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        18736,
+        5464
+      ],
+      "id": "7c8cad74-3780-4b47-bb9e-963451bb83c6",
+      "name": "durable_shadow",
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ack-gate",
+              "leftValue": "={{ $('接收消息').item.json.body.event_type }}",
+              "rightValue": "message_ack",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "是状态回执吗",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        18960,
+        5464
+      ],
+      "id": "6c8d43db-6954-4896-a283-80508bac57e3"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://172.17.0.1:6001/db/provider_ack",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "instance",
+              "value": "={{ ($('接收消息').item.json.body.instance || $('接收消息').item.json.body.instanceId || '') }}"
+            },
+            {
+              "name": "msg_id",
+              "value": "={{ ($('接收消息').item.json.body.data && $('接收消息').item.json.body.data.id) || $('接收消息').item.json.body.id || '' }}"
+            },
+            {
+              "name": "status",
+              "value": "={{ ($('接收消息').item.json.body.data && ($('接收消息').item.json.body.data.ack || $('接收消息').item.json.body.data.status)) || $('接收消息').item.json.body.ack || $('接收消息').item.json.body.status || '' }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "name": "更新送达状态",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        19184,
+        5560
+      ],
+      "id": "b4558129-bd65-4131-8782-22c483ec3dfc",
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/can_ai",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.data?.from || $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "name": "can_ai_1",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        21648,
+        5488
+      ],
+      "id": "1b770fbe-8dd9-466d-b941-d497fb390d3d"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b3fb84ad-1f64-4ac5-ad81-9ca86f8b8035",
+              "leftValue": "={{ $json.allow }}",
+              "rightValue": "={{ true }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "if_can_ai_1",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        21872,
+        5488
+      ],
+      "id": "ce956069-fe27-4563-9f14-4d2af8ebb498"
+    },
+    {
+      "parameters": {
+        "url": "http://172.17.0.1:6001/client/can_ai",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "phone_number",
+              "value": "={{ $('接收消息').item.json.body.data?.from || $('接收消息').item.json.body.ChatID }}"
+            },
+            {
+              "name": "recipient",
+              "value": "={{ $('接收消息').item.json.body.recipient }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 5000
+        }
+      },
+      "name": "can_ai_2",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        25008,
+        5440
+      ],
+      "id": "95f888ce-04f8-4c8f-aadd-88d0ad6feed6"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "38d86a65-86e4-4177-8ea2-d703f81b93ad",
+              "leftValue": "={{ $json.allow }}",
+              "rightValue": "={{ true }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "name": "if_can_ai_2",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        25232,
+        5440
+      ],
+      "id": "72969864-7c52-4585-8d9b-3bfe27fa06f5"
+    }
+  ],
+  "connections": {
+    "接收消息": {
+      "main": [
+        [
+          {
+            "node": "durable_shadow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取历史": {
+      "main": [
+        [
+          {
+            "node": "是否有正在解析的多媒体",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "读取客户信息": {
+      "main": [
+        [
+          {
+            "node": "名片为空",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "存储客户消息1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "存储客户消息",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "存储URL1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "存储客户消息1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "存储URL2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取历史1": {
+      "main": [
+        [
+          {
+            "node": "上锁4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "首次多媒体静默",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields1": {
+      "main": [
+        [
+          {
+            "node": "首次多媒体静默",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "解析多媒体": {
+      "main": [
+        [
+          {
+            "node": "写入多媒体信息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "语音识别": {
+      "main": [
+        [
+          {
+            "node": "写入多媒体信息1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "读取客户信息2": {
+      "main": [
+        [
+          {
+            "node": "获取历史2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取历史2": {
+      "main": [
+        [
+          {
+            "node": "上锁3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields2": {
+      "main": [
+        [
+          {
+            "node": "首次多媒体静默",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "历史上下文": {
+      "main": [
+        [
+          {
+            "node": "存储URL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "pdf转md": {
+      "main": [
+        [
+          {
+            "node": "写入多媒体信息2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields4": {
+      "main": [
+        [
+          {
+            "node": "首次多媒体静默",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取历史3": {
+      "main": [
+        [
+          {
+            "node": "上锁5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait1": {
+      "main": [
+        [
+          {
+            "node": "获取最新user消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "写入多媒体信息": {
+      "main": [
+        [
+          {
+            "node": "读取客户信息1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "临时存储ai消息": {
+      "main": [
+        [
+          {
+            "node": "can_ai_2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "更新ai消息": {
+      "main": [
+        [
+          {
+            "node": "解锁",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "final_input": {
+      "main": [
+        [
+          {
+            "node": "临时存储ai消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "读取客户信息1": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "豆包": {
+      "main": [
+        [
+          {
+            "node": "Wait1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "解锁": {
+      "main": [
+        [
+          {
+            "node": "回复用户",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取最新user消息": {
+      "main": [
+        [
+          {
+            "node": "是否为第一句话",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "写入多媒体信息1": {
+      "main": [
+        [
+          {
+            "node": "读取客户信息2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "写入多媒体信息2": {
+      "main": [
+        [
+          {
+            "node": "获取历史3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If3": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "获取历史1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "名片为空": {
+      "main": [
+        [
+          {
+            "node": "can_ai_1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储URL": {
+      "main": [
+        [
+          {
+            "node": "解析多媒体",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Turing": {
+      "main": [
+        [
+          {
+            "node": "是否被暂停",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "读取印尼客户信息": {
+      "main": [
+        [
+          {
+            "node": "名片为空1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "名片为空1": {
+      "main": [
+        [
+          {
+            "node": "上锁1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "发联系方式+标记": {
+      "main": [
+        [
+          {
+            "node": "解锁1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是否有正在解析的多媒体": {
+      "main": [
+        [],
+        [
+          {
+            "node": "读取客户信息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "发案例视频": {
+      "main": [
+        [
+          {
+            "node": "回复视频说明",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储开场白": {
+      "main": [
+        [
+          {
+            "node": "回复用户3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "回复用户2": {
+      "main": [
+        [
+          {
+            "node": "存储开场白",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁2": {
+      "main": [
+        [
+          {
+            "node": "回复用户2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "回复用户3": {
+      "main": [
+        [
+          {
+            "node": "记建联",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁3": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁4": {
+      "main": [
+        [
+          {
+            "node": "If3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁5": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储客户消息": {
+      "main": [
+        [
+          {
+            "node": "获取历史",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁": {
+      "main": [
+        [
+          {
+            "node": "是否发案例视频",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是否发案例视频": {
+      "main": [
+        [
+          {
+            "node": "发案例视频",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "回复视频说明": {
+      "main": [
+        [
+          {
+            "node": "存储视频记录",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储视频记录": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "上锁1": {
+      "main": [
+        [
+          {
+            "node": "发联系方式+标记",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "解锁1": {
+      "main": [
+        [
+          {
+            "node": "回复用户1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储客户消息1": {
+      "main": [
+        [
+          {
+            "node": "历史上下文",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储URL1": {
+      "main": [
+        [
+          {
+            "node": "语音识别",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "存储URL2": {
+      "main": [
+        [
+          {
+            "node": "pdf转md",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "回复用户1": {
+      "main": [
+        [
+          {
+            "node": "通知Crystal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "发名片": {
+      "main": [
+        [
+          {
+            "node": "解锁2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code": {
+      "main": [
+        [
+          {
+            "node": "上锁2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "暂停ai",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "判断62印尼客户": {
+      "main": [
+        [
+          {
+            "node": "读取印尼客户信息",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "首次多媒体静默": {
+      "main": [
+        [
+          {
+            "node": "final_input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "记建联": {
+      "main": [
+        [
+          {
+            "node": "发名片",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是否为第一句话": {
+      "main": [
+        [
+          {
+            "node": "code",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "上锁",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是否被暂停": {
+      "main": [
+        [
+          {
+            "node": "更新ai消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "只处理客户消息": {
+      "main": [
+        [
+          {
+            "node": "判断62印尼客户",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "查重消息": {
+      "main": [
+        [
+          {
+            "node": "还原消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是新消息吗": {
+      "main": [
+        [
+          {
+            "node": "只处理客户消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "还原消息": {
+      "main": [
+        [
+          {
+            "node": "是新消息吗",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "durable_shadow": {
+      "main": [
+        [
+          {
+            "node": "是状态回执吗",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "是状态回执吗": {
+      "main": [
+        [
+          {
+            "node": "更新送达状态",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "查重消息",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "can_ai_1": {
+      "main": [
+        [
+          {
+            "node": "if_can_ai_1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "if_can_ai_1": {
+      "main": [
+        [
+          {
+            "node": "豆包",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "can_ai_2": {
+      "main": [
+        [
+          {
+            "node": "if_can_ai_2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "if_can_ai_2": {
+      "main": [
+        [
+          {
+            "node": "Turing",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "availableInMCP": false,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "staticData": null,
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "pinData": {},
+  "versionId": "77c7b2f6-8f25-497f-8148-4e5d0a8f1c93",
+  "activeVersionId": "77c7b2f6-8f25-497f-8148-4e5d0a8f1c93",
+  "versionCounter": 878,
+  "triggerCount": 1,
+  "tags": [],
+  "shared": [
+    {
+      "updatedAt": "2026-08-03T05:40:47.645Z",
+      "createdAt": "2026-08-03T05:40:47.645Z",
+      "role": "workflow:owner",
+      "workflowId": "78GoyCvmyAV6zO8Q",
+      "projectId": "SUk7bbJM0oWyb0uj",
+      "project": {
+        "updatedAt": "2026-02-02T08:11:43.408Z",
+        "createdAt": "2026-02-02T07:51:19.761Z",
+        "id": "SUk7bbJM0oWyb0uj",
+        "name": "Noah Zhang <level5dm@163.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "creatorId": "e548e4ce-3890-4ce8-86dc-0c3347742753"
+      }
+    }
+  ],
+  "versionMetadata": {
+    "name": "Version 77c7b2f6",
+    "description": ""
+  }
+}

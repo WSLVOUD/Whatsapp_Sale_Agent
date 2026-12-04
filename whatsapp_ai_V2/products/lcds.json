@@ -1,0 +1,754 @@
+[
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen",
+    "Model": "H4630LN-B",
+    "Panel": "BOE Original",
+    "Size": "46\"",
+    "Resolution": "1920*1080",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 3.5,
+    "FOB_Price": 439.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen",
+    "Model": "H4930LN-B",
+    "Panel": "BOE Original",
+    "Size": "49\"",
+    "Resolution": "1920*1080",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 3.5,
+    "FOB_Price": 482.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H5530LN-B",
+    "Panel": "BOE Original",
+    "Size": "55\"",
+    "Resolution": "1920*1080",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 3.5,
+    "FOB_Price": 490.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H5518LN-B",
+    "Panel": "BOE Original",
+    "Size": "55\"",
+    "Resolution": "1920*1080",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 1.7,
+    "FOB_Price": 541.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H5518HN-B",
+    "Panel": "BOE Original",
+    "Size": "55\"",
+    "Resolution": "3840*2160",
+    "Brightness": "700 cd/m2",
+    "Bezelmm": 1.7,
+    "FOB_Price": 807.0,
+    "Mark": "HDMI Loop +80USD\nNeed Confirm Lead Time Before Order"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H5510LN-B",
+    "Panel": "BOE Original",
+    "Size": "55\"",
+    "Resolution": "1920*1080",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 0.88,
+    "FOB_Price": 877.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H5510HN-B",
+    "Panel": "BOE Original",
+    "Size": "55\"",
+    "Resolution": "1920*1080",
+    "Brightness": "700 cd/m2",
+    "Bezelmm": 0.88,
+    "FOB_Price": 1056.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H6530LN-B",
+    "Panel": "BOE Original",
+    "Size": "65\"",
+    "Resolution": "3840*2160",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 3.5,
+    "FOB_Price": 912.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "LCD Video Wall",
+    "category":  "screen", 
+    "Model": "H7530LN-B",
+    "Panel": "BOE Original",
+    "Size": "75\"",
+    "Resolution": "3840*2160",
+    "Brightness": "500 cd/m2",
+    "Bezelmm": 3.5,
+    "FOB_Price": 3017.0,
+    "Mark": "HDMI Loop +80USD"
+  },
+  {
+    "type": "VIDEO WALL FLOOR STAND BRACKET",
+    "category":  "bracket",
+    "Model": "ST22A",
+    "Material": "Steel /Alu.",
+    "Color": "Black",
+    "Size": "46\"-55\"",
+    "FOB_Price": 350.0,
+    "VESA_Standard": "Max. 800*400mm Landscape"
+  },
+  {
+    "type": "VIDEO WALL FLOOR STAND BRACKET",
+    "category":  "bracket",
+    "Model": "FST33A",
+    "Material": "Steel /Alu.",
+    "Color": "Black",
+    "Size": "46\"-55\"",
+    "FOB_Price": "100*N",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FST33A.png",
+    "VESA_Standard": "N= No. of video wall display\nMust connect with the wall"
+  },
+  {
+    "type": "VIDEO WALL FLOOR STAND BRACKET",
+    "category":  "bracket",
+    "Model": "FST33B",
+    "Material": "Steel /Alu.",
+    "Color": "Black",
+    "Size": "46\"-55\"",
+    "FOB_Price": "90*N",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FST33B.png",
+    "VESA_Standard": "N= No. of video wall display\nMust connect with the wall"
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P43",
+    "Duration": "7/24",
+    "Size": "43\"",
+    "Resolution": "1920*1080@60hz",
+    "FOB_Price": 203.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P49",
+    "Duration": "7/24",
+    "Size": "49\"",
+    "Resolution": "1920*1080@60hz",
+    "FOB_Price": 255.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P55",
+    "Duration": "7/24",
+    "Size": "55\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 290.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P65",
+    "Duration": "7/24",
+    "Size": "65\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 480.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P75",
+    "Duration": "7/24",
+    "Size": "75\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 616.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category":  "screen",
+    "Model": "P86",
+    "Duration": "7/24",
+    "Size": "86\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 824.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category": "screen",
+    "Model": "P98",
+    "Duration": "7/24",
+    "Size": "98\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 1376.0
+  },
+  {
+    "type": "LCD Profesional Monitor",
+    "category": "screen",
+    "Model": "P110",
+    "Duration": "7/24",
+    "Size": "110\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 4503.0
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P43TM",
+    "Duration": "7/24",
+    "Size": "43\"",
+    "Resolution": "1920*1080@60hz",
+    "FOB_Price": 276.0,
+    "Mark": "Anti-glare +35USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P49TM",
+    "Duration": "7/24",
+    "Size": "49\"",
+    "Resolution": "1920*1080@60hz",
+    "FOB_Price": 338.0,
+    "Mark": "Anti-glare +50USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P55TM",
+    "Duration": "7/24",
+    "Size": "55\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 385.0,
+    "Mark": "Anti-glare +50USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P65TM",
+    "Duration": "7/24",
+    "Size": "65\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 520.0,
+    "Mark": "Anti-glare +50USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P75TM",
+    "Duration": "7/24",
+    "Size": "75\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 739.0,
+    "Mark": "Anti-glare +70USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P86TM",
+    "Duration": "7/24",
+    "Size": "86\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 859.0,
+    "Mark": "Anti-glare +70USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P98TM",
+    "Duration": "7/24",
+    "Size": "98\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 1449.0,
+    "Mark": "Anti-glare +150USD with MOQ of 20"
+  },
+  {
+    "type": "LCD Touch Monitor",
+    "category":  "screen",
+    "Model": "P110TM",
+    "Duration": "7/24",
+    "Size": "110\"",
+    "Resolution": "3840*2160@60hz",
+    "FOB_Price": 4624.0,
+    "Mark": "Anti-glare +200USD with MOQ of 20"
+  },
+  {
+    "type": "IFP Floor Stand Bracket",
+    "category": "bracket",
+    "Model": "FL101B",
+    "Size": "55\"-65\"",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FL101B.png",
+    "FOB_Price": 45.0
+  },
+  {
+    "type": "IFP Floor Stand Bracket",
+    "category": "bracket",
+    "Model": "FL102B",
+    "Size": "75\"-86\"",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FL102B.png",
+    "FOB_Price": 90.0
+  },
+  {
+    "type": "IFP Floor Stand Bracket",
+    "category": "bracket",
+    "Model": "FL201B",
+    "Size": "65\"-86\"",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FL201B.png",
+    "FOB_Price": 60.0
+  },
+  {
+    "type": "IFP Floor Stand Bracket",
+    "category": "bracket",
+    "Model": "FL202B",
+    "Size": "98\"-110\"",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FL201B.png",
+    "FOB_Price": 130.0
+  },
+  {
+    "type": "IFP Floor Stand Bracket",
+    "category": "bracket",
+    "Model": "FL301",
+    "Size": "65\"-86\"",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/FL301.png",
+    "FOB_Price": 300.0
+  },
+  {
+    "type": "DLP Video Wall",
+    "category": "screen",
+    "Model": "RGB-70",
+    "Lamp": "LED",
+    "Size": "70\"",
+    "Resolution": "1920*1080",
+    "Brightness": "1200ANSI",
+    "Bezelmm": "0.2-0.5",
+    "FOB_Price": 10000.0,
+    "Mark": "16:9, Front Service"
+  },
+  {
+    "type": "OmniPAD IFP",
+    "category": "screen",
+    "Model": "T65Omni-G4/G4C",
+    "Size": "65\"",
+    "Applicable_Area": "15-20m²",
+    "Andriod": "Andriod 14",
+    "FOB_Price": 631.0,
+    "FOB_Price(IFP+Cam+Mic)": 681.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 14  4G/32G Memory\nBluetooth, Wifi5\n Whiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\n8G+128G: +88USD/unit\n         \n\nGeneral Lead Time: 2-3 weeks    \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP",
+    "category": "screen",
+    "Model": "T75Omni-G4/G4C",
+    "Size": "75\"",
+    "Applicable_Area": "20-30m²",
+    "Andriod": "Andriod 14",
+    "FOB_Price": 741.0,
+    "FOB_Price(IFP+Cam+Mic)": 784.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 14  4G/32G Memory\nBluetooth, Wifi5\n Whiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\n8G+128G: +88USD/unit\n         \n\nGeneral Lead Time: 2-3 weeks    \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP",
+    "category": "screen",
+    "Model": "T86Omni-G4/G4C",
+    "Size": "86\"",
+    "Applicable_Area": "25-45m²",
+    "Andriod": "Andriod 14",
+    "FOB_Price": 875.0,
+    "FOB_Price(IFP+Cam+Mic)": 920.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 14  4G/32G Memory\nBluetooth, Wifi5\n Whiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\n8G+128G: +88USD/unit\n         \n\nGeneral Lead Time: 2-3 weeks    \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP",
+    "category": "screen",
+    "Model": "T98Omni-G4/G4C",
+    "Size": 98.0,
+    "Applicable_Area": "40-70m²",
+    "Andriod": "Andriod 14",
+    "FOB_Price": 1330.0,
+    "FOB_Price(IFP+Cam+Mic)": 1372.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 14  4G/32G Memory\nBluetooth, Wifi5\n Whiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\n8G+128G: +88USD/unit\n         \n\nGeneral Lead Time: 2-3 weeks    \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15 With NFC)",
+    "category": "screen",
+    "Model": "T65Omni-K4/K4C",
+    "Size": "65\"",
+    "Applicable_Area": "15-20m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 895.0,
+    "FOB_Price(IFP+Cam+Mic)": 945.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\nUpdate 16G/256G +220USD\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15 With NFC)",
+    "category": "screen",
+    "Model": "T75Omni-K4/K4C",
+    "Size": "75\"",
+    "Applicable_Area": "20-30m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1000.0,
+    "FOB_Price(IFP+Cam+Mic)": 1051.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\nUpdate 16G/256G +220USD\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15 With NFC)",
+    "category": "screen",
+    "Model": "T86Omni-K4/K4C",
+    "Size": "86\"",
+    "Applicable_Area": "25-45m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1124.0,
+    "FOB_Price(IFP+Cam+Mic)": 1175.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\nUpdate 16G/256G +220USD\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15 With NFC)",
+    "category": "screen",
+    "Model": "T98Omni-K4/K4C",
+    "Size": "98\"",
+    "Applicable_Area": "40-70m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1636.0,
+    "FOB_Price(IFP+Cam+Mic)": 1688.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 38USD/unit\nSmart Pen: 15USD/unit\nUpdate 16G/256G +220USD\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 13)",
+    "category": "screen",
+    "Model": "T105",
+    "Size": "105\"",
+    "Applicable_Area": "50-100m²",
+    "Andriod": "Andriod 13",
+    "FOB_Price": 4500.0,
+    "FOB_Price(IFP+Cam+Mic)": 4600.0,
+    "Description": "Standard Version:\n40 points Touchscreen\nAnti-glare Glass\nAndroid 13.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi\nWhiteboard Software\nWireless Conference Share System\n5120x2160@60hz Display\n48 Million Pixels built-in Camera and 8 Array Mic (Optional)\n\nAccessories:\nAirplay kit: 70USD/unit\nSmart Pen: 15USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T65Omni-N4A",
+    "Size": "65\"",
+    "Applicable_Area": "15-20m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1109.0,
+    "Description": "Standard Version:\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n64W High Quality Speaker\n3840x2160@60hz Display\nNFC Supported\nAI 48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T75Omni-N4A",
+    "Size": "75\"",
+    "Applicable_Area": "20-30m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1286.0,
+    "Description": "Standard Version:\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n64W High Quality Speaker\n3840x2160@60hz Display\nNFC Supported\nAI 48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T86Omni-N4A",
+    "Size": "86\"",
+    "Applicable_Area": "25-45m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1507.0,
+    "Description": "Standard Version:\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n64W High Quality Speaker\n3840x2160@60hz Display\nNFC Supported\nAI 48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T98Omni-N4A",
+    "Size": "98\"",
+    "Applicable_Area": "40-70m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 2220.0,
+    "Description": "Standard Version:\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n64W High Quality Speaker\n3840x2160@60hz Display\nNFC Supported\nAI 48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T110Omni-N4A",
+    "Size": "110\"",
+    "Applicable_Area": "50-100m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 5460.0,
+    "Description": "Standard Version:\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\n64W High Quality Speaker\n3840x2160@60hz Display\nNFC Supported\nAI 48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T65Omni-N4B",
+    "Size": "65\"",
+    "Applicable_Area": "15-20m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1325.0,
+    "Description": "Standard Version:\nHigh color gamut and high-precision screen\nIndependent USB WiFi module\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\nBuilt-in cinema-grade Speakers\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T75Omni-N4B",
+    "Size": "75\"",
+    "Applicable_Area": "20-30m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1521.0,
+    "Description": "Standard Version:\nHigh color gamut and high-precision screen\nIndependent USB WiFi module\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\nBuilt-in cinema-grade Speakers\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OmniPAD IFP(Andriod 15+AI Tracking Camera With NFC)",
+    "category": "screen",
+    "Model": "T86Omni-N4B",
+    "Size": "86\"",
+    "Applicable_Area": "25-45m²",
+    "Andriod": "Andriod 15",
+    "FOB_Price": 1734.0,
+    "Description": "Standard Version:\nHigh color gamut and high-precision screen\nIndependent USB WiFi module\n50 points Touchscreen\nAnti-glare Glass\nAndroid 15.0  8G/128G Memory\nHDMI Out, Type C, Bluetooth, Wifi6\nWhiteboard Software\nWireless Conference Share System\nBuilt-in cinema-grade Speakers\n3840x2160@60hz Display\nNFC Supported\n48 Million Pixels built-in Camera and 8 Array Mic\n\nAccessories:\nSmart Pen: 15USD/unit\nUpgrade to 16G/256G: 100USD/unit\nAirplay kit: 70USD/unit\n\nGeneral Lead Time: 2-3 weeks           \nMOQ: 1 units"
+  },
+  {
+    "type": "OPS",
+    "category": "others",
+    "Model": "OPS-i5-12G12",
+    "Size": "180x119x30",
+    "Description": "i5 12Gen/8g/256g\n+wifi5+bluetooth",
+    "FOB_Price": 318.0,
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/OPS.png",
+    "Mark": "Win10Pro + 18USD\nWifi6 +10USD"
+  },
+  {
+    "type": "OPS",
+    "category": "others",
+    "Model": "OPS-i7-12G12",
+    "Size": "180x119x30",
+    "Description": "i7 12Gen/16g/512g\n+wifi5+bluetooth",
+    "FOB_Price": 389.0,
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/OPS.png",
+    "Mark": "Win10Pro + 18USD\nWifi6 +10USD"
+  },
+  {
+    "type": "OPS",
+    "category": "others",
+    "Model": "OPS-i5-19G12",
+    "Size": "180x195x30",
+    "Description": "i5 12Gen/8g/256g\n+wifi5+bluetooth",
+    "FOB_Price": 407.0,
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/OPS.png",
+    "Mark": "Win10Pro + 18USD\nWifi6 +10USD\nTPM2.0+3USD"
+  },
+  {
+    "type": "OPS",
+    "category": "others",
+    "Model": "OPS-i7-19G12",
+    "Size": "180x195x30",
+    "Description": "i7 12Gen/16g/512g\n+wifi5+bluetooth",
+    "FOB_Price": 484.0,
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/OPS.png",
+    "Mark": "Win10Pro + 18USD\nWifi6 +10USD\nTPM2.0+3USD"
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Smart Podium",
+    "Model": "SMP-27S",
+    "Description": "•8GB RAM+64GB ROM provide faster operating speed larger storage.\n• 27\" large screen display with high-definition 4K image quality for clearer viewing.\n• Matched with mainstream capacitive touch module, supporting up to 20 touch points for more accurate\ntouching.",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/SMP_27S.png",
+    "FOB_Price": 1067.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Multifunctional Smart Podium",
+    "Model": "SMP-24M",
+    "Description": "• Interactive Touchscreen\n• Smart podiums often have built-in multimedia capabilities\n• Can seamlessly integrate multimedia resources into their presentations to engage students and make the\nlearning experience more vibrant\n• Write, draw, and annotate directly on the displayed content.",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/SMP-24M.png",
+    "FOB_Price": 2529.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Vertical Screen IFP",
+    "Model": "T55Omni-V",
+    "Description": "• Android 13\n• 8GB RAM+64GB ROM\n• Wi-Fi 6 ＆ BT5.3\n• Resolution: 3840×2160\nScreen ratio: 16:9\n• Brightness: 400nits(typ.) \n• Color gamut: 85%NTSC(typ.) \nHigh precision capacitive touch control\n(± 1mm touch accuracy)\n• Full lamination process\nThe screen supports 90 ° rotation,\nEquipped with 4096 level pressure-sensitive writing active pen\nReserved Type-C interfaces on the side borders for external cameras",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/T55Omni-V.png",
+    "FOB_Price": 1180.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Presentation Remote",
+    "Model": "PR-13A",
+    "Description": "Supports Type-C fast charging, long battery life, one-click \nswitching of laser indication, mouse control and wireless page turning functions, and seamless compatibility with mainstream \noffice software. T",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/PR-13A.png",
+    "FOB_Price": 25.2
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Smart Pen",
+    "Model": "SP1",
+    "Description": "Smart Pen\nSupport page flipping, etc",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/SP1.png",
+    "FOB_Price": 45.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "wireless Lavalier Microphone",
+    "Model": "WH-5A",
+    "Description": "•The display unit supports nine-split, eight-split, six-split, four-split, and full-screen display modes for any\nscreen;\n• Dual-head design, no need to choose Type-c/Lighting\n• Support 48KHz/24bit sampling rate, capture sound details, high-fidelity restoration",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/WH-5A.png",
+    "FOB_Price": 25.2
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "4k Visualizer",
+    "Model": "VS-4K",
+    "Description": "15 million pixels\nThe maximum size can shoot A3 printingORC software, can support 180 language recognitionProfessional video booth lecture instrument softwarewhiteboard function, full function annotation, text image editingTouch white 1W high-power LED fill light and brightness adjustment",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/VS-4K.png",
+    "FOB_Price": 168.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Conference wireless microphone",
+    "Model": "CW1",
+    "Description": "Built in microphone pickup range: 6-meter radius, 360 degree full range\nMicrophone frequency response: 135Hz~20KHz\nSpeaker frequency response: 135Hz~20KHz\nSpeaker volume: 120dB\nAudio interface: UTYPE-C, 3.5mm audio OUT\nWireless connection: Bluetooth wireless\nsupport: Windows、Mac OSX、Android、Linux\nProduct size: Φ 180mm × 37.4mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/CW1.png",
+    "FOB_Price": 143.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "Conference wireless microphone",
+    "Model": "CW2",
+    "Description": "Built in microphone pickup range: 9-meter radius, 360 degree full range\nMicrophone frequency response: 100Hz~20KHz\nMicrophone type: Built in 8 microphones, external 2 expansion microphones\nSpeaker frequency response: 100Hz~20KHz\nSpeaker volume: 110dB\nAudio interface: USB TYPE-C, 3.5mm audio OUT, 3.5mm cascade port\nWireless connection: Bluetooth wireless\nsupport: Windows、Mac OSX、Android、Linux\nProduct size: Φ 180mm × 37.4mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/CW2.png",
+    "FOB_Price": 215.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "AI AutoTracking PTZ Camera",
+    "Model": "HCC-FHD12",
+    "Description": "1080P60FPS \nAI humanoid tracking\nPOE power supply\n12x optical zoom\nAuto focus\nCommunication interface: USB，RS-232C，RS-485\nCommunication protocol: VISCA，PELCO-D/P\nBaud rate: 38400/9600bps\n64 preset positions\nImage flipping supports vertical flipping of images\nRemote control: Infrared wireless remote control P/T/Z\nsupport: windows、MacOS、Android 、Linux\nSize: 247 x 165 x 170mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HCC-FHD12.png",
+    "FOB_Price": 371.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "AI AutoTracking PTZ Camera",
+    "Model": "HCC-FHD20",
+    "Description": "1080P60FPS \nAI humanoid tracking\nPOE power supply\n20x optical zoom\nAuto focus\nCommunication interface: USB，RS-232C，RS-485\nCommunication protocol: VISCA，PELCO-D/P\nBaud rate: 38400/9600bps\n64 preset positions\nImage flipping supports vertical flipping of images\nRemote control: Infrared wireless remote control P/T/Z\nsupport: windows、MacOS、Android 、Linux\nSize: 247 x 165 x 170mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HCC-FHD12.png",
+    "FOB_Price": 387.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "AI AutoTracking PTZ Camera",
+    "Model": "HCC-UHD20",
+    "Description": "4k60FPS \nAI humanoid tracking\nPOE power supply\n20x optical zoom\nAuto focus\nCommunication interface: USB，RS-232C，RS-485\nCommunication protocol: VISCA，PELCO-D/P\nBaud rate: 38400/9600bps\n64 preset positions\nImage flipping supports vertical flipping of images\nRemote control: Infrared wireless remote control P/T/Z\nsupport: windows、MacOS、Android 、Linux\nSize: 247 x 165 x 170mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HCC-FHD12.png",
+    "FOB_Price": 590.0
+  },
+  {
+    "type": "IFP Accessories",
+    "category": "others",
+    "Item": "AI AutoTracking PTZ Camera",
+    "Model": "HCC-FHD30",
+    "Description": "1080P60FPS \nAI humanoid tracking\nPOE power supply\n30x optical zoom\nAuto focus\nCommunication interface: USB，RS-232C，RS-485\nCommunication protocol: VISCA，PELCO-D/P\nBaud rate: 38400/9600bps\n64 preset positions\nImage flipping supports vertical flipping of images\nRemote control: Infrared wireless remote control P/T/Z\nsupport: windows、MacOS、Android 、Linux\nSize: 247 x 165 x 170mm",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HCC-FHD12.png",
+    "FOB_Price": 438.0
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "Wireless Screen Sharing Receiver\n(Single-window)",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/WS-4.png",
+    "Model": "WS-1",
+    "FOB_Price": 170.0,
+    "Description": "1. Cross-platform wireless screen projection: support Windows, Mac OSX, Windows tablet, IOS tablet/mobile phone, Android tablet/mobile phone display content on the same screen wirelessly to any display terminal;\n2. Low-latency switching: delay <100 milliseconds: the delay from the source to the screen is less than 100 milliseconds;\n3. Low-latency image: delay <90 milliseconds: the delay from the source to the screen is less than 90 milliseconds;\n4. Low-latency mouse: The mouse delay can reach 20 milliseconds, providing a fast original mouse operation experience for screen sharing, without distracting looking down at the computer screen operation;\n5. With 1 USB 2.0 port, 1 USB 3.0 port, 1 Type-C port, 1 HDMI 2.0 port, 1 3.5mm audio port, 1 network port;\n6. Support HD video output: the output resolution can support 1920x1080, 1920x1200, 3840x2160, 4920x2160;\n7. Support extended desktop: support the wireless transmission of the computer's extended desktop to the main display to ensure the privacy of the presenter, support Win7 system and Win10 system;\n8. Support whiteboard remarks: support touch control, support whiteboard function; compatible with touch screen, compatible with most USB connected touch screens (such as infrared screen, capacitive screen) on the market, and reverse control of the computer through the touch screen;\n9. Multi-window function: the same screen can display up to 1 large screen + 6 small screens;\n10. Multi-screen preview function: it can support access and real-time preview of the screens of 64 pre-screening devices, and support the control of screen-casting, screen-down, and the operation of opening or closing the volume of the screen-casting device;\n11. Advanced wireless transmission protocol: using IEEE802.11n/ac, maximum bit rate: 1Gbps, to ensure the quality of the transmission picture;\n12. Encrypted wireless transmission: adopts symmetric AES 256bit encryption and asymmetric RSA 1024bit encryption technology to ensure the safety and confidentiality of data transmission;\n13. Automatically change the password: support the background setting to change the screen password regularly to prevent mistaken screen projection through software, mobile phones and other devices;\n14. Three levels of security settings: select different security levels to enable and disable the remote review function, Airplay connection must use a password to perform wireless projection, allow and disable Android and IOS projection, enable and disable Airplay, prohibit downgrade of firmware version, prohibit access to web pages, etc., to ensure the security of meeting content and company network;\n15. High-performance dual-frequency transmission: using 2×2 MIMO dual WIFI technology, 2 MIMO antennas are equivalent to 4 ordinary antennas, making 2.4G/5G dual-frequency transmission more stable and less interference;\n16. Synchronous stereo audio output: It has a synchronous stereo audio interface output, which can be directly connected to an audio amplification system;\n17. Support third-party central control: add a land RS232 control interface, which can trigger the switch and lift of the TV, projector, screen, projection hanger through the host wake-up and automatic sleep function, which can be actively controlled or controlled Control in a third party;\n18. Automatic sleep mode: the wireless projection host can be set to enter sleep mode at regular intervals to ensure that it saves power, and it can also automatically put the back-end display device into standby mode, which is energy-saving and environmentally friendly and can reduce part of the user's work;\n19. Support dongle screen projection: the size of a USB flash drive is convenient to carry; support USB and Type-C dual ports, compatible with ultra-thin notebooks; after pairing with the projection host, it will automatically help users to connect, which is convenient to use; dongle pull After the release, the current screen projection function is used normally, and each seminar team only needs to be equipped with one, which saves costs;\n20. Support a variety of screen projection methods: PC can use physical USB button transmitter, USB touch transmitter, HDMI touch transmitter, Type-C touch transmitter for screen projection, and support software projection, and can support encryption The dog casts a screen;\n21. Provide 3 years of free warranty and software upgrade services;"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "Wireless Screen Sharing Receiver\n(Double-window)",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/WS-4.png",
+    "Model": "WS-2",
+    "FOB_Price": 210.0,
+    "Description": "1. Cross-platform wireless screen projection: support Windows, Mac OSX, Windows tablet, IOS tablet/mobile phone, Android tablet/mobile phone display content on the same screen wirelessly to any display terminal;\n2. Low-latency switching: delay <100 milliseconds: the delay from the source to the screen is less than 100 milliseconds;\n3. Low-latency image: delay <90 milliseconds: the delay from the source to the screen is less than 90 milliseconds;\n4. Low-latency mouse: The mouse delay can reach 20 milliseconds, providing a fast original mouse operation experience for screen sharing, without distracting looking down at the computer screen operation;\n5. With 1 USB 2.0 port, 1 USB 3.0 port, 1 Type-C port, 1 HDMI 2.0 port, 1 3.5mm audio port, 1 network port;\n6. Support HD video output: the output resolution can support 1920x1080, 1920x1200, 3840x2160, 4920x2160;\n7. Support extended desktop: support the wireless transmission of the computer's extended desktop to the main display to ensure the privacy of the presenter, support Win7 system and Win10 system;\n8. Support whiteboard remarks: support touch control, support whiteboard function; compatible with touch screen, compatible with most USB connected touch screens (such as infrared screen, capacitive screen) on the market, and reverse control of the computer through the touch screen;\n9. Multi-window function: the same screen can display up to 1 large screen + 6 small screens;\n10. Multi-screen preview function: it can support access and real-time preview of the screens of 64 pre-screening devices, and support the control of screen-casting, screen-down, and the operation of opening or closing the volume of the screen-casting device;\n11. Advanced wireless transmission protocol: using IEEE802.11n/ac, maximum bit rate: 1Gbps, to ensure the quality of the transmission picture;\n12. Encrypted wireless transmission: adopts symmetric AES 256bit encryption and asymmetric RSA 1024bit encryption technology to ensure the safety and confidentiality of data transmission;\n13. Automatically change the password: support the background setting to change the screen password regularly to prevent mistaken screen projection through software, mobile phones and other devices;\n14. Three levels of security settings: select different security levels to enable and disable the remote review function, Airplay connection must use a password to perform wireless projection, allow and disable Android and IOS projection, enable and disable Airplay, prohibit downgrade of firmware version, prohibit access to web pages, etc., to ensure the security of meeting content and company network;\n15. High-performance dual-frequency transmission: using 2×2 MIMO dual WIFI technology, 2 MIMO antennas are equivalent to 4 ordinary antennas, making 2.4G/5G dual-frequency transmission more stable and less interference;\n16. Synchronous stereo audio output: It has a synchronous stereo audio interface output, which can be directly connected to an audio amplification system;\n17. Support third-party central control: add a land RS232 control interface, which can trigger the switch and lift of the TV, projector, screen, projection hanger through the host wake-up and automatic sleep function, which can be actively controlled or controlled Control in a third party;\n18. Automatic sleep mode: the wireless projection host can be set to enter sleep mode at regular intervals to ensure that it saves power, and it can also automatically put the back-end display device into standby mode, which is energy-saving and environmentally friendly and can reduce part of the user's work;\n19. Support dongle screen projection: the size of a USB flash drive is convenient to carry; support USB and Type-C dual ports, compatible with ultra-thin notebooks; after pairing with the projection host, it will automatically help users to connect, which is convenient to use; dongle pull After the release, the current screen projection function is used normally, and each seminar team only needs to be equipped with one, which saves costs;\n20. Support a variety of screen projection methods: PC can use physical USB button transmitter, USB touch transmitter, HDMI touch transmitter, Type-C touch transmitter for screen projection, and support software projection, and can support encryption The dog casts a screen;\n21. Provide 3 years of free warranty and software upgrade services;"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "Wireless Screen Sharing Receiver\n(Quad-window)",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/WS-4.png",
+    "Model": "WS-4",
+    "FOB_Price": 270.0,
+    "Description": "1. Cross-platform wireless screen projection: support Windows, Mac OSX, Windows tablet, IOS tablet/mobile phone, Android tablet/mobile phone display content on the same screen wirelessly to any display terminal;\n2. Low-latency switching: delay <100 milliseconds: the delay from the source to the screen is less than 100 milliseconds;\n3. Low-latency image: delay <90 milliseconds: the delay from the source to the screen is less than 90 milliseconds;\n4. Low-latency mouse: The mouse delay can reach 20 milliseconds, providing a fast original mouse operation experience for screen sharing, without distracting looking down at the computer screen operation;\n5. With 1 USB 2.0 port, 1 USB 3.0 port, 1 Type-C port, 1 HDMI 2.0 port, 1 3.5mm audio port, 1 network port;\n6. Support HD video output: the output resolution can support 1920x1080, 1920x1200, 3840x2160, 4920x2160;\n7. Support extended desktop: support the wireless transmission of the computer's extended desktop to the main display to ensure the privacy of the presenter, support Win7 system and Win10 system;\n8. Support whiteboard remarks: support touch control, support whiteboard function; compatible with touch screen, compatible with most USB connected touch screens (such as infrared screen, capacitive screen) on the market, and reverse control of the computer through the touch screen;\n9. Multi-window function: the same screen can display up to 1 large screen + 6 small screens;\n10. Multi-screen preview function: it can support access and real-time preview of the screens of 64 pre-screening devices, and support the control of screen-casting, screen-down, and the operation of opening or closing the volume of the screen-casting device;\n11. Advanced wireless transmission protocol: using IEEE802.11n/ac, maximum bit rate: 1Gbps, to ensure the quality of the transmission picture;\n12. Encrypted wireless transmission: adopts symmetric AES 256bit encryption and asymmetric RSA 1024bit encryption technology to ensure the safety and confidentiality of data transmission;\n13. Automatically change the password: support the background setting to change the screen password regularly to prevent mistaken screen projection through software, mobile phones and other devices;\n14. Three levels of security settings: select different security levels to enable and disable the remote review function, Airplay connection must use a password to perform wireless projection, allow and disable Android and IOS projection, enable and disable Airplay, prohibit downgrade of firmware version, prohibit access to web pages, etc., to ensure the security of meeting content and company network;\n15. High-performance dual-frequency transmission: using 2×2 MIMO dual WIFI technology, 2 MIMO antennas are equivalent to 4 ordinary antennas, making 2.4G/5G dual-frequency transmission more stable and less interference;\n16. Synchronous stereo audio output: It has a synchronous stereo audio interface output, which can be directly connected to an audio amplification system;\n17. Support third-party central control: add a land RS232 control interface, which can trigger the switch and lift of the TV, projector, screen, projection hanger through the host wake-up and automatic sleep function, which can be actively controlled or controlled Control in a third party;\n18. Automatic sleep mode: the wireless projection host can be set to enter sleep mode at regular intervals to ensure that it saves power, and it can also automatically put the back-end display device into standby mode, which is energy-saving and environmentally friendly and can reduce part of the user's work;\n19. Support dongle screen projection: the size of a USB flash drive is convenient to carry; support USB and Type-C dual ports, compatible with ultra-thin notebooks; after pairing with the projection host, it will automatically help users to connect, which is convenient to use; dongle pull After the release, the current screen projection function is used normally, and each seminar team only needs to be equipped with one, which saves costs;\n20. Support a variety of screen projection methods: PC can use physical USB button transmitter, USB touch transmitter, HDMI touch transmitter, Type-C touch transmitter for screen projection, and support software projection, and can support encryption The dog casts a screen;\n21. Provide 3 years of free warranty and software upgrade services;"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "USB Touch Transmitter",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/UT-T.png",
+    "Model": "UT-T",
+    "FOB_Price": 85.0,
+    "Description": "USB Transmitter touch button\n-Touch button, vibration feedback and LED indicator\n-Support setting during presentation"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "HDMI Touch Transmitter",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HT-TA.png",
+    "Model": "HT-TA",
+    "FOB_Price": 120.0,
+    "Description": "HDMI Transmitter, HDMI+USB in, touch button\n-Touch button, vibration feedback and LED indicator\n-Support setting during presentation\n-USB touch back supported"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "HDMI Touch Transmitter",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/HT-TB.png",
+    "Model": "HT-TB",
+    "FOB_Price": 120,
+    "Description": "HDMI Transmitter, HDMI+USB in, touch button\n-Touch button, vibration feedback and LED indicator\n-Support setting during presentation\n-USB touch back supported"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "Type-C Touch Transmitter",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/CT-TA.png",
+    "Model": "CT-TA",
+    "FOB_Price": 120.0,
+    "Description": "Type C Transmitter, USB type-C in, touch button\n-Touch button, vibration feedback and LED indicator\n-Support setting during presentation\n-USB touch back supported"
+  },
+  {
+    "type": "Wireless Screen Sharing System",
+    "category": "others",
+    "Item": "Type-C Touch Transmitter",
+    "Picture": "/home/ubuntu/whatsapp_ai_V2/imgs/CT-TB.png",
+    "Model": "CT-TB",
+    "FOB_Price": 120,
+    "Description": "Type C Transmitter, USB type-C in, touch button\n-Touch button, vibration feedback and LED indicator\n-Support setting during presentation\n-USB touch back supported"
+  }
+]

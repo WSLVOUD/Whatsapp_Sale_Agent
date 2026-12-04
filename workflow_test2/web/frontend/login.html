@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>销售客服系统 - 登录</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="bg-decoration bg-circle-1"></div>
+  <div class="bg-decoration bg-circle-2"></div>
+
+  <div class="login-container">
+    <div class="login-header">
+      <div class="login-icon">📋</div>
+      <h1>销售客服系统</h1>
+      <p>请登录以访问您的工作台</p>
+    </div>
+
+    <form id="loginForm" autocomplete="off">
+      <div class="form-group">
+        <label for="username">用户名</label>
+        <div class="input-wrapper">
+          <span class="input-icon">👤</span>
+          <input type="text" id="username" placeholder="请输入用户名" required autofocus>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">密码</label>
+        <div class="input-wrapper">
+          <span class="input-icon">🔒</span>
+          <input type="password" id="password" placeholder="请输入密码" required>
+        </div>
+        <div class="error-msg" id="errorMsg">
+          <span>⚠️</span> <span id="errorText"></span>
+        </div>
+      </div>
+
+      <button type="submit" class="login-btn" id="loginBtn">
+        <span class="spinner"></span>
+        <span class="btn-text">登 录</span>
+      </button>
+    </form>
+
+    <button type="button" class="link-btn" id="showChangePwdBtn">🔒 修改密码</button>
+
+    <!-- 修改密码面板 -->
+    <div id="changePwdPanel" style="display:none;">
+      <div class="form-group">
+        <label for="cpUsername">用户名</label>
+        <div class="input-wrapper">
+          <span class="input-icon">👤</span>
+          <input type="text" id="cpUsername" placeholder="请输入用户名" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="cpOldPwd">旧密码</label>
+        <div class="input-wrapper">
+          <span class="input-icon">🔒</span>
+          <input type="password" id="cpOldPwd" placeholder="请输入旧密码" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="cpNewPwd">新密码</label>
+        <div class="input-wrapper">
+          <span class="input-icon">🔑</span>
+          <input type="password" id="cpNewPwd" placeholder="请输入新密码（至少4位）" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="cpConfirmPwd">确认新密码</label>
+        <div class="input-wrapper">
+          <span class="input-icon">🔑</span>
+          <input type="password" id="cpConfirmPwd" placeholder="请再次输入新密码" required>
+        </div>
+        <div class="error-msg" id="cpErrorMsg">
+          <span>⚠️</span> <span id="cpErrorText"></span>
+        </div>
+      </div>
+
+      <button type="button" class="login-btn" id="cpSubmitBtn">
+        <span class="spinner"></span>
+        <span class="btn-text">确认修改</span>
+      </button>
+      <button type="button" class="link-btn" id="cpCancelBtn">← 返回登录</button>
+    </div>
+  </div>
+
+  <script src="js/api-client.js"></script>
+  <script>
+    // 登录接口与前端由同一个后端提供
+    var API_BASE = window.location.origin;
+
+    // 已登录用户直接跳转到主页
+    (function () {
+      const authRaw = localStorage.getItem('auth_token');
+      let authData = null;
+      try { authData = JSON.parse(authRaw); } catch (e) { authData = null; }
+      if (authData && authData.user && authData.expires > Date.now()) {
+        window.location.href = '/index.html?user=' + encodeURIComponent(authData.user);
+      }
+    })();
+
+    const form = document.getElementById('loginForm');
+    const loginBtn = document.getElementById('loginBtn');
+    const errorMsg = document.getElementById('errorMsg');
+    const errorText = document.getElementById('errorText');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value.trim();
+
+      if (!username || !password) {
+        showError('请输入用户名和密码');
+        return;
+      }
+
+      loginBtn.classList.add('loading');
+      loginBtn.disabled = true;
+      errorMsg.classList.remove('show');
+
+      try {
+        const formData = new URLSearchParams();
+        formData.append('username', username);
+        formData.append('password', password);
+
+        const response = await apiFetch(API_BASE + '/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: formData.toString()
+        });
+
+        // 403 = IP 不在白名单，登录接口已放行，后续 API 调用才会被拦截
+        if (response.status === 403) {
+          const errData = await response.json();
+          showError(errData.detail || '您的IP不在允许范围内，无法访问后端服务');
+          loginBtn.classList.remove('loading');
+          loginBtn.disabled = false;
+          return;
+        }
+
+        const data = await response.json();
+
+        if (data.success) {
+          // 存储后端签发的 token 到 localStorage
+          const authData = {
+            token: data.token,
+            user: data.user,
+            email_user: data.email_user || '',
+            instance_id: data.instance_id || '',
+            is_admin: data.is_admin || false,
+            accounts: data.accounts || [],
+            expires: Date.now() + 8 * 60 * 60 * 1000
+          };
+          localStorage.setItem('auth_token', JSON.stringify(authData));
+          window.location.href = data.redirect;
+        } else {
+          showError(data.message || '用户名或密码错误');
+        }
+      } catch (err) {
+        showError('登录失败，请检查网络连接');
+      } finally {
+        loginBtn.classList.remove('loading');
+        loginBtn.disabled = false;
+      }
+    });
+
+    function showError(msg) {
+      errorText.textContent = msg;
+      errorMsg.classList.add('show');
+    }
+
+    // 回车键提交
+    document.getElementById('password').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        form.dispatchEvent(new Event('submit'));
+      }
+    });
+
+    // ===== 修改密码 =====
+    const loginFormEl = document.getElementById('loginForm');
+    const changePwdPanel = document.getElementById('changePwdPanel');
+    const showChangePwdBtn = document.getElementById('showChangePwdBtn');
+    const cpSubmitBtn = document.getElementById('cpSubmitBtn');
+
+    // 已登录用户自动预填用户名
+    try {
+      const authData = JSON.parse(localStorage.getItem('auth_token') || '{}');
+      if (authData && authData.user) {
+        document.getElementById('cpUsername').value = authData.user;
+      }
+    } catch (e) {}
+
+    // 打开修改密码面板
+    showChangePwdBtn.addEventListener('click', () => {
+      loginFormEl.style.display = 'none';
+      showChangePwdBtn.style.display = 'none';
+      changePwdPanel.style.display = 'block';
+      document.getElementById('cpOldPwd').focus();
+    });
+
+    // 返回登录
+    document.getElementById('cpCancelBtn').addEventListener('click', () => {
+      changePwdPanel.style.display = 'none';
+      loginFormEl.style.display = 'block';
+      showChangePwdBtn.style.display = 'block';
+    });
+
+    function showCpError(msg) {
+      document.getElementById('cpErrorText').textContent = msg;
+      document.getElementById('cpErrorMsg').classList.add('show');
+    }
+
+    // 提交修改密码
+    cpSubmitBtn.addEventListener('click', async () => {
+      const username = document.getElementById('cpUsername').value.trim();
+      const oldPwd = document.getElementById('cpOldPwd').value;
+      const newPwd = document.getElementById('cpNewPwd').value;
+      const confirmPwd = document.getElementById('cpConfirmPwd').value;
+
+      document.getElementById('cpErrorMsg').classList.remove('show');
+
+      if (!username || !oldPwd || !newPwd || !confirmPwd) {
+        showCpError('请填写所有字段');
+        return;
+      }
+      if (newPwd !== confirmPwd) {
+        showCpError('两次输入的新密码不一致');
+        return;
+      }
+      if (newPwd.length < 4) {
+        showCpError('新密码太短，至少4位');
+        return;
+      }
+
+      cpSubmitBtn.classList.add('loading');
+      cpSubmitBtn.disabled = true;
+
+      try {
+        const formData = new URLSearchParams();
+        formData.append('username', username);
+        formData.append('old_password', oldPwd);
+        formData.append('new_password', newPwd);
+
+        const response = await apiFetch(API_BASE + '/change_password', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: formData.toString()
+        });
+        const data = await response.json();
+
+        if (data.success) {
+          alert('✅ ' + data.message);
+          // 修改成功后回到登录表单
+          changePwdPanel.style.display = 'none';
+          loginFormEl.style.display = 'block';
+          showChangePwdBtn.style.display = 'block';
+          document.getElementById('password').value = '';
+          document.getElementById('username').focus();
+        } else {
+          showCpError(data.message || '修改失败');
+        }
+      } catch (err) {
+        showCpError('修改失败，请检查网络连接');
+      } finally {
+        cpSubmitBtn.classList.remove('loading');
+        cpSubmitBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

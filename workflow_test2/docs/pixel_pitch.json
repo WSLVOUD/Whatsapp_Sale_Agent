@@ -1,0 +1,218 @@
+[
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "1.25mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "1.53mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "1.667mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "1.86mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "2.0mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "2.5mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "3.076mm"
+  },
+  {
+    "LED": "indoor_fixed_TW11",
+    "Pixel Pitch": "4.0mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "1.25mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "1.53mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "1.86mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "2.0mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "2.5mm"
+  },
+  {
+    "LED": "indoor_fixed_TW21",
+    "Pixel Pitch": "3.076mm"
+  },
+  {
+    "LED": "indoor_fixed_TW31",
+    "Pixel Pitch": "0.78mm"
+  },
+  {
+    "LED": "indoor_fixed_TW31",
+    "Pixel Pitch": "0.9375mm"
+  },
+  {
+    "LED": "indoor_fixed_TW31",
+    "Pixel Pitch": "1.25mm"
+  },
+  {
+    "LED": "indoor_fixed_TW31",
+    "Pixel Pitch": "1.5625mm"
+  },
+  {
+    "LED": "indoor_rental_TW11",
+    "Pixel Pitch": "1.95mm"
+  },
+  {
+    "LED": "indoor_rental_TW11",
+    "Pixel Pitch": "2.6mm"
+  },
+  {
+    "LED": "indoor_rental_TW11",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "indoor_rental_TW11",
+    "Pixel Pitch": "3.91mm"
+  },
+  {
+    "LED": "indoor_rental_TW11",
+    "Pixel Pitch": "4.81mm"
+  },
+  {
+    "LED": "indoor_rental_TW21",
+    "Pixel Pitch": "2.6mm"
+  },
+  {
+    "LED": "indoor_rental_TW21",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "indoor_rental_TW21",
+    "Pixel Pitch": "3.91mm"
+  },
+  {
+    "LED": "indoor_rental_TW31",
+    "Pixel Pitch": "2.6mm"
+  },
+  {
+    "LED": "indoor_rental_TW31",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "indoor_rental_TW31",
+    "Pixel Pitch": "3.91mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "2.5mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "3.076mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "4mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "5mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "6.67mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "8mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW11",
+    "Pixel Pitch": "10mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "2.5mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "3.076mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "4mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "5mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "6.67mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "8mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW21",
+    "Pixel Pitch": "10mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW31",
+    "Pixel Pitch": "P5.7mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW31",
+    "Pixel Pitch": "P6.67mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW31",
+    "Pixel Pitch": "P8mm"
+  },
+  {
+    "LED": "outdoor_fixed_TW31",
+    "Pixel Pitch": "P10mm"
+  },
+  {
+    "LED": "outdoor_rental_TW11",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "outdoor_rental_TW11",
+    "Pixel Pitch": "3.91mm"
+  },
+  {
+    "LED": "outdoor_rental_TW11",
+    "Pixel Pitch": "4.81mm"
+  },
+  {
+    "LED": "outdoor_rental_TW21",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "outdoor_rental_TW21",
+    "Pixel Pitch": "3.91mm"
+  },
+  {
+    "LED": "outdoor_rental_TW31",
+    "Pixel Pitch": "2.976mm"
+  },
+  {
+    "LED": "outdoor_rental_TW31",
+    "Pixel Pitch": "3.91mm"
+  }
+]

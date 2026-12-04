@@ -1,0 +1,26 @@
+"""Phase 29：Runtime 端口协议（Domain 侧依赖抽象，不依赖实现）。"""
+from __future__ import annotations
+
+from typing import Any, Protocol
+
+
+class StatePortProtocol(Protocol):
+    async def get_customer_state(self, phone: str, recipient: str = "") -> dict: ...
+    async def get_followup_state(self, phone: str, recipient=None): ...
+    async def get_agent_context(self, phone: str, recipient: str = "") -> dict: ...
+
+
+class ModelPortProtocol(Protocol):
+    async def run(self, starting_agent: Any, input: Any, **kwargs: Any) -> Any: ...
+
+
+class ToolPortProtocol(Protocol):
+    def get(self, name: str) -> Any: ...
+    def names(self) -> list[str]: ...
+
+
+class ReliabilityPortProtocol(Protocol):
+    async def begin_run(self, phone: str, recipient: str,
+                        trigger_hint: str = "") -> Any: ...
+    async def finish_run(self, key: Any, success: bool,
+                         reason: str = "", token: Any = None) -> Any: ...

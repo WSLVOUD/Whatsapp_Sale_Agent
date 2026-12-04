@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "source": "docs/warmth0.txt",
+    "source_md5": "cabdb026645593858323e165b3d4cf79",
+    "sections": 20,
+    "total_chars_raw": 26796,
+    "total_chars_stripped": 26796,
+    "generated_by": "tools/split_skills.py",
+    "enabled_pre_deal": [
+      "comparing",
+      "comparing_multiple",
+      "budget_short",
+      "price_dissatisfied",
+      "silent",
+      "urgent_price"
+    ]
+  },
+  "types": {
+    "negotiating": {
+      "file": "01_negotiating.md",
+      "name": "正在商量的客户",
+      "order": 1,
+      "chars": 849,
+      "enabled_pre_deal": false
+    },
+    "silent": {
+      "file": "02_silent.md",
+      "name": "毫无回应的客户",
+      "order": 2,
+      "chars": 1042,
+      "enabled_pre_deal": true
+    },
+    "price_dissatisfied": {
+      "file": "03_price_dissatisfied.md",
+      "name": "对价格不满的客户",
+      "order": 3,
+      "chars": 1331,
+      "enabled_pre_deal": true
+    },
+    "considering": {
+      "file": "04_considering.md",
+      "name": "正在考虑的客户",
+      "order": 4,
+      "chars": 1448,
+      "enabled_pre_deal": false
+    },
+    "comparing_multiple": {
+      "file": "05_comparing_multiple.md",
+      "name": "要对比多个商家的客户",
+      "order": 5,
+      "chars": 1579,
+      "enabled_pre_deal": true
+    },
+    "comparing": {
+      "file": "06_comparing.md",
+      "name": "多方比价的客户",
+      "order": 6,
+      "chars": 1708,
+      "enabled_pre_deal": true
+    },
+    "high_end": {
+      "file": "07_high_end.md",
+      "name": "高端客户",
+      "order": 7,
+      "chars": 891,
+      "enabled_pre_deal": false
+    },
+    "acquaintance": {
+      "file": "08_acquaintance.md",
+      "name": "熟人客户",
+      "order": 8,
+      "chars": 1024,
+      "enabled_pre_deal": false
+    },
+    "urgent_price": {
+      "file": "09_urgent_price.md",
+      "name": "急于问价格的客户",
+      "order": 9,
+      "chars": 1792,
+      "enabled_pre_deal": true
+    },
+    "bargaining": {
+      "file": "10_bargaining.md",
+      "name": "一直砍价的客户",
+      "order": 10,
+      "chars": 1946,
+      "enabled_pre_deal": false
+    },
+    "budget_short": {
+      "file": "11_budget_short.md",
+      "name": "预算不足的客户",
+      "order": 11,
+      "chars": 1074,
+      "enabled_pre_deal": true
+    },
+    "no_trust": {
+      "file": "12_no_trust.md",
+      "name": "建立不起信任的客户",
+      "order": 12,
+      "chars": 1214,
+      "enabled_pre_deal": false
+    },
+    "late_payment": {
+      "file": "13_late_payment.md",
+      "name": "成交后拖款的客户",
+      "order": 13,
+      "chars": 1979,
+      "enabled_pre_deal": false
+    },
+    "grab_order": {
+      "file": "14_grab_order.md",
+      "name": "抢单秘诀",
+      "order": 14,
+      "chars": 3174,
+      "enabled_pre_deal": false
+    },
+    "burned_before": {
+      "file": "15_burned_before.md",
+      "name": "被坑过不敢买的客户",
+      "order": 15,
+      "chars": 944,
+      "enabled_pre_deal": false
+    },
+    "ice_break": {
+      "file": "16_ice_break.md",
+      "name": "破冰秘诀",
+      "order": 16,
+      "chars": 916,
+      "enabled_pre_deal": false
+    },
+    "close_push": {
+      "file": "17_close_push.md",
+      "name": "逼单秘诀",
+      "order": 17,
+      "chars": 1667,
+      "enabled_pre_deal": false
+    },
+    "referred_elsewhere": {
+      "file": "18_referred_elsewhere.md",
+      "name": "被介绍去别家的客户",
+      "order": 18,
+      "chars": 1934,
+      "enabled_pre_deal": false
+    },
+    "upsell": {
+      "file": "19_upsell.md",
+      "name": "品类拓展",
+      "order": 19,
+      "chars": 194,
+      "enabled_pre_deal": false
+    },
+    "referral": {
+      "file": "20_referral.md",
+      "name": "裂变转介绍",
+      "order": 20,
+      "chars": 90,
+      "enabled_pre_deal": false
+    }
+  }
+}

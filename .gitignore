@@ -1,0 +1,97 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+.env.local
+secrets*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pytest_cache/
+venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+coverage-report/
+
+# Logs
+*.log
+
+# Misc
+*.tmp
+*.swp
+# 本地临时脚本，不入库
+/play.py
+.deploy_tmp/
+dsh_ct.sh
+prod_ssh_known_hosts.txt
+
+# Ignore local settings
+local.settings.json
+
+# Local user/runtime data
+**/users.json
+**/email_counter.json
+*.tsbuildinfo
+
+# Local-only operational artifacts
+.ssh/
+backups/
+deploy/*.zip
+server_code_hashes.txt
+# 部署用私钥/计划文档绝不入库
+deploy/dsh_server_key
+deploy/*key*
+防止ai误接入情况.md
+
+# Keep .gitignore tracked
+!/.gitignore
+
+# 生产 n8n 导出（含生产配置，不入库）
+n8n_workflow/prod_export/
+
+
+docs/refactor/phase34/checkpoints/
+
+workflow_test2/logs/
+
+.tmp_chrome*/
+# ---- excluded for this push: large media + local runtime artifacts ----
+brochure_upload/
+LCD_Brochure/
+LED_Brochure/
+ifp_pdf_upload/
+videos/
+exports/
+.srv/
+_tools/
+frontend/dist/

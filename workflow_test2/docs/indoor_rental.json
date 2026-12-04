@@ -1,0 +1,159 @@
+[
+  {
+    "model": "TW11-IR-P1.95(GOB)",
+    "Pixel Pitch": "1.95mm",
+    "Resolution (pixels/m2)": 262144.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "128*128",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "256*256",
+    "Brightness": 600.0,
+    "Refresh Rate": "3840Hz",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 861.24,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 770.81
+
+  },
+  {
+    "model": "TW11-IR-P2.6",
+    "Pixel Pitch": "2.6mm",
+    "Resolution (pixels/m2)": 147456.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "96*96",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "192*192",
+    "Brightness": 600.0,
+    "Refresh Rate": "3840Hz",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 609.37,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 560.2
+
+  },
+  {
+    "model": "TW11-IR-P2.9",
+    "Pixel Pitch": "2.976mm",
+    "Resolution (pixels/m2)": 112896.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "84*84",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "168*168",
+    "Brightness": 600.0,
+    "Refresh Rate": "3840Hz",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 549.52,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 508.11
+
+  },
+  {
+    "model": "TW11-IR-P3.9",
+    "Pixel Pitch": "3.91mm",
+    "Resolution (pixels/m2)": 65536.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "64*64",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "128*128",
+    "Brightness": 600.0,
+    "Refresh Rate": "3840Hz",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 476.24,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 447.77
+
+  },
+  {
+    "model": "TW11-IR-P4.8",
+    "Pixel Pitch": "4.81mm",
+    "Resolution (pixels/m2)": 43264.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "52*52",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "104*104",
+    "Brightness": 600.0,
+    "Refresh Rate": "3840Hz",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 470.09,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 440.0
+
+  },
+  {
+    "model": "TW21-IRHD-P2.6H",
+    "Pixel Pitch": "2.6mm",
+    "Resolution (pixels/m2)": 147456.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "96*96",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "192*192",
+    "Scaning": "32s",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 697.37,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 646.09
+
+  },
+  {
+    "model": "TW21-IRHD-P2.9H",
+    "Pixel Pitch": "2.976mm",
+    "Resolution (pixels/m2)": 112896.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "84*84",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "168*168",
+    "Scaning": "28S",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 640.43,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 599.02
+
+  },
+  {
+    "model": "TW21-IRHD-P3.9H",
+    "Pixel Pitch": "3.91mm",
+    "Resolution (pixels/m2)": 65536.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "64*64",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "128*128",
+    "Scaning": "13s",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 568.45,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 539.98
+
+  },
+  {
+    "model": "TW31-IRHD-P2.6",
+    "Pixel Pitch": "2.6mm",
+    "Resolution (pixels/m2)": 147456.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "96*96",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "192*192",
+    "Scaning": "32s",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 859.14,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 809.96
+  },
+  {
+    "model": "TW31-IRHD-P2.9",
+    "Pixel Pitch": "2.976mm",
+    "Resolution (pixels/m2)": 112896.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "84*84",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "168*168",
+    "Scaning": "28S",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 802.2,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 760.78
+  },
+  {
+    "model": "TW31-IRHD-P3.9",
+    "Pixel Pitch": "3.91mm",
+    "Resolution (pixels/m2)": 43264.0,
+    "Module Size": "250mm*250mm",
+    "Module Resolution": "52*52",
+    "Cabinets Size": "500mm*500mm",
+    "Cabinet Resolution": "104*104",
+    "Scaning": "13s",
+    "Refresh Rate": "3840Hz",
+    "Brightness": "600-800",
+    "FOB USD/sqm (Kinglight TW21) (Die-casting)": 730.21,
+    "FOB USD/sqm (Standard TW11) (Die-casting)": 701.74
+  }
+]

@@ -1,0 +1,15 @@
+.filterBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.label {
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+.input {
+  width: 150px;
+}

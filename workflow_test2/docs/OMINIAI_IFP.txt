@@ -1,0 +1,48 @@
+# OMNIAI Product Summary
+
+## 1. Omnidirectional Conference Microphones
+
+1. **CM2 Wireless Omnidirectional Conference Microphone**
+Built‑in 8‑array AI omnidirectional digital microphones, supports 2 external expansion microphones. 9‑meter pickup radius with 360° omnidirectional sound pickup. Equipped with DSP processor, intelligent noise reduction, echo cancellation and dual‑talk optimization. Built‑in 8000mAh battery for over 24‑hour continuous calls. Connection options: USB, Bluetooth 5.0 and wireless. Integrated high‑power high‑fidelity speaker. Compatible with Windows, MacOS, Chrome OS and Linux. Accessories: 1.8m Type‑C data cable, user manual, wireless receiver, two pieces of 3m 3.5mm audio cable.
+2. **CM1 Wireless Omnidirectional Conference Microphone**
+4‑array AI omnidirectional digital microphones, expandable with 2 external microphones. 6‑meter pickup radius, 360° sound pickup. Adopts DSP digital noise reduction, echo cancellation and dual‑talk optimization. 8000mAh lithium‑ion battery for 24‑hour non‑stop calls. Supports USB, Bluetooth 5.0 and wireless connection. Built‑in high‑power Hi‑Fi speaker. Works with Windows, MacOS, Chrome OS and Linux. Accessories: 1.8m Type‑C data cable, user manual, wireless receiver.
+
+## 2. Wireless Lavalier Microphone
+
+**LM‑A Wireless Lavalier Microphone**
+Designed for mobile content creation, live streaming, conferences and video shooting. Transmitter weighs only 9g. Comes with charging and storage case providing up to 30‑hour total battery life. 48KHz/24bit sampling rate, AI‑algorithm noise reduction. 2.4GHz wireless transmission. Transmission distance: over 100 meters line‑of‑sight, over 30 meters with obstacles. Latency ≤25ms. Receiver plugs directly into mobile devices and charges the phone simultaneously. Supports two‑way monitoring. Dual‑head design compatible with Type‑C and Lightning ports.
+
+## 3. AI Auto‑Tracking PTZ Cameras
+
+1. **PTZ‑F Series (PTZ‑F12 / F20 / F30)**
+1080P@60fps video output, SONY CMOS image sensor. AI human‑body auto‑tracking. 12x / 20x / 30x optical zoom respectively, 8x digital zoom. Interfaces: USB3.0, HDMI, SDI, RJ45. PoE and NDI|HX2 supported. Controlled via RS232 / RS485. Up to 255 preset positions. 3.5mm audio input & output. Video encoding: H.264 / H.265 / MJPG.
+2. **PTZ‑U20 AI Auto‑Tracking PTZ Camera**
+SONY 1/1.8" CMOS sensor, 8.42‑megapixel effective pixels. 20x optical zoom, 16x digital zoom. Supports 4K@60fps HDMI output. Interfaces: USB2.0, HDMI 2.0, 3G‑SDI, RJ45, RS232, RS485, 3.5mm audio I/O. PoE power supply. Max 255 preset positions. Supports FULL NDI, NDI|HX2, SRT, RTSP, RTMP, ONVIF and other network protocols. Video codecs: H.264, H.265, MJPG.
+
+## 4. Wireless Screen Sharing Device
+
+**WS Series (WS S1 / WS S2 / WS S4)**
+
+- WS S1: 1 viewer at one time, max output 1080P 60Hz, one base plus one HDMI dongle
+- WS S2: 2 Full‑HD viewers simultaneously, max output 4K 60Hz, one base plus two HDMI dongles
+- WS S4: 4 Full‑HD viewers simultaneously, max output 4K 60Hz, one base plus four HDMI dongles
+Supports Windows / Mac client, Android App mirroring, iOS AirPlay mirroring. Maximum 14 connected devices. Thumbnail multi‑user preview. Cloud centralized management. Available in HDMI, USB and Type‑C transmitter versions with touch button, vibration feedback and LED indicator.
+
+## 5. Presentation Remote
+
+**PR‑3A Presentation Remote**
+Flagship presentation clicker with dual‑laser system (digital laser + physical laser). Plug‑and‑play, supports USB‑A and Type‑C receivers. Functions include spotlight highlighting, magnifier, on‑screen annotation, PPT page turning, speech timer reminder. Compatible with PowerPoint, Keynote, PDF, WPS, Prezi, Google Slides. 2.4GHz RF wireless transmission. Remote control distance 30m, laser distance >200m. Type‑C rechargeable lithium battery.
+
+## 6. Interactive Flat Panels (IFP)
+1. **Omni T3 / T3C Series (65"‑98")**
+4mm 7H tempered anti‑explosion glass. Intelligent ambient light sensor. Magnetic pen slots on front. Optional 48MP 4K camera and 8‑array microphones with AI face recognition & sound source localization. Infrared multi‑point touch: 20‑point touch on Android, 40‑point touch on PC. Touch accuracy ±1mm, response time <8ms. Dual 20W front‑facing speakers. Built‑in whiteboard software with QR‑code sharing. Supports wireless projection and remote conference. Resolution 3840×2160 4K@60fps. Android system, multiple HDMI, USB, Type‑C, RJ45 and RS232 ports.
+2. **Omni X3 / X3C Series (65"‑98")**
+4mm 7H tempered glass, ambient light brightness adjustment, magnetic pen holders. Optional 48MP 4K camera and 8‑array microphone. Infrared touch: 20‑point (Android), 40‑point (PC). Touch accuracy ±1mm, response <8ms. Dual 20W front‑facing speakers. Wireless screen casting, built‑in whiteboard for meeting note saving & QR sharing. 4K 60fps resolution. Advanced Android system, rich I/O interfaces including TF card slot.
+3. **Omni Y3 / Y3C Series (65"‑98")**
+4mm 7H explosion‑proof tempered glass, intelligent light‑sensing module, front magnetic pen slots. Optional 48MP 4K camera, 8‑array microphones, NFC lock/unlock. AI functions: smart voice assistant, intelligent chat, live captions, AI meeting minutes, video quick‑view, AI screen recognition. Infrared touch: 20‑point under Android, 50‑point under PC. Touch accuracy ±1mm, response <8ms. Dual 20W front‑facing speakers. 4K@60fps display. Multiple input and output ports.
+
+## 7. IFP Mobile Mounting Brackets
+1. **FS201 / FS202 Mobile Bracket**
+Designed for interactive flat panels. Two size ranges: 65‑86 inch and 86‑110 inch. Max load capacity: 100kg (65‑86"), 130kg (86‑110"). Equipped with casters for easy relocation. Available in silver‑gray / black and matte‑gray / black.
+2. **FS‑301 Mobile Lifting Bracket**
+Applicable for 75"‑90" interactive panels. Max load 90.9kg. Lifting travel: 250mm. Supports remote‑control and push‑button height adjustment. Input voltage 100‑240V 50/60Hz, max rated power 50W. Mobile caster design.

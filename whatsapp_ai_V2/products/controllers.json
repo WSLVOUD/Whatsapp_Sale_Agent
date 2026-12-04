@@ -1,0 +1,786 @@
+[
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "FHD Node",
+    "Model": "NPK-FHD-E",
+    "FOB_Price": 480.0,
+    "Description": "1. A single node adopts an integrated encoding and decoding design and supports manual switching to encoding or decoding nodes;\n2. Supports two deployment methods: centerless and center-based.\n3. Support remote KVM control;\n4. The input resolution is not lower than 3840*2160@30 (downward compatible), and the output resolution is not lower than 3840*2160@60 (downward compatible);\n5. Video interface: 2 channels HDMI, supports video loop out;\n6. Audio interface: 1 headset interface, 2 balanced LINE audio inputs, 2 balanced LINE audio outputs;\n7. Control interface: 2 channels RS-232, 1 channel RS-485, 4 channels I/O, 4 channels IR infrared control, 2 channels USB, 1 channel Type-c interface;\n8. Equipped with RJ45 network port and SFP optical port network backup function;\n9. Support external power supply and POE power supply;\n10. Support audio and video synchronous, asynchronous, and mixed transmission;\n11. Support 90-degree/180-degree/270-degree/360-degree video rotation on the screen, and hold the video tour to open the window;\n12. Support background setting, subtitle setting, and banner display;\n13. Support large screen splicing function: support LCD screen/LED screen/DLP screen and other types of screen splicing display, high-precision synchronous calibration, distributed node synchronization error lower than 0.1ms;\n14. A single node supports opening no less than 15 active windows at the same time;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "FHD Node",
+    "Model": "NPK-FHD",
+    "FOB_Price": 550.0,
+    "Description": "1. Input or output supports 1920x1200@60Hz, and a single node supports 64 active windows at the same time; the maximum decoding resolution output is 8K@60Hz;\n2. Support KVM, realize a set of keyboard and mouse to manage local and remote computers at the same time, and support USB data remote transmission;\n3. Equipped with 1 headset (3.5mm) input and output interface, 1 MIC input interface (supports 48V phantom power supply), HDMI dual-channel digital audio input and output plus de-embedding, and LINE IN L+R left and right dual channels Sound input, equipped with LINE OUT L+R left and right dual-channel sound output, these four types of interfaces also have AEC/ANS/AGC;\n4. 1 HDMI input, 1 HDMI back up input, 1 HDMI output and 1 HDMI loop outupt;\n5. 1 RELAY, 1 I/O, 1 IR infrared control, 1 RS-232, 1 RS-485, 2 USB, 1 Type-c interface (supports video output);\n6. Support RJ45 network port and SFP optical port network backup\n7. Support LCD screen/LED screen/DLP screen and other types of screen splicing display, high-precision synchronous calibration, distributed node synchronization error lower than 0.01ms;\n8. Supports 90°, 180°, and 270° rotation of windowed images;\n9. Supports mutual backup of POE power supply and external power supply, and the power supply has an anti-loosening locking device;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "FHD Dual- Node",
+    "Model": "NPK-DFHD",
+    "FOB_Price": 850.0,
+    "Description": "1. Input or output supports 1920x1200@60Hz, and a single node supports 64 active windows at the same time; the maximum decoding resolution output is 8K@60Hz;\n2. Support KVM, realize a set of keyboard and mouse to manage local and remote computers at the same time, and support USB data remote transmission;\n3. Equipped with 1 headset (3.5mm) input and output interface, 1 MIC input interface (supports 48V phantom power supply), HDMI dual-channel digital audio input and output plus de-embedding, and LINE IN L+R left and right dual channels Sound input, equipped with LINE OUT L+R left and right dual-channel sound output, these four types of interfaces also have AEC/ANS/AGC;\n4. 2 HDMI inputs, 2 HDMI outputs;\n5. 1 RELAY, 1 I/O, 1 IR infrared control, 1 RS-232, 1 RS-485, 2 USB, 1 Type-c interface (supports video output);\n6. Support RJ45 network port and SFP optical port network backup\n7. Support LCD screen/LED screen/DLP screen and other types of screen splicing display, high-precision synchronous calibration, distributed node synchronization error lower than 0.01ms;\n8. Supports 90°, 180°, and 270° rotation of windowed images;\n9. Supports mutual backup of POE power supply and external power supply, and the power supply has an anti-loosening locking device;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "4K Node",
+    "Model": "NPK-UHD",
+    "FOB_Price": 650.0,
+    "Description": "1. Input or output supports 4096x2160@60Hz, and a single node supports 64 active windows at the same time; the maximum decoding resolution output is 8K@60Hz;\n2. Support KVM, realize a set of keyboard and mouse to manage local and remote computers at the same time, and support USB data remote transmission;\n3. Equipped with 1 headset (3.5mm) input and output interface, 1 MIC input interface (supports 48V phantom power supply), HDMI dual-channel digital audio input and output plus de-embedding, and LINE IN L+R left and right dual channels Sound input, equipped with LINE OUT L+R left and right dual-channel sound output, these four types of interfaces also have AEC/ANS/AGC;\n4. 1 HDMI input, 1 HDMI back up input, 1 HDMI output and 1 HDMI loop outupt;\n5. 1 RELAY, 1 I/O, 1 IR infrared control, 1 RS-232, 1 RS-485, 2 USB, 1 Type-c interface (supports video output);\n6. Support RJ45 network port and SFP optical port network backup\n7. Support LCD screen/LED screen/DLP screen and other types of screen splicing display, high-precision synchronous calibration, distributed node synchronization error lower than 0.01ms;\n8. Supports 90°, 180°, and 270° rotation of windowed images;\n9. Supports mutual backup of POE power supply and external power supply, and the power supply has an anti-loosening locking device;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "8K Node",
+    "Model": "NPK-8K",
+    "FOB_Price": 1350.0,
+    "Description": "1. Input supports 3840*2160@30Hz, output supports 8K@60Hz, and a single node supports 64 active windows at the same time; the maximum decoding resolution output is 8K@60Hz;\n2. Support KVM, realize a set of keyboard and mouse to manage local and remote computers at the same time, and support USB data remote transmission;\n3. Equipped with 1 headset (3.5mm) input and output interface, 1 MIC input interface (supports 48V phantom power supply), HDMI dual-channel digital audio input and output plus de-embedding, and LINE IN L+R left and right dual channels Sound input, equipped with LINE OUT L+R left and right dual-channel sound output, these four types of interfaces also have AEC/ANS/AGC;\n4. 1 HDMI input, 1 HDMI back up input, 1 HDMI output and 1 HDMI loop outupt;\n5. 1 RELAY, 1 I/O, 1 IR infrared control, 1 RS-232, 1 RS-485, 2 USB, 1 Type-c interface (supports video output);\n6. Support RJ45 network port and SFP optical port network backup\n7. Support LCD screen/LED screen/DLP screen and other types of screen splicing display, high-precision synchronous calibration, distributed node synchronization error lower than 0.01ms;\n8. Supports 90°, 180°, and 270° rotation of windowed images;\n9. Supports mutual backup of POE power supply and external power supply, and the power supply has an anti-loosening locking device;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "5in1 Node",
+    "Model": "NPK-51",
+    "FOB_Price": 1000.0,
+    "Description": "1. The equipment integrates digital audio processing, digital power amplifier sound reinforcement, video switching matrix, intelligent central control, streaming media processing, PoE Gigabit network switch, wireless router and other functional modules. The host has RS-232, RS-485, RELAY, I /O, infrared I/R, USB, power amplifier terminal, MIC input (supports phantom power supply), Phoenix head stereo, HDMI (compatible with DVI signal), IP network codec input and output, LAN port, WAN port, SFP optical port, WIFI Rich input and output physical interface types, all interfaces of the equipment adopt integrated integration, do not accept stacking and patchwork methods, match various audio and video equipment and environmental control equipment, and meet the needs of digital information construction in multimedia application sites.\n2. Supports 3 HDMI input interfaces, supports 4K60 input capture (ie: 3840*2160P60), and the resolution is downward compatible;\n3. Supports 3-way HDMI output interface, supports 4K60 output (ie: 3840*2160P60), and the resolution is downward compatible;\n4. Supports 6 channels of Phoenix terminal input, each channel supports 48V phantom power supply, the input can be switched to MIC or Line in linear input, 3 channels of HDMI embedded audio input, 1 channel of network audio input, etc.;\n5. Supports 9 channels of audio output, including 2 pairs of LINE OUT Phoenix terminals L/R stereo output. The stereo L/R left and right channels support independent audio source output (that is, providing 4 channels of independent audio output); supports 2 channels of 100W@8 ohms. Digital power amplifier output, or 2 channels of 150W@4 ohm digital power amplifier output, 3 channels of HDMI OUT built-in audio output;\n6. Supports 2 channels of RS-232, 2 channels of RS-485, 2 channels of RELAY, 2 channels of I/O, and 2 channels of infrared IR;\n7. Supports 1 WAN port, 4 LAN ports (LAN1-LAN4 support POE power supply), and 1 SFP+ optical fiber port;\n8. Support USB Type-A*1, USB Type-C*1;\n9. Standard 19-inch rack installation, height 1U;\n10. Built-in WIFI dual antenna module interface; supports 2.4G and 5G dual frequency bands; supports enabling/disabling the built-in WIFI module, resetting the WIFI module, setting the WIFI module address information, and entering the WIFI page for operation management;\n11. The front panel has a strong current soft switch and the rear panel has a strong current hard switch; dual power switches ensure system safety;\n12. Built-in WEB operation page, basic configuration and maintenance operations of settings;\n13. Supports one channel of video encoding (main stream 1080P@60 + preview stream CIF); supports docking with audio and video streams issued by third-party audio and video management platforms, and supports two network streams at the same time through HDMI decoding and output (two channels Network streams such as: 2-channel IPC network audio and video streams/2-channel distributed audio and video streams/2-channel audio and video streams delivered by the education platform, or any two audio and video network streams), each channel is at 512Kbps~ Adjustable within 16Mbps range;\n14. Supports 2 network streams and 1 local HDMI input for picture synthesis output, and supports multi-picture synthesis encoding; the composite picture supports subtitle superposition; supports automatic switching of multiple pictures;\n15. Built-in audio processing algorithms such as AFC, ANC/ANS, AEC, AGC, etc., and AFCA+ANS is made into a two-in-one processing module to optimize the mic sound amplification, with expander, equalizer, and limiter (compressor) , DUCKER ducker, speaker manager, delayer, limiter and front-end processing modules; the audio processing module supports graphical operations and can video the connection relationship of each module;\n16. Supports RTMP and RTSP network camera access, and can set the main stream and preview stream addresses; supports 2-way RTSP stream forwarding service, can set the RTSP service video access source, audio protocol, and audio input encoding channel information, and supports RTSP streaming Preview screen;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "9in1 Node",
+    "Model": "NPK-91",
+    "FOB_Price": 1800.0,
+    "Description": "1. The equipment adopts an integrated design and has built-in intelligent central control, video switching matrix, digital audio processor, POE gigabit network switch, digital power amplifier, multi-channel full HD codec, SIP dual-stream calling, local recording and broadcasting, and remote management. and other modules to save equipment space;\n2. Support 4 channels of high-definition HDMI input with 4K resolution; 16 channels of local IP network camera input, and support 4 channels of network forwarding;\n3. Support 2 channels of high-definition HDMI interface output with 4K resolution;\n4. 12 channels of audio input; 8 channels of Phoenix terminal MIC/LIINE IN audio input, supporting 48V phantom power supply, and 4 channels of HDMI embedded audio input;\n5. 8-channel audio output; 2 pairs of LINE OUT Phoenix terminal L/R stereo output, stereo L/R left and right channels support independent audio source output; 2-channel 100W@8 ohm digital power amplifier output; 2-channel HDMI OUT embedded audio output ;Supports volume adjustment, audio supports synchronization and mixing;\n6. 3*RS232/RS485+1*RS232/RS485 DEBUG, 2*IR, 2*IO, 2*Relay;\n7. 1 WAN port and 5 LAN ports, which can be divided into VLANs or all 6 network ports can be set, among which LAN1-LAN4 support POE power supply; support automatic acquisition or manual setting of device IP address, gateway, and mask information, and support for The network port is divided into VLAN1 and VLAN2 and configured with NAT;\n8. 1*TYPE-A USB2.0, 1*TYPE-A USB3.0, 1*TYPE-B USB2.0; support as recording and broadcasting distribution terminal and client, support automatic copying of U disk, and forced upgrade of U disk system And restore the initial configuration;\n9. Supports recording file content management (download/export/edit/delete), built-in standard 2TB surveillance-grade hard drive, built-in hard drive can be optionally equipped with up to 8TB 3.5-inch surveillance-grade hard drive (single drive bay), external mobile hard drive has the largest Optional expansion support to 12TB mobile hard drive;\n10. Double power switches ensure system safety, with a strong power soft switch on the front panel and a strong power hard switch on the rear panel;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "12in1 Node",
+    "Model": "NPK-121",
+    "FOB_Price": 4000.0,
+    "Description": "1. The equipment adopts an integrated design and has built-in intelligent central control, video switching matrix, digital audio processor, POE gigabit network switch, digital power amplifier, multi-channel full HD codec, SIP dual-stream calling, local recording and broadcasting, and remote management. , OPS computer and other modules to save equipment space;\n2. Support 4 channels of high-definition HDMI input with 4K resolution; 16 channels of local IP network camera input, and support 4 channels of network forwarding;\n3. Support 6 channels of high-definition HDMI interface output with 4K resolution;\n4. 12 channels of audio input; 8 channels of Phoenix terminal MIC/LIINE IN audio input, supporting 48V phantom power supply, and 4 channels of HDMI embedded audio input;\n5. 8-channel audio output; 2 pairs of LINE OUT Phoenix terminal L/R stereo output, stereo L/R left and right channels support independent audio source output; 2-channel 100W@8 ohm digital power amplifier output; 2-channel HDMI OUT embedded audio output ;Supports volume adjustment, audio supports synchronization and mixing;\n6. 3*RS232/RS485+1*RS232/RS485 DEBUG, 2*IR, 2*IO, 2*Relay;\n7. 1 WAN port and 5 LAN ports, which can be divided into VLANs or all 6 network ports can be set, among which LAN1-LAN4 support POE power supply; support automatic acquisition or manual setting of device IP address, gateway, and mask information, and support for The network port is divided into VLAN1 and VLAN2 and configured with NAT;\n8. 1*TYPE-A USB2.0, 1*TYPE-A USB3.0, 1*TYPE-B USB2.0; support as recording and broadcasting distribution terminal and client, support automatic copying of U disk, and forced upgrade of U disk system And restore the initial configuration;\n9. Supports recording file content management (download/export/edit/delete), built-in standard 2TB surveillance-grade hard drive, built-in hard drive can be optionally equipped with up to 8TB 3.5-inch surveillance-grade hard drive (single drive bay), external mobile hard drive has the largest Optional expansion support to 12TB mobile hard drive;\n10. Double power switches ensure system safety, with a strong power soft switch on the front panel and a strong power hard switch on the rear panel;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "12in1 Node",
+    "Model": "NPK-121P",
+    "FOB_Price": 4350.0,
+    "Description": "NPK-121+Wireless screen projection + wireless handheld microphone"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Central Server",
+    "Model": "KMCU-10P",
+    "FOB_Price": 9800.0,
+    "Description": "1. A single machine has 65535 channels of high-definition multimedia signal management capabilities and can be expanded to 100,000 nodes. The platform supports 10-level cascading;\n2. Compatible with embedded Linux systems and X86 architecture Linux systems;\nHardware Configuration:\nCPU core: Intel Xeon Bronze 3204 Processor 6 core, main frequency: 2400MHz;\n8GB2400MHzDDR4 memory;\n1T7200RPMSATAIII 3.5-inch hard drive;\nDual Gigabit Fast Ethernet ports (RJ45);"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Central Server",
+    "Model": "KMCU-10",
+    "FOB_Price": 1000.0,
+    "Description": "1. A single machine supports 1024 channels of high-definition multimedia signal management capabilities, and the platform supports cascade use of 10 MCUs;\n2. Compatible with embedded Linux systems and X86 architecture Linux systems;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "IOT Monitoring Server",
+    "Model": "KIOT-12",
+    "FOB_Price": 14000.0,
+    "Description": "1. Developed using an industrial-grade operating system, without the risk of Windows virus and Trojan horse invasion;\n2. Processing capacity: A single device can control up to 5,000 devices\n3. Support area management: manage areas in the form of a tree, and add, delete, and modify areas; bind device entities to specific areas to achieve device management based on physical space;\n4. The types of physical equipment that support management and control include: distributed platforms, distributed interface machines, digital audio processors, as well as external cameras and power modules connected to these interface machines, etc.;\n5. Support batch operations on a certain type of equipment, such as batch restart, etc.;\n6. Support statistical analysis of device categories, device online status, and usage based on region;\n7. Support recording operation and maintenance operation logs, including user login and exit, area addition, deletion and modification, equipment control, and recording equipment alarm log;\n8. Support operation and maintenance personnel to manually report faults. After processing a device alarm, mark the alarm from unprocessed to processed status;\n9. Provide an open API interface and support customized docking;\n10. The device implements security hardening by default to improve system security;\n11.Hardware configuration:\nProcessor: Intel Bronze 4210;\nMemory: 16GB;\nHard drive: 960GB SSD;\nRJ45 Gigabit network port*2, IPMI management network port*1;\n100~240V AC input, 1+1 dual power supply backup;\nVideo interface VGA;\n12. Chassis size: 430*660*43.5mm;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Transcoding Media Server",
+    "Model": "KTMS-109",
+    "FOB_Price": 1800.0,
+    "Description": "1. Using Linux system, it can run for a long time without downtime;\n2. Support 4K transcoding/forwarding service;\n3. When docking with the monitoring platform: a single unit supports 16 channels of 1080P30 monitoring platform screen on-screen and 16-channel monitoring platform screen UI echo preview; docking with video conferencing: a single unit supports 16 channels of 1080P30 video conferencing terminal screen on-screen and 16-channel video conferencing terminal screen UI echo preview;\n4. When docking with IPC: A single unit supports 48 channels of 1080P30 IPC screen forwarding and UI echo preview;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Soft-Encoder",
+    "Model": "KSE-10",
+    "FOB_Price": 200.0,
+    "Description": "Support Windows desktop network capture"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Recording Server",
+    "Model": "KRS-10",
+    "FOB_Price": 2500.0,
+    "Description": "1. Stability: Adopt industrial-grade system architecture, developed based on LINUX system, no virus intrusion;\n2. Processing capacity: Distributed recording architecture design enables simultaneous audio and video recording of signal sources connected to the system, provides MP4 format storage services, supports simultaneous live broadcast of multi-channel audio and video signals in multiple places, and on-demand video and audio recording; the maximum number of single units Supports 32 channels of 1080P audio and video simultaneous recording and playback; supports multi-machine expansion and use, the number of expansions is not limited; supports simultaneous on-demand and live broadcast for multiple users;\nHardware Configuration:\nCPU core: Intel Xeon Bronze 3204 Processor 6 core, main frequency: 2400MHz;\n8GB2400MHzDDR4 memory;\n1T7200RPMSATAIII 3.5-inch hard drive;\nDual Gigabit Fast Ethernet ports (RJ45);"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Fingerprint Module",
+    "Model": "KF-100",
+    "FOB_Price": 160.0,
+    "Description": "1. Fingerprint collection and identification equipment, used for agent fingerprint authentication login;\n2. Supports 1s recognition speed and recognition accuracy as high as 99.99%;\n3. Supports automatic adaptation to efficient collection and identification of various fingers such as dry, wet, broken skin, dirt, etc., supports strong anti-static ability and good environmental adaptability;\n4. Supports 360-degree fingerprint rotation collection, and you can obtain a clear fingerprint image by gently pressing your finger;\n5.Support USB2.0/tpye-c/Micro-USB\n6. Collection window size: 12mm*14.74mm\n7. Effective image size: 10.64mm*14.0mm\n8. Fingerprint image size: 256*288 pixel\n9. Image resolution: 500dpi"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "USB KVM Camera",
+    "Model": "KC-U5",
+    "FOB_Price": 80.0,
+    "Description": "1. Supports 2.07 million pixels, supports 1080@30fps/25fps image encoding output, and is backward compatible with resolutions such as 720p;\n2. Supports wide field of view, with a maximum horizontal field of view of 90°;\n3. Supports full-function USB 2.0 interface, integrating power supply, video and audio;\n4. Supports two channels of code stream output (any two of YUY2, MJPEG, and H.264) to reduce the encoding and decoding pressure on the host (the second channel only supports H.264);\n5. Supports automatic/manual white balance mode and specified color temperature;\n6. Support backlight compensation;\n7. Support YUY2/H.264/MJPEG color space or compression;\n8. Support 1080p@30fps/25fps, 720p@30fps/25fps, 960x540p@30fps/25fps, 640x360p@30fps/25fps video resolution;\n9. Support UVC1.1USB video communication protocol, UVC PTZ control, and UAC;\n10. Supports mean time between failures of 30,000 hours;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Touch Pad",
+    "Model": "KTP01",
+    "FOB_Price": 450.0,
+    "Description": "Support wall Mount and table plate\n1. Visually control the client to run the touch panel and support the installation and operation of the platform android client;\n2.Support Bluetooth;\n3.Support 1280*800 display resolution;\n4. Size: 10.1 inches;\n5. Supports 10-point touch projected capacitive touch screen;\n6. Supports 1 channel HDMI data output, supports 4K resolution, supports 1 channel Audio I/O, and supports 3.5mm audio input and output;\n7. Support 1 USB OTG and 1 USB HOST;\n8. Support 2 channels of RS232 and 1 10M/100M/1000M adaptive RJ45 Ethernet interface; support TF card standard interface and SIM card interface;\n9. Supports 12V DC power supply, static power consumption 18W;\n10. Opening size: 276.5 * 176.5mm (length * width * height);"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Bracket",
+    "Model": "KBA08",
+    "FOB_Price": 120.0,
+    "Description": "1. Distributed nodes are installed in a centralized rack, with an overall 6U height design;\n2. Eight nodes (45mm high nodes) can be installed at the same time;\n3. Bracket size (width*height*depth) 447*300*200mm;"
+  },
+  {
+    "type": "NPK(AV Over IP& KVM Platform)",
+    "Item": "Bracket\n(With Power & Fan)",
+    "Model": "KBA08P",
+    "FOB_Price": 300.0,
+    "Description": "1. Distributed nodes are installed in a centralized rack, with an overall 6U height design;\n2. Eight nodes (45mm high nodes) can be installed at the same time;\n3. Bracket size (width*height*depth) 447*300*200mm;\n4. Support power supply and fan;\n5. Power supply: input AC 100-240V 350W; output single DC 12V 2A;"
+  },
+  {
+    "type": "NPL(AV Over IP & KVM)",
+    "Item": "FHD Node\n(In & out)",
+    "Model": "NPL-FHD-I/O",
+    "FOB_Price": 250.0,
+    "Description": "The high-definition distributed KVM encoding and decoding all-in-one machine has the following features:\n1.1 HDMI input, 1 HDMI output, 1 audio input, 1 audio output, 1 network port\n2. Support RS232, IO/IR control interface\n3. Support POE, DC power supply mutual backup\n4. Support input and output resolutions of 1080P@30Hz and below, input and output with high-quality HDMI cable at least 10 meters\n5. It supports 100 meters of network cables above Category 5, and 80 meters is recommended for PoE power supply. (Related to switch performance)\n6. Support H.264 H265 encoding\n7. Support seamless switching, character superimposition, logo function\n8. Support base map, rolling subtitles\n9. Support signal preview and echo\n10. Support multi-screen group management control\n11. Single output screen supports 4-screen windowing, 540P@60Hz\n12. Support KVM function, good real-time performance, agent input source pre-group scheduling function\n13. Support brightness and color adjustment\n14. Support custom client interface\n15. Support LCD, DLP splicing processing\n16. Support visual management\n17. Support programmable control management\n18. Support real-time query of system information, memory utilization, CPU utilization, and port rate"
+  },
+  {
+    "type": "NPL(AV Over IP & KVM)",
+    "Item": "4K@30 Node\n(In & out)",
+    "Model": "NPL-4K30-I/O",
+    "FOB_Price": 270.0,
+    "Description": "The 4K distributed KVM encoding and decoding all-in-one machine has the following features:\n1.1 HDMI input, 1 HDMI output, 1 audio input, 1 audio output, 1 network port, 1 optical port (dual fiber SFP)\n2. Support RS232, RS485, IO/IR and Relay control interface\n3. Support optical network dual backup\n4. Support input and output resolutions of 4K@30Hz, 1080P@60Hz and below, input and output with high-quality HDMI cable at least 10 meters\n5. It supports 100 meters of network cables above Category 5, and 80 meters is recommended for PoE power supply. (It is related to switch performance, fiber distance and selected optical module.)\n6. Support H.264 H265 encoding\n7. Support seamless switching, character superimposition, logo function\n8. Support base map, rolling subtitles\n9. Support signal preview and echo\n10. Support multi-screen group management control\n11. Output single screen support 4 screen window 540P@60Hz\n12. Support KVM function, good real-time performance, agent input source pre-group scheduling function\n13. Support brightness and color adjustment\n14. Support custom client interface\n15. Support LCD, LED and DLP splicing processing\n16. Support visual management\n17. Support programmable control management\n18. Support conventional IPC source decoding\n19. Support real-time query of system information, memory utilization, CPU utilization, port rate, etc."
+  },
+  {
+    "type": "NPL(AV Over IP & KVM)",
+    "Item": "4K@60 Output Node",
+    "Model": "NPL-4K60-O",
+    "FOB_Price": 450.0,
+    "Description": "1.1 HDMI input, 1 HDMI output, 1 audio input, 1 audio output, 1 network port, 1 optical port (dual fiber SFP)\n2. Support RS232, RS485, IO/IR and Relay control interface\n3. Support optical network dual backup\n4. Support input up to 4K@30Hz, backward compatible with commonly used resolutions. Support output up to 4K60Hz, backward compatible with commonly used resolutions.\n5. Support 100 meters of network cables above category 5, and 80 meters for PoE power supply is recommended. (It is related to the performance of the switch, the distance of the fiber and the selected optical module.)\n6. Support H.264 H265 encoding\n7. Support seamless switching, character overlay, station logo function\n8. Support basemap, scrolling subtitles\n9. Support signal preview and echo\n10. Support multi-screen group management control\n11. The output node supports decoding 4-channel 4K60, 16-channel 1080P;\n12. Support KVM function, good real-time performance, pre-group scheduling function of seat input source\n13. Support brightness and color adjustment\n14. Support custom client interface\n15. Support LCD, LED and DLP splicing processing\n16. Support visual management\n17. Support programmable control management\n18. Support regular IPC source standard rtsp stream decoding\n19. Support real-time query of system information, memory utilization, CPU utilization, port speed, etc."
+  },
+  {
+    "type": "NPL(AV Over IP & KVM)",
+    "Item": "4K@60 \nInput Node",
+    "Model": "NPL-4K60-I",
+    "FOB_Price": 450.0,
+    "Description": "1.1 HDMI input, 1 HDMI loop output, 1 audio input, 1 audio loop output, 1 network port, 1 optical port (dual-fiber SFP)\n2. Support RS232, RS485, IO/IR and Relay control interface\n3. Support optical network dual backup\n4. Support input up to 4K@60Hz, backward compatible with commonly used resolutions.\n5. Support 100 meters of network cables above category 5, and 80 meters for PoE power supply is recommended. (It is related to the performance of the switch, the distance of the fiber and the selected optical module.)\n6. Support encoding up to 4K@60Hz.\n7. Support station logo function\n8. Support signal preview\n9. Support custom client interface\n10. Support multi-head graphics card input.\n11. Support visual management\n12. Support programmable control management\n13. Support conventional IPC source standard rtsp stream decoding\n14. Support real-time query of system information, memory utilization, CPU utilization, port speed, etc."
+  },
+  {
+    "type": "T-Head",
+    "Item": "4in4out HDMI",
+    "Model": "THC1U0404",
+    "FOB_Price": 600.0,
+    "Description": "1U Chassis, 4 channels HDMI input, 4 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC, Andriod & Web control"
+  },
+  {
+    "type": "T-Head",
+    "Item": "4in8out HDMI",
+    "Model": "THC1U0408",
+    "FOB_Price": 690.0,
+    "Description": "1U Chassis, 4 channels HDMI input, 8 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC, Andriod & Web control"
+  },
+  {
+    "type": "T-Head",
+    "Item": "8in8out HDMI",
+    "Model": "THC1U0808",
+    "FOB_Price": 920.0,
+    "Description": "1U Chassis, 8 channels HDMI input, 8 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC, Andriod & Web control"
+  },
+  {
+    "type": "T-Head",
+    "Item": "4in12out HDMI",
+    "Model": "THC1U0412",
+    "FOB_Price": 960.0,
+    "Description": "1U Chassis, 4 channels HDMI input, 12 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC, Andriod & Web control"
+  },
+  {
+    "type": "VKE",
+    "Item": "4in4out HDMI",
+    "Model": "VKE0404",
+    "FOB_Price": 600.0,
+    "Description": "2U Chassis, 4 channels HDMI input, 4 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC control"
+  },
+  {
+    "type": "VKE",
+    "Item": "4in8out HDMI",
+    "Model": "VKE0408",
+    "FOB_Price": 690.0,
+    "Description": "2U Chassis, 4 channels HDMI input, 8 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC control"
+  },
+  {
+    "type": "VKE",
+    "Item": "8in8out HDMI",
+    "Model": "VKE0808",
+    "FOB_Price": 920.0,
+    "Description": "2U Chassis, 8 channels HDMI input, 8 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC control"
+  },
+  {
+    "type": "VKE",
+    "Item": "4in12out HDMI",
+    "Model": "VKE0412",
+    "FOB_Price": 960.0,
+    "Description": "2U Chassis, 4 channels HDMI input, 12 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC control"
+  },
+  {
+    "type": "VKE",
+    "Item": "8in12out HDMI",
+    "Model": "VKE0812",
+    "FOB_Price": 1150.0,
+    "Description": "2U Chassis, 8 channels HDMI input, 12 channels HDMI output, HDMI Type A connector, HDCP1.4, HDMI1.3, EDID, Max resolution 1920*1080@60hz, PC control"
+  },
+  {
+    "type": "VKL",
+    "Item": "2U Chassis",
+    "Model": "VKL-2U",
+    "FOB_Price": 310.0,
+    "Description": "1. 2U Industrail Chassis design, 2 input slots, 3 output slots\n2. PC control\n3. Input signal support 4K HDMI, HDMI, DVI, VGA, CVBS, SDI; \n   Output signal support 4K HDMI, HDMI, DVI\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Scene switch and up to 4 group management\n6. Support open 2/4 windows on each screen \n7. Seamless switch, Time scheduling"
+  },
+  {
+    "type": "VKL",
+    "Item": "3U Chassis",
+    "Model": "VKL-3UA",
+    "FOB_Price": 400.0,
+    "Description": "1. 3U Industrail Chassis design, 5 input slots, 4 output slots\n2. PC control\n3. Input signal support 4K HDMI, HDMI, DVI, VGA, CVBS, SDI; \n   Output signal support 4K HDMI, HDMI, DVI\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Scene switch and up to 4 group management\n6. Support open 2/4 windows on each screen \n7. Seamless switch, Time scheduling"
+  },
+  {
+    "type": "VKL",
+    "Item": "3U Chassis",
+    "Model": "VKL-3UB",
+    "FOB_Price": 560.0,
+    "Description": "1. 3U Industrail Chassis design, 3 input slots, 6 output slots\n2. PC control\n3. Input signal support 4K HDMI, HDMI, DVI, VGA, CVBS, SDI; \n   Output signal support 4K HDMI, HDMI, DVI\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Scene switch and up to 4 group management\n6. Support open 2/4 windows on each screen \n7. Seamless switch, Time scheduling"
+  },
+  {
+    "type": "VKL",
+    "Item": "6U Chassis",
+    "Model": "VKL-6U",
+    "FOB_Price": 1010.0,
+    "Description": "1. 6U Industrail Chassis design, 9 input slots, 9 output slots\n2. PC control\n3. Input signal support 4K HDMI, HDMI, DVI, VGA, CVBS, SDI; \n   Output signal support 4K HDMI, HDMI, DVI\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Scene switch and up to 4 group management\n6. Support open 2/4 windows on each screen \n7. Seamless switch, Time scheduling"
+  },
+  {
+    "type": "VKL",
+    "Item": "12U Chassis",
+    "Model": "VKL-12U",
+    "FOB_Price": 2980.0,
+    "Description": "1. 12U Industrail Chassis design, 19 input slots, 19 output slots\n2. PC control\n3. Input signal support 4K HDMI, HDMI, DVI, VGA, CVBS, SDI; \n   Output signal support 4K HDMI, HDMI, DVI\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Scene switch and up to 4 group management\n6. Support open 2/4 windows on each screen \n7. Seamless switch, Time scheduling"
+  },
+  {
+    "type": "VKL",
+    "Item": "iPRO Multi-Control",
+    "Model": "iPRO-10",
+    "FOB_Price": 260.0,
+    "Description": "Support Browser & iPad control, Signal preview on PC, Running text and background image"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel DVI input card",
+    "Model": "VKL-QDVI-IC",
+    "FOB_Price": 110.0,
+    "Description": "DVI Input Card, 4 channels input, (24+5) pin DVI-I Connector(Female), Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel HDMI input card",
+    "Model": "VKL-QHDMI-IC",
+    "FOB_Price": 110.0,
+    "Description": "HDMI input card, 4 channels input, HDMI Type A Connector(Female), HDCP, Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel DVI Audio input card",
+    "Model": "VKL-QDVIA-IC",
+    "FOB_Price": 120.0,
+    "Description": "DVI Input Card, 4 channels input, (24+5) pin DVI-I Connector(Female), Support Audio embeded with DVI input, Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel HDMI Audio input card",
+    "Model": "VKL-QHDMIA-IC",
+    "FOB_Price": 120.0,
+    "Description": "HDMI input card, 4 channels input, HDMI Type A Connector(Female), Support Audio embeded with HDMI or separate input, HDCP, Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Dual-Channel 4K@30 HDMI input card",
+    "Model": "VKL-DHDMI-IC",
+    "FOB_Price": 120.0,
+    "Description": "HDMI input card, 2 channels input, HDMI Type A Connector(Female), HDCP, Max Resolution 3840*2160@30Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Dual-Channel 4K@30 DP input card",
+    "Model": "VKL-DDP-IC",
+    "FOB_Price": 150.0,
+    "Description": "HDMI input card, 2 channels input, HDMI Type A Connector(Female), HDCP, Max Resolution 3840*2160@30Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Single-Channel 4K@60 HDMI input card",
+    "Model": "VKL-S4KHDMI-IC",
+    "FOB_Price": 300.0,
+    "Description": "HDMI input card, 1 channels input, HDMI Type A Connector(Female), HDCP, Max Resolution 3840*2160@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Single-Channel 4K@60 DP input card",
+    "Model": "VKL-S4KDP-IC",
+    "FOB_Price": 300.0,
+    "Description": "DP input card, 1 channels input, DP Type A Connector(Female), HDCP, Max Resolution 3840*2160@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel VGA input card",
+    "Model": "VKL-QVGA-IC",
+    "FOB_Price": 165.0,
+    "Description": "VGA Input Card, 4 channels input, Max resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel CVBS input card",
+    "Model": "VKL-QCVBS-IC",
+    "FOB_Price": 165.0,
+    "Description": "CVBS Input Card, 4 channels input, BNC Connector(Female), NTSC/PAL Auto-Adaptive, 720*576I(PAL)/720*480I(NTSC)"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel SDI input card",
+    "Model": "VKL-QSDI-IC",
+    "FOB_Price": 165.0,
+    "Description": "SDI input card, 4 channels input with 4 channels loop-out, Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel HDMI output card",
+    "Model": "VKL-QHDMI-OC",
+    "FOB_Price": 145.0,
+    "Description": "HDMI Output Card, 4 channels output, HDMI Type A Connector(Female), HDCP, Max Resolution 1920*1080@60Hz, 8x 1080P layers / 4x 4K@30 layers/ 2x 4K@60 layer per one card"
+  },
+  {
+    "type": "VKL",
+    "Item": "Dual-Channel 4K@30 HDMI Output card",
+    "Model": "VKL-DHDMI4K-OC",
+    "FOB_Price": 300.0,
+    "Description": "4K@30hz HDMI Output card, 2 channels Output, HDMI Type A Connector(Female), HDCP, Max Resolution 3840*2160@30Hz, 2 layers for 1080P input, 1 layer for 4k30hz input, 4k60hz input not supported"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel DVI output card",
+    "Model": "VKL-QDVI-OC",
+    "FOB_Price": 150.0,
+    "Description": "DVI Output Card, Open 2/4 windows per screen, 4/2 channels output, (24+5)pin DVI-I Connector(Female), Max Resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKL",
+    "Item": "Quad-Channel Audio output card",
+    "Model": "VKL-QAU-OC",
+    "FOB_Price": 100.0,
+    "Description": "4 channels audio output"
+  },
+  {
+    "type": "VKL",
+    "Item": "8-Channels LAN output card",
+    "Model": "VKL-LAN-OC",
+    "FOB_Price": 660.0,
+    "Description": "8 channels LAN port output, single port support 0.65 million pixels with colorlight receiving card"
+  },
+  {
+    "type": "VKL",
+    "Item": "Central Control card",
+    "Model": "VKL-CCC-OC",
+    "FOB_Price": 190.0,
+    "Description": "Support central control function"
+  },
+  {
+    "type": "VKL",
+    "Item": "3U Redundant Power Supply",
+    "Model": "RPS-3U",
+    "FOB_Price": 70.0,
+    "Description": "none"
+  },
+  {
+    "type": "VKL",
+    "Item": "6U Redundant Power Supply",
+    "Model": "RPS-6U",
+    "FOB_Price": 150.0,
+    "Description": "none"
+  },
+  {
+    "type": "VKL",
+    "Item": "12U Redundant Power Supply",
+    "Model": "RPS-12U",
+    "FOB_Price": 200.0,
+    "Description": "none"
+  },
+  {
+    "type": "VKL",
+    "Item": "C/S, Browser, iPad",
+    "Model": "none",
+    "FOB_Price": "Free",
+    "Description": "Support PC video wall control software\nSupport Browser, iPad control (need work with iPRO multi-control)"
+  },
+  {
+    "type": "VKI",
+    "Item": "3U Chassis",
+    "Model": "VKI-3U",
+    "FOB_Price": 425.0,
+    "Description": "1. 3U Industrail Chassis design, Max 7 input slots, 4 output slots, 1+1 back up control slots, 1 preview slot; \n( Backup control card and input share one slot; Preview and input share one slot)\n2. Web Browser control, signal preview, running text and background color adjustment\n3. Input signal support 4K@60 HDMI, HDMI, DVI, VGA, DP1.2, IP; \n   Output signal support 4K@60 HDMI with Audio, HDMI, DVI, HDMI with Audio\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Seamless Scene switch, up to 4 groups management and multiple user management\n6. Up to 8 windows for 1080P input, 4 windows for 4K@30hz input and 2 windows for 4K@60hz input\n7. Include one control card as default, Web browser control"
+  },
+  {
+    "type": "VKI",
+    "Item": "3UX Chassis",
+    "Model": "VKI-3UX",
+    "FOB_Price": 720.0,
+    "Description": "1. 3U Industrail Chassis design, 5 input slots, 3 output slots, 3 input/output mix slots, 1+1 back up control slots, 1 preview slot; \n( Backup control card and input share one slot; Preview and input share one slot)\n2. Web Browser control, signal preview, running text and background color adjustment\n3. Input signal support 4K@60 HDMI, HDMI, DVI, VGA, DP1.2, IP; \n   Output signal support 4K@60 HDMI with Audio, HDMI, DVI, HDMI with Audio\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Seamless Scene switch, up to 4 groups management and multiple user management\n6. Up to 8 windows for 1080P input, 4 windows for 4K@30hz input and 2 windows for 4K@60hz input\n7. Include one control card as default, Web browser control"
+  },
+  {
+    "type": "VKI",
+    "Item": "7U Chassis",
+    "Model": "VKI-7U",
+    "FOB_Price": 1450.0,
+    "Description": "1. 7U Industrail Chassis design, 15 input slots, 9 output slots, 1+1 back up control slots, 1 preview slot; \n( Preview and output share one slot)\n2. Web Browser control, signal preview, running text and background color adjustment\n3. Input signal support 4K@60 HDMI, HDMI, DVI, VGA, DP1.2, IP; \n   Output signal support 4K@60 HDMI with Audio, HDMI, DVI, HDMI with Audio\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Seamless Scene switch, up to 4 groups management and multiple user management\n6. Up to 8 windows for 1080P input, 4 windows for 4K@30hz input and 2 windows for 4K@60hz input\n7. Include one control card as default, Web browser control"
+  },
+  {
+    "type": "VKI",
+    "Item": "7UX Chassis",
+    "Model": "VKI-7UX",
+    "FOB_Price": 1750.0,
+    "Description": "1. 7UX Industrail Chassis design, 11 input slots, 12 output slots, 1 input/output mix slots, 1+1 back up control slots, 1 preview slot; \n( Preview and input share one slot)\n2. Web Browser control, signal preview, running text and background color adjustment\n3. Input signal support 4K@60 HDMI, HDMI, DVI, VGA, DP1.2, IP; \n    Output signal support 4K@60 HDMI with Audio, HDMI, DVI, HDMI with Audio\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Seamless Scene switch, up to 4 groups management and multiple user management\n6. Up to 8 windows for 1080P input, 4 windows for 4K@30hz input and 2 windows for 4K@60hz input\n7. Include one control card as default, Web browser control"
+  },
+  {
+    "type": "VKI",
+    "Item": "14U Chassis",
+    "Model": "VKI-14U",
+    "FOB_Price": 5380.0,
+    "Description": "1. 14U Industrail Chassis design, 31 input slots, 18 output slots, 1+1 back up control slots, 1 preview slot;\n( Preview and output share one slot)\n2. Web Browser control, signal preview, running text and background color adjustment\n3. Input signal support 4K@60 HDMI, HDMI, DVI, VGA, DP1.2, IP; \n   Output signal support 4K@60 HDMI with Audio, HDMI, DVI, HDMI with Audio\n4. Support opening Windows, overlay, roaming, PIP, zoom in/out, stretch\n5. Seamless Scene switch, up to 4 groups management and multiple user management\n6. Up to 8 windows for 1080P input, 4 windows for 4K@30hz input and 2 windows for 4K@60hz input\n7. Include one control card as default, Web browser control"
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel DVI input card",
+    "Model": "VKI-QDVI-IC",
+    "FOB_Price": 190.0,
+    "Description": "DVI Input Card, 4 channels input, (24+5) pin DVI-I Connector(Female), Resolution 1920*1080@60Hz, 2K and 4K30HZ free switching, Dual link mode Support 3840*2160@30HZ"
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel HDMI input card",
+    "Model": "VKI-QHDMI-IC",
+    "FOB_Price": 190.0,
+    "Description": "HDMI input card, 4 channels input, HDMI Type A Connector(Female), HDCP 1.4, Resolution 1920*1080@60Hz, 2K and 4K30HZ free switching, Dual link mode Support 3840*2160@30HZ"
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel VGA input card",
+    "Model": "VKI-QVGA-IC",
+    "FOB_Price": 190.0,
+    "Description": "VGA Input Card, 4 channels input, Max resolution 1920*1080@60Hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Single-Channel 4K@60 HDMI input card",
+    "Model": "VKI-S4KHDMI-IC",
+    "FOB_Price": 550.0,
+    "Description": "HDMI input card, 1 channels input, HDMI Type A Connector(Female), HDCP 2.2, Max Resolution 4096*2160@60Hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Single-Channel 4K@60 DP input card",
+    "Model": "VKI-S4KDP-IC",
+    "FOB_Price": 550.0,
+    "Description": "DP input card, 1 channels input, DP Type A Connector(Female), Max Resolution 4096*2160@60Hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Dual-Channel IP Decoding input card",
+    "Model": "VKI-DIP-IC",
+    "FOB_Price": 550.0,
+    "Description": "H.264/RTSP/RTP standard protocol, 2 channel network input, single card support 2 channels 4K@60Hz, 8 channels 1080P@60Hz,16 channels 720P@30Hz, 32 channels D1 signal decoding."
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel HDMI output card",
+    "Model": "VKI-QHDMI-OC",
+    "FOB_Price": 190.0,
+    "Description": "HDMI Output Card, 4 channels output, HDMI Type A Connector(Female), HDCP 1.4, Max Resolution 2048*1152@60hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel DVI output card",
+    "Model": "VKI-QHDMI-OC",
+    "FOB_Price": 190.0,
+    "Description": "DVI Output Card, 4 channels output, (24+5) pin DVI-I Connector(Female), Max Resolution 2048*1152@60hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Quad-Channel HDMI Audio output card",
+    "Model": "VKI-QHDMIA-OC",
+    "FOB_Price": 390.0,
+    "Description": "HDMI Output Card, 4 channels output, HDMI Type A Connector(Female), HDCP 1.4, Audio embedded or de-embedded output, Max Resolution 2048*1152@60hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Dual-Channel 4K@30 HDMI Audio Output card",
+    "Model": "VKI-DHDMI4KA-OC",
+    "FOB_Price": 550.0,
+    "Description": "4K@30hz HDMI Output card, 2 channels Output, HDMI Type A Connector(Female), HDCP, Audio embedded or de-embedded output, Max Resolution 3840*2160@30Hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Single-Channel 4K@60 HDMI Audio Output card",
+    "Model": "VKI-SHDMI4KA-OC",
+    "FOB_Price": 630.0,
+    "Description": "4K@60hz HDMI Output card, 1 channel Output, HDMI Type A Connector(Female), HDCP 2.2, Audio embedded or de-embedded output, Max Resolution 4096*2160@60Hz"
+  },
+  {
+    "type": "VKI",
+    "Item": "Control Card",
+    "Model": "VKI-CC",
+    "FOB_Price": 220.0,
+    "Description": "Video wall control and management, use for control card back up"
+  },
+  {
+    "type": "VKI",
+    "Item": "Network Preview Card",
+    "Model": "VKI-NPC",
+    "FOB_Price": 750.0,
+    "Description": "Support network preview and local HDMI loop out preview, use one output slot"
+  },
+  {
+    "type": "VKI",
+    "Item": "7U Redundant Power Supply",
+    "Model": "VKI-RPC7",
+    "FOB_Price": 150.0,
+    "Description": "350w Redundant Power Supply"
+  },
+  {
+    "type": "VKI",
+    "Item": "14U Redundant Power Supply",
+    "Model": "VKI-RPC14",
+    "FOB_Price": 300.0,
+    "Description": "800w Redundant Power Supply"
+  },
+  {
+    "type": "VKI",
+    "Item": "Web Browser",
+    "Model": "VKI-WB",
+    "FOB_Price": "Free",
+    "Description": "Support Web Browser control on PC/iPAD, multiple user sync. management"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "4x2 HDMI 4K@60 Matrix Switcher",
+    "Model": "HM4x2",
+    "FOB_Price": 110.0,
+    "Description": "HDMI 2.0, HDCP 2.2 / HDCP 1.4 and DVI 1.0 compliant\nFour 18G HDMI 2.0 video inputs supporting up to 4K60 444 resolution\nTwo 18G HDMI 2.0 video outputs supporting up to 4K60 444 resolution\nBoth outputs can be individually scaled for 4K→1080p or HDBaseT mode\nAutomatic RS232, CEC and IR control of the display device power state\nTwo sets of de-embedded audio analogue and TosLink outputs, for both outputs\nARC decoding to the TosLink audio outputs only\nTest Pattern mode for testing output signal integrity to the display\nBuilt-in Web GUI for LAN control\nFour methods of control: Front panel, RS232, IR and LAN"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "4x4 HDMI 4K@60 Matrix Switcher",
+    "Model": "HM4x4",
+    "FOB_Price": 143.0,
+    "Description": "HDMI 2.0, HDCP 2.2 / HDCP 1.4 and DVI 1.0 compliant\nFour 18G HDMI 2.0 video inputs support up to 4K60 444 resolution\nFour 18G HDMI 2.0 video outputs support up to 4K60 444 resolution\nFour outputs can be individually scaled for 4K→1080p\nDe-embedded audio to analog L/R and Coaxial ports output\nARC audio return to the coaxial ports output only\nBuilt-in Web GUI for TCP/IP control\nAdvanced EDID management supported\nFour methods of control: Front panel, RS-232, IR remote and TCP/IP \nCompact design for easy and flexible installation"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "8x8 HDMI 4K@60 Matrix Switcher",
+    "Model": "HM8x8",
+    "FOB_Price": 425.0,
+    "Description": "HDMI 2.0b, HDCP 2.2 and HDCP 1.4 compliant\nVideo resolution up to 4K2K@60Hz (YUV 4:4:4) on all HDMI ports\nSupport 18Gbps video bandwidth\nDolby Vision, HDR10+ and HLG are supported.\nSupport 4K->1080P Down Scaler for each output port\nHDMI audio pass-through up to 7.1CH HD audio (LPCM, Dolby TrueHD and DTS-HD Master Audio)\nAudio de-embedded is supported via analog and coax ports\nARC, CEC and smart EDID management are supported\n1U rack mounted design with front panel OLED display\nControl via front panel buttons, IR remote, RS-232, LAN and Web GUI"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "16x16 HDMI 4K@60 Matrix Switcher",
+    "Model": "HM16x16",
+    "FOB_Price": 700.0,
+    "Description": "HDMI 2.0b, HDCP 2.2/1.x and DVI 1.0 compliant\nVideo resolution up to 4K2K@60Hz (YUV 4:4:4) on all HDMI ports\nSupport 18Gbps video bandwidth\nHDR, HDR10, HDR10+, Dolby Vision and HLG are supported.\nSupport 4K->1080P Down Scaler for each output port\nHDMI audio pass-through up to 7.1CH HD audio (LPCM, Dolby TrueHD and DTS-HD Master Audio)\nAudio de-embedded is supported via coax ports\nARC, CEC and smart EDID management are supported\n1U rack mounted design with front panel OLED display\nControl via front panel buttons, IR remote, RS-232, LAN and Web GUI"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "4x4 HDMI 4K@30 Seamless Matrix Switcher",
+    "Model": "HMS4x4",
+    "FOB_Price": 114.0,
+    "Description": "1. Support seamless and fast switching from multiple inputs to multiple outputs;;\n2. Support input and output support HDMI1.4, the highest resolution is 3840x2160@30Hz;\n3. The input and output color spaces support RGB4:4:4, YCbCr4:4:4, YCbCr4:2:2, etc.;\n4. Input 7 built-in EDIDs, 1920x1080@60Hz dual channel (default), support custom EDID;\n5. Input compatible DVI/HDMI signals;\n6. The output supports combination port, with 9 default output resolutions available;\n7. The output signal combination port format supports HDMI and DVI;\n8. Support power-off memory function;\n9. Supports continuous hot plugging of HDMI interface;\n10. Support standby and low power consumption;\n11. Supports two-way serial port control, panel button control, and optional network port control;\n12. 1U height 19-inch standard cabinet installation chassis;"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "8x8 HDMI 4K@30 Seamless Matrix Switcher",
+    "Model": "HMS8x8",
+    "FOB_Price": 258.0,
+    "Description": "1. Support seamless and fast switching from multiple inputs to multiple outputs;;\n2. Support input and output support HDMI1.4, the highest resolution is 3840x2160@30Hz;\n3. The input and output color spaces support RGB4:4:4, YCbCr4:4:4, YCbCr4:2:2, etc.;\n4. Input 7 built-in EDIDs, 1920x1080@60Hz dual channel (default), support custom EDID;\n5. Input compatible DVI/HDMI signals;\n6. The output supports combination port, with 9 default output resolutions available;\n7. The output signal combination port format supports HDMI and DVI;\n8. Support power-off memory function;\n9. Supports continuous hot plugging of HDMI interface;\n10. Support standby and low power consumption;\n11. Supports two-way serial port control, panel button control, and optional network port control;\n12. 1U height 19-inch standard cabinet installation chassis;"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "16x16 HDMI 4K@30 Seamless Matrix Switcher",
+    "Model": "HMS16x16",
+    "FOB_Price": 458.0,
+    "Description": "1. Support seamless and fast switching from multiple inputs to multiple outputs;;\n2. Support input and output support HDMI1.4, the highest resolution is 3840x2160@30Hz;\n3. The input and output color spaces support RGB4:4:4, YCbCr4:4:4, YCbCr4:2:2, etc.;\n4. Input 7 built-in EDIDs, 1920x1080@60Hz dual channel (default), support custom EDID;\n5. Input compatible DVI/HDMI signals;\n6. The output supports combination port, with 9 default output resolutions available;\n7. The output signal combination port format supports HDMI and DVI;\n8. Support power-off memory function;\n9. Supports continuous hot plugging of HDMI interface;\n10. Support standby and low power consumption;\n11. Supports two-way serial port control, panel button control, and optional network port control;\n12. 1U height 19-inch standard cabinet installation chassis;"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "4x4 HDMI 4K@60 Seamless Matrix Switcher",
+    "Model": "HMS4x4S",
+    "FOB_Price": 539.0,
+    "Description": "4 HDMI Input and 4 HDMI Output\nHDMI 2.0 and HDCP 2.2 compliant\nSupport 18 Gbps video bandwidth\nSupport video resolution up to 4K60 4:4:4\nColor space: RGB, YCbCr 4:4:4, YCbCr 4:2:2\nSupport seamless switching, video wall function\nSupport CEC management \nSupport audio matrix and IR matrix function\nSupport external L/R audio insert on HDMI stream\nSupport EDID management\nSupport front panel, RS232, TCP/IP (LAN 10M/100M) control\nSupport video wall function"
+  },
+  {
+    "type": "Fixed HDMI Matrix Switcher",
+    "Item": "8x8 HDMI 4K@60 Seamless Matrix Switcher",
+    "Model": "HMS8x8S",
+    "FOB_Price": 876.0,
+    "Description": "8 HDMI Input and 8 HDMI Output\nSupport t HDMI 2.0/HDCP 2.2;\nSupport 18 Gbps video bandwidth\nSupport seamless switching;\nSupport IR matrix switching;\nSupport audio de-embedding;\nSupport external analog audio embedding into HDMI stream;\nSupport EDID management;\nHDMI video output resolution supports the following:\n3840x2160@60, 3840x2160@30,1920x1080@60,1280x720@60,\n1920x1200@60,1360x768@60,1280x1024@60, 1024x768@60;\nSupport button control, serial port control, and network port control;\nSupport video wall function"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX0808",
+    "Model": "iSEMC-MX08",
+    "FOB_Price": 340.0,
+    "Description": "2U chassis, 8*8 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX1616",
+    "Model": "iSEMC-MX16",
+    "FOB_Price": 480.0,
+    "Description": "3U chassis, 16*16 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX3232",
+    "Model": "iSEMC-MX32",
+    "FOB_Price": 1070.0,
+    "Description": "5U chassis, 32*32 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX6464",
+    "Model": "iSEMC-MX64",
+    "FOB_Price": 4600.0,
+    "Description": "10U chassis, 64*64 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX9696",
+    "Model": "iSEMC-MX96",
+    "FOB_Price": 12000.0,
+    "Description": "20U chassis, 96*96 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX144144",
+    "Model": "iSEMC-MX144",
+    "FOB_Price": 15000.0,
+    "Description": "28U chassis, 144*144 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "iSEMC-MX160160",
+    "Model": "iSEMC-MX160",
+    "FOB_Price": 17500.0,
+    "Description": "32U chassis, 160*160 hybrid matrix, 110V/220V wide voltage design, the product has the following features:\n1.Support HDMI, SVI, SDI, VGA, AV, CVBS, YPBPR, HDBaseT, optical fiber signal input and output\n2. The output supports 36 resolutions, supports 1080P seamless output, and supports 4K seamless output.\n3.Support input signal preview\n4. Support input and output signal detection\n5.Support EDID, HDCP management\n6.Support RS232, button, TCP/IP control\n7.Support simple picture splicing\n8. Support input signal character superposition\n9.Support scene call and save\n10. Support B\\S architecture web page control"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel 4K HDMI input card",
+    "Model": "INQU-4K-HDMI",
+    "FOB_Price": 210.0,
+    "Description": "HDMI single card 4-channel 4K seamless input board:\n1.Support HDMI1.4, HDCP2.2\n2. The maximum resolution supports 4096*2160@60HZ 4:2:2 (YUV)\n3. Input supports character overlay function (character size, color, transparency, position)\n4. Support adjusting input image brightness, contrast, chroma, sharpness, color temperature, ratio, and mode through commands\n5. Support independent transmission of audio signals"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel AV VGA input card",
+    "Model": "INQU-AV-VGA",
+    "FOB_Price": 164.0,
+    "Description": "Single card four-channel VGA input card, the product has the following characteristics:\n1. Can be commanded to input VGA (default), S-VIDEO, C-VIDEO, YCBCR\n2. Input supports audio embedding\n3. Input supports character overlay\n4. Input supports screen cutting"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel Multi Func DVI input card",
+    "Model": "INQU-DVI",
+    "FOB_Price": 102.0,
+    "Description": "Single card four-channel DVI universal input card, the product has the following characteristics:\n1.Support HDMI, DVI-D, DVI-I, VGA, YPBPR, C-VIDEO (CVBS composite video signal)\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4.Support HDMI1.3, HDCP protection protocol\n5. Input supports chroma, brightness, contrast, color temperature and sharpness value settings"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel SDI input card",
+    "Model": "INQU-SDI",
+    "FOB_Price": 179.0,
+    "Description": "Single card four-way SDI input card, the product has the following characteristics:\n1.Support 3G-SDI, HD-SDI, SDI signals\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4. Loop-out supports 100-meter transmission of SDI signals"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel HDMI Input card",
+    "Model": "INQU-HDMI",
+    "FOB_Price": 102.0,
+    "Description": "Single card four-channel HDMI input card, the product has the following characteristics:\n1.Support HDMI, DVI-D, up to 1080P\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4.Support HDMI1.3, HDCP protection protocol\n5. Input supports chroma, brightness, contrast, color temperature and sharpness value settings\n6. Input supports audio embedding function"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel HDMI+SDI Input card",
+    "Model": "ITQU-HDSD",
+    "FOB_Price": 160.0,
+    "Description": "Single card two-channel HDMI/SDI input card, the product has the following features:\nHDMI part:\n1.Support HDMI, DVI-D\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4.Support HDMI1.3, HDCP protection protocol\n5. Input supports chroma, brightness, contrast, color temperature and sharpness value settings\n6. Input supports audio embedding function\nSDI part:\n1.Support 3G-SDI, HD-SDI, SDI signals\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4. Loop-out supports 100-meter transmission of SDI signals"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel Fiber input card",
+    "Model": "INQU-Fi",
+    "FOB_Price": 610.0,
+    "Description": "Single card four-channel optical fiber signal input card, the product has the following characteristics:\n1. Supports fiber optic single-mode and multi-mode signals and can be used with FH32 adapoter\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4.Support HDMI1.3, HDCP protection protocol\n5. Input supports chroma, brightness, contrast, color temperature and sharpness value settings\n6. The maximum transmission distance of single-mode is: 2KM; the maximum transmission distance of multi-mode is: 300M"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel HDBT input card",
+    "Model": "INQU-HDBT",
+    "FOB_Price": 285.0,
+    "Description": "Single card four-channel HDBT input card, the product has the following characteristics:\n1. Support HDMI, DVI-D, used with HDBT Extender\n2. Input supports character overlay function, up to 1080P input\n3.Support HDMI1.3, HDCP protection protocol\n4. Input supports chroma, brightness, contrast, color temperature and sharpness value settings\n5. Input supports audio embedding function\n6. The maximum transmission distance is 70 meters (CAT5E line)"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel 4K HDMI Output card",
+    "Model": "OTQU-4K-HDMI",
+    "FOB_Price": 150.0,
+    "Description": "HDMI single card 4-channel 4K seamless output board:\n1.Support HDMI1.4, HDCP2.2\n2. The maximum resolution supports 4096*2160@60HZ 4:2:2 (YUV)\n3. Output supports 8 resolutions\n4. The output supports 10 meters transmission distance\n5. Support independent transmission of audio signals (not connected to the display)"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel VGA Output card",
+    "Model": "OTQU-VGA",
+    "FOB_Price": 165.0,
+    "Description": "Single card four-channel VGA seamless output card, the product has the following characteristics:\n1. Output supports VGA, YPBPR, C-VIDEO\n2. When the output is C-VIDEO or YPBPR, the signal supports image scaling function\n3. Output supports up to 36 resolutions\n4. Output supports audio de-embedding\n5. Can be used with other input cards to achieve seamless switching\n6. Output supports simple splicing"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel Multi Func DVI Output card",
+    "Model": "OTQU-DVI",
+    "FOB_Price": 150.0,
+    "Description": "Single card four-channel DVI universal seamless output card, the product has the following characteristics:\n1. Set the output to HDMI, DVI-D, DVI-I, VGA, YPBPR, C-VIDEO (CVBS composite video signal) through instructions\n2. Output supports HDCP, EDID management\n3. Output supports up to 36 resolutions\n4. When the output is composite video signal, it can be set to PAL, NTSC format\n5. Can be used with other input cards to achieve seamless switching\n6. Output supports simple splicing"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel SDI Output card",
+    "Model": "OTQU-SDI",
+    "FOB_Price": 207.0,
+    "Description": "Single card four-channel SDI seamless output card, the product has the following features:\n1. Output supports 3G-SDI, HD-SDI, SDI signals\n2. Can be used with other input cards to achieve seamless switching\n3.Support signal loop-out"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel HDMI Output card",
+    "Model": "OTQU-HDMI",
+    "FOB_Price": 155.0,
+    "Description": "Single card four-channel HDMI seamless output card, the product has the following features:\n1. Output supports HDMI, DVI-D\n2. Output supports HDCP, EDID management\n3. Output supports up to 36 resolutions\n4. Output supports audio de-embedding\n5. Can be used with other input cards to achieve seamless switching\n6. Output supports simple splicing"
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel Fiber Output card",
+    "Model": "OTQU-Fi",
+    "FOB_Price": 688.0,
+    "Description": "Single card four-channel optical fiber signal seamless output card, the product has the following characteristics:\n1. Supports optical fiber single-mode and multi-mode signals, and can be used with FH32 Adapoter\n2. The board supports automatic identification of input signals\n3. Input supports character overlay function\n4.Support HDMI1.3, HDCP protection protocol\n5. Output supports chroma, brightness and contrast adjustment\n6. The maximum transmission distance of single-mode is: 2KM. The maximum transmission distance of multi-mode is: 300M."
+  },
+  {
+    "type": "Modular Hybrid Matrix Switcher",
+    "Item": "Quad-Channel HDBT Output card",
+    "Model": "OTQU-HDBT",
+    "FOB_Price": 307.0,
+    "Description": "Single card four-channel HDBT seamless output card, the product has the following features:\n1. Support HDMI, DVI-D, used with HDBT Extender\n2.Support HDMI1.3, HDCP protection protocol\n3. The output supports audio de-embedding function\n4. The maximum transmission distance is 70 meters (CAT5E line)\n5. Output supports simple splicing"
+  }
+]

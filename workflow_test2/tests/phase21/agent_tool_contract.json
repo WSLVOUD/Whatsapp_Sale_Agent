@@ -1,0 +1,17 @@
+{
+  "get_LCDs": ["lcd_type", "ChatID"],
+  "get_LEDs": ["led_type", "ChatID"],
+  "get_controller": [],
+  "get_ifp": ["ifp_type", "ChatID"],
+  "hand_off": ["ChatID", "recipient"],
+  "read_activate": [],
+  "read_force_order": [],
+  "read_maintance": ["customer_type"],
+  "search_company": ["company_name", "ChatID", "company_website"],
+  "send_brochure": ["ChatID", "screen_type", "product_type", "scenario", "install"],
+  "send_case_video": ["screen_type", "ChatID"],
+  "send_ifp_pdf": ["ifp_type", "ChatID"],
+  "send_testimonial_video": ["ChatID"],
+  "text2img": ["prompt", "ChatID"],
+  "update_info": ["ChatID", "user_info", "project_info"]
+}

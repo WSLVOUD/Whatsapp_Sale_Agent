@@ -1,0 +1,483 @@
+[
+  {
+    "Type": "Indoor Wall Mount Horizontal",
+    "Picture": "./imgs/DS_W.png",
+    "Specs": {
+      "21.5": {
+        "Model": "DS-W21",
+        "Unit_Price": 223.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 241.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "27": {
+        "Model": "DS-W27",
+        "Unit_Price": 258.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 275.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "32": {
+        "Model": "DS-W32",
+        "Unit_Price": 237.0,
+        "Unit_Price+Infrared__Touch": 310.0,
+        "Unit_Price+Capacitive__Touch": 331.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "43": {
+        "Model": "DS-W43",
+        "Unit_Price": 289.0,
+        "Unit_Price+Infrared__Touch": 378.0,
+        "Unit_Price+Capacitive__Touch": 440.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "49": {
+        "Model": "DS-W49",
+        "Unit_Price": 341.0,
+        "Unit_Price+Infrared__Touch": 440.0,
+        "Unit_Price+Capacitive__Touch": 544.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "55": {
+        "Model": "DS-W55",
+        "Unit_Price": 367.0,
+        "Unit_Price+Infrared__Touch": 470.0,
+        "Unit_Price+Capacitive__Touch": 591.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-W65",
+        "Unit_Price": 565.0,
+        "Unit_Price+Infrared__Touch": 605.0,
+        "Unit_Price+Capacitive__Touch": 787.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "75": {
+        "Model": "DS-W75",
+        "Unit_Price": 700.0,
+        "Unit_Price+Infrared__Touch": 782.0,
+        "Unit_Price+Capacitive__Touch": 1256.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "86": {
+        "Model": "DS-W86",
+        "Unit_Price": 909.0,
+        "Unit_Price+Infrared__Touch": 943.0,
+        "Unit_Price+Capacitive__Touch": 1342.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "98": {
+        "Model": "DS-W98",
+        "Unit_Price": 1460.0,
+        "Unit_Price+Infrared__Touch": 1533.0,
+        "Unit_Price+Capacitive__Touch": 2731.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "110": {
+        "Model": "DS-W110",
+        "Unit_Price": 4553.0,
+        "Unit_Price+Infrared__Touch": 4674.0,
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+  {
+    "Type": "Indoor Floor Stand Vertical",
+    "Picture": "./imgs/DS_P.png",
+    "Specs": {
+      "43": {
+        "Model": "DS-P43",
+        "Unit_Price": 418.0,
+        "Unit_Price+Infrared__Touch": 451.0,
+        "Unit_Price+Capacitive__Touch": 516.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "49": {
+        "Model": "DS-P49",
+        "Unit_Price": 478.0,
+        "Unit_Price+Infrared__Touch": 534.0,
+        "Unit_Price+Capacitive__Touch": 631.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "55": {
+        "Model": "DS-P55",
+        "Unit_Price": 522.0,
+        "Unit_Price+Infrared__Touch": 539.0,
+        "Unit_Price+Capacitive__Touch": 683.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-P65",
+        "Unit_Price": 634.0,
+        "Unit_Price+Infrared__Touch": 695.0,
+        "Unit_Price+Capacitive__Touch": 916.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "75": {
+        "Model": "DS-P75",
+        "Unit_Price": 1065.0,
+        "Unit_Price+Infrared__Touch": 1134.0,
+        "Unit_Price+Capacitive__Touch": 1360.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "86": {
+        "Model": "DS-P86",
+        "Unit_Price": 1377.0,
+        "Unit_Price+Infrared__Touch": 1447.0,
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "3840x2160@60hz"
+      },
+      "98": {
+        "Model": "DS-P98",
+        "Unit_Price": 2071.0,
+        "Unit_Price+Infrared__Touch": 2141.0,
+        "Unit_Price+Capacitive__Touch": 3807.0,
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+  {
+    "Type": "Indoor Floor Stand Vertical(Double Side)",
+    "Picture": "./imgs/DS_DFixed.png",
+    "Specs": {
+      "55": {
+        "Model": "DS-D55",
+        "Unit_Price": 1344.0,
+        "Unit_Price+Infrared__Touch": 1448.0,
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-D65",
+        "Unit_Price": 1646.0,
+        "Unit_Price+Infrared__Touch": 1750.0,
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "3840x2160@60hz"
+      },
+      "75": {
+        "Model": "DS-D75",
+        "Unit_Price": 1924.0,
+        "Unit_Price+Infrared__Touch": 2063.0,
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+  {
+    "Type": "Indoor Floor Stand Vertical(Rotation)",
+    "Picture": "./imgs/DS_DRotate.png",
+    "Specs": {
+      "55": {
+        "Model": "DS-D55",
+        "Unit_Price": 1013.0,
+        "Unit_Price+Infrared__Touch": 1100.0,
+        "Unit_Price+Capacitive__Touch": 1290.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-D65",
+        "Unit_Price": 1256.0,
+        "Unit_Price+Infrared__Touch": 1342.0,
+        "Unit_Price+Capacitive__Touch": 1551.0,
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+  {
+    "Type": "Indoor Horizontal",
+    "Picture": "./imgs/DS_M.png",
+    "Specs": {
+      "21.5": {
+        "Model": "DS-M21R",
+        "Unit_Price": 275.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 293.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "27": {
+        "Model": "DS-M27R",
+        "Unit_Price": 310.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 327.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "32": {
+        "Model": "DS-M32R",
+        "Unit_Price": 289.0,
+        "Unit_Price+Infrared__Touch": 362.0,
+        "Unit_Price+Capacitive__Touch": 383.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "43": {
+        "Model": "DS-M43R",
+        "Unit_Price": 341.0,
+        "Unit_Price+Infrared__Touch": 430.0,
+        "Unit_Price+Capacitive__Touch": 492.0,
+        "Remark": "1920x1080@60hz"
+      },
+      "49": {
+        "Model": "DS-M49R",
+        "Unit_Price": 393.0,
+        "Unit_Price+Infrared__Touch": 492.0,
+        "Unit_Price+Capacitive__Touch": 579.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "55": {
+        "Model": "DS-M55R",
+        "Unit_Price": 419.0,
+        "Unit_Price+Infrared__Touch": 522.0,
+        "Unit_Price+Capacitive__Touch": 643.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-M65R",
+        "Unit_Price": 617.0,
+        "Unit_Price+Infrared__Touch": 657.0,
+        "Unit_Price+Capacitive__Touch": 839.0,
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+    {    
+    "Type": "Transparent OLED Horizontal",
+    "Picture": "./imgs/OLED_H.png",
+    "Specs": {
+      "55.0": {
+        "Model": "OL55",
+        "Unit_Price": "N/A",
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 4141.0,
+        "Remark": "1920x1080@60hz"
+      }
+    }
+  },
+  {    
+    "Type": "Transparent OLED Lifting",
+    "Picture": "./imgs/OLED_L.png",
+    "Specs": {
+      "55.0": {
+        "Model": "OLT55",
+        "Unit_Price": "N/A",
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 5341.0,
+        "Remark": "1920x1080@60hz"
+      }
+    }
+  },
+  {    
+    "Type": "Transparent OLED Cabinet",
+    "Picture": "./imgs/OLED_C.png",
+    "Specs": {
+      "55.0": {
+        "Model": "OLC55",
+        "Unit_Price": "N/A",
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 4841.0,
+        "Remark": "1920x1080@60hz"
+      }
+    }
+  },
+    {
+    "Type": "OutdoornWall Mount or Suspension",
+    "Picture": "./imgs/DS_OD.png",
+    "Specs": {
+      "55": {
+        "Model": "DS-OD55",
+        "Unit_Price": 1100.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 1221.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-OD65",
+        "Unit_Price": 1444.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 1612.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "75": {
+        "Model": "DS-OD75",
+        "Unit_Price": 2416.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 2632.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "86": {
+        "Model": "DS-OD86",
+        "Unit_Price": 3009.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 3244.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "98": {
+        "Model": "DS-OD98",
+        "Unit_Price": 6789.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 7425.0,
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+    {
+    "Type": "Outdoor Floor Stand Vertical",
+    "Picture": "./imgs/DS_OF.png",
+    "Specs": {
+      "55": {
+        "Model": "DS-OF55",
+        "Unit_Price": 1120.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 1240.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "65": {
+        "Model": "DS-OF65",
+        "Unit_Price": 1482.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 1650.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "75": {
+        "Model": "DS-OF75",
+        "Unit_Price": 2418.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 2634.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "86": {
+        "Model": "DS-OF86",
+        "Unit_Price": 3086.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 3321.0,
+        "Remark": "3840x2160@60hz"
+      },
+      "98": {
+        "Model": "DS-OF98",
+        "Unit_Price": 6789.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": 7425.0,
+        "Remark": "3840x2160@60hz"
+      }
+    }
+  },
+    {
+    "Type": "Elevator AD Wall Mount E Series",
+    "Picture": "./imgs/DS_E.png",
+    "Specs": {
+      "18.5": {
+        "Model": "DS-E18",
+        "Unit_Price": 245.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      },
+      "21.5": {
+        "Model": "DS-E21",
+        "Unit_Price": 242.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      },
+      "23.6": {
+        "Model": "DS-E23",
+        "Unit_Price": 269.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      },
+      "27": {
+        "Model": "DS-E27",
+        "Unit_Price": 294.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      },
+      "32": {
+        "Model": "DS-E32",
+        "Unit_Price": 321.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      }
+    }
+  },
+    {
+    "Type": "Elevator AD Wall Mount A Series",
+    "Picture": "./imgs/DS_A.png",
+    "Specs": {
+      "18.5+10.1": {
+        "Model": "DS-A18",
+        "Unit_Price": 318.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      },
+      "21.5+19.1": {
+        "Model": "DS-A21",
+        "Unit_Price": 509.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "1920x1080@60hz"
+      }
+    }
+  },
+    {
+    "Type": "Cloud Media Player",
+    "Picture": null,
+    "Specs": {
+      "WP88": {
+        "Model": "WP88",
+        "Unit_Price": 204.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "Android 10"
+      },
+      "WP99": {
+        "Model": "WP99",
+        "Unit_Price": 258.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": "Android 10"
+      }
+    }
+  },
+    {    
+    "Type": "Queuing System Number taking device",
+    "Picture": "./imgs/NTD1.png",
+    "Specs": {
+      "NTD1": {
+        "Model": "NTD1",
+        "Unit_Price": 1146.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": ""
+      }
+    }
+  },
+   {
+    "Type": "Queuing System LCD Screen",
+    "Picture": "./imgs/QSL.png",
+    "Specs": {
+      "QSL": {
+        "Model": "QSL",
+        "Unit_Price": 691.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": ""
+      }
+    }
+  },
+   {
+    "Type": "Queuing System Calling device",
+    "Picture": "./imgs/QSC.png",
+    "Specs": {
+      "QSC": {
+        "Model": "QSC",
+        "Unit_Price": 100.0,
+        "Unit_Price+Infrared__Touch": "N/A",
+        "Unit_Price+Capacitive__Touch": "N/A",
+        "Remark": ""
+      }
+    }
+  }
+]

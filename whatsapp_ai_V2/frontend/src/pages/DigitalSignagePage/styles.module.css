@@ -1,0 +1,22 @@
+.page { height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+.topBar { display: flex; align-items: center; justify-content: space-between; padding: 12px 28px; background: #fff; border-bottom: 1px solid #e2e8f0; flex-shrink: 0; }
+.topLeft { display: flex; align-items: center; gap: 16px; }
+.title { font-size: 20px; font-weight: 700; color: #1e293b; }
+.count { font-size: 13px; color: #94a3b8; }
+.filterBar { padding: 12px 28px; background: #fff; border-bottom: 1px solid #f1f5f9; flex-shrink: 0; }
+.filterRow { display: flex; align-items: center; gap: 24px; }
+.filterItem { display: flex; align-items: center; gap: 8px; }
+.filterLabel { font-size: 13px; color: #64748b; white-space: nowrap; }
+.content { flex: 1; padding: 20px 28px; overflow: auto; background: #f1f5f9; }
+.productGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.productCard { border-radius: 10px; overflow: hidden; transition: box-shadow 0.2s, transform 0.2s; }
+.productCard:hover { box-shadow: 0 4px 18px rgba(79, 110, 247, 0.15); transform: translateY(-2px); }
+.cardImage { width: 100%; height: 160px; background: #f8fafc; display: flex; align-items: center; justify-content: center; border-radius: 6px; margin-bottom: 10px; overflow: hidden; }
+.cardName { font-size: 14px; font-weight: 600; color: #1e293b; margin-bottom: 4px; line-height: 1.4; }
+.cardSpecs { }
+.paginationWrap { display: flex; justify-content: center; margin-top: 24px; padding-bottom: 16px; }
+.empty { margin-top: 80px; }
+@media (max-width: 768px) {
+  .topBar { padding: 12px 16px; } .filterBar { padding: 10px 16px; } .content { padding: 12px 16px; }
+  .productGrid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+}

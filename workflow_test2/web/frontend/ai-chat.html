@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>AI聊天记录查询</title>
+  <link rel="stylesheet" href="css/ai-chat.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- 顶部标题栏 -->
+    <div class="header">
+      <div class="header-left">
+        <span style="font-size: 1.2rem;">🤖</span>
+        <h1>AI 聊天记录查询</h1>
+      </div>
+      <span class="back-hint">查询客户与AI的对话记录</span>
+    </div>
+
+    <!-- 查询输入栏 -->
+    <div class="search-bar">
+      <input
+        type="text"
+        class="search-input"
+        id="phoneInput"
+        placeholder="输入客户电话号码，如 243977650831"
+        maxlength="20"
+        autofocus
+      >
+      <button class="btn-search" id="btnSearch" onclick="doSearch()">🔍 查询</button>
+    </div>
+
+    <!-- 聊天主体 -->
+    <div class="chat-body">
+      <!-- 联系人头部 -->
+      <div class="chat-header" id="chatHeader" style="display:none;">
+        <div class="chat-header-avatar">🤖</div>
+        <div class="chat-header-name" id="chatHeaderName">AI 助手</div>
+      </div>
+
+      <!-- 占位提示 -->
+      <div class="placeholder" id="placeholder">
+        <div class="placeholder-icon">💬</div>
+        <div>输入客户电话号码，点击查询<br>即可查看该客户与AI的聊天记录</div>
+      </div>
+
+      <!-- 加载中 -->
+      <div class="loading" id="loading" style="display:none;">⏳ 加载中...</div>
+
+      <!-- 聊天消息列表 -->
+      <div class="chat-messages" id="chatMessages" style="display:none;"></div>
+    </div>
+  </div>
+
+  <script src="js/api-client.js"></script>
+  <script src="js/dom-safe.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script>
+    (function() {
+      const phoneInput = document.getElementById('phoneInput');
+      const chatHeader = document.getElementById('chatHeader');
+      const chatHeaderName = document.getElementById('chatHeaderName');
+      const placeholder = document.getElementById('placeholder');
+      const loading = document.getElementById('loading');
+      const chatMessages = document.getElementById('chatMessages');
+
+      // 回车键触发查询
+      phoneInput.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') doSearch();
+      });
+
+      /**
+       * 执行查询
+       */
+      window.doSearch = async function() {
+        const phone = phoneInput.value.trim();
+
+        if (!phone) {
+          placeholder.innerHTML = '<div class="placeholder-icon">⚠️</div><div>请输入客户电话号码</div>';
+          placeholder.style.display = 'flex';
+          loading.style.display = 'none';
+          chatMessages.style.display = 'none';
+          chatHeader.style.display = 'none';
+          return;
+        }
+
+        // 切换到加载状态
+        placeholder.style.display = 'none';
+        loading.style.display = 'flex';
+        chatMessages.style.display = 'none';
+        chatHeader.style.display = 'none';
+
+        try {
+          const data = await fetchAiChatHistory(phone, 80);
+
+          loading.style.display = 'none';
+
+          if (data.status === 'success' && data.list_data && data.list_data.length > 0) {
+            chatHeader.style.display = 'flex';
+            chatHeaderName.textContent = '🤖 与 ' + phone + ' 的AI对话';
+            chatMessages.style.display = 'flex';
+            renderChatHistory(data.list_data);
+          } else if (data.status === 'success' && (!data.list_data || data.list_data.length === 0)) {
+            placeholder.innerHTML = '<div class="placeholder-icon">📭</div><div>该客户暂无AI聊天记录</div>';
+            placeholder.style.display = 'flex';
+            chatMessages.style.display = 'none';
+            chatHeader.style.display = 'none';
+          } else {
+            placeholder.innerHTML = '<div class="placeholder-icon">📭</div><div>暂无聊天记录</div>';
+            placeholder.style.display = 'flex';
+            chatMessages.style.display = 'none';
+            chatHeader.style.display = 'none';
+          }
+        } catch (err) {
+          console.error('加载AI聊天记录失败:', err);
+          loading.style.display = 'none';
+          placeholder.innerHTML = '<div class="placeholder-icon">❌</div><div>加载失败，请检查网络</div>';
+          placeholder.style.display = 'flex';
+          chatMessages.style.display = 'none';
+          chatHeader.style.display = 'none';
+        }
+      };
+
+      /**
+       * 过滤掉 chat 内容中的 "user: " 或 "ai: " 前缀
+       */
+      function stripRolePrefix(chat) {
+        if (!chat) return '';
+        return chat.replace(/^(user|ai):\s*/i, '');
+      }
+
+      /**
+       * 判断是否为媒体URL
+       */
+      function isMediaUrl(str) {
+        return /ultramsgmedia/i.test(str);
+      }
+
+      function safeMediaUrl(str) {
+        if (window.DomSafe && typeof DomSafe.safeUrl === 'function') return DomSafe.safeUrl(str);
+        return /^https?:\/\//i.test(String(str || '')) ? String(str) : '';
+      }
+
+      // Phase 33：媒体节点用 DOM API 构建，禁止把消息内容拼进 src/onclick/onerror。
+      function buildMediaNode(url, bubble) {
+        var isVideo = /\.(mp4|mov|avi|mkv|webm)(\?.*)?$/i.test(url);
+        if (isVideo) {
+          var a = document.createElement('a');
+          a.href = url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = '🎬 点击查看视频';
+          bubble.appendChild(a);
+          return;
+        }
+        var img = document.createElement('img');
+        img.src = url;
+        img.alt = '图片';
+        img.loading = 'lazy';
+        img.addEventListener('click', function () { window.open(url, '_blank', 'noopener'); });
+        img.addEventListener('error', function () {
+          img.remove();
+          var link = document.createElement('a');
+          link.href = url;
+          link.target = '_blank';
+          link.rel = 'noopener';
+          link.textContent = '📷 点击查看视频/文档';
+          bubble.appendChild(link);
+        });
+        bubble.appendChild(img);
+      }
+
+      /**
+       * 格式化时间为简短显示
+       * 输入 "2026-05-02 03:50:31" → 如果今天显示 "03:50"，否则显示 "05/02 03:50"
+       */
+      function formatTime(timeStr) {
+        if (!timeStr) return '';
+        var parts = timeStr.split(' ');
+        if (parts.length < 2) return timeStr;
+        var datePart = parts[0];   // "2026-05-02"
+        var timePart = parts[1];   // "03:50:31"
+        var shortTime = timePart.substring(0, 5); // "03:50"
+
+        var today = new Date();
+        var todayStr = today.getFullYear() + '-' +
+          String(today.getMonth() + 1).padStart(2, '0') + '-' +
+          String(today.getDate()).padStart(2, '0');
+
+        if (datePart === todayStr) {
+          return shortTime;
+        }
+        var dateSegments = datePart.split('-');
+        return dateSegments[1] + '/' + dateSegments[2] + ' ' + shortTime;
+      }
+
+      /**
+       * 渲染聊天记录
+       */
+      function renderChatHistory(messages) {
+        chatMessages.innerHTML = '';
+
+        messages.forEach(function(msg) {
+          var isReceived = msg.role === 'user';
+          var rowClass = isReceived ? 'received' : 'sent';
+          var avatarIcon = isReceived ? '👤' : '🤖';
+
+          // 消息行容器
+          var row = document.createElement('div');
+          row.className = 'chat-bubble-row ' + rowClass;
+
+          // 气泡内容：过滤掉 "user: " / "ai: " 前缀
+          var cleanChat = stripRolePrefix(msg.chat);
+
+          var avatar = document.createElement('div');
+          avatar.className = 'chat-avatar';
+          avatar.textContent = avatarIcon;
+
+          var wrapper = document.createElement('div');
+          wrapper.className = 'chat-bubble-wrapper';
+
+          var bubble = document.createElement('div');
+          bubble.className = 'chat-bubble';
+
+          if (isMediaUrl(cleanChat)) {
+            var url = safeMediaUrl(cleanChat);
+            if (url) buildMediaNode(url, bubble);
+            else bubble.textContent = cleanChat;
+          } else {
+            bubble.textContent = cleanChat;
+          }
+
+          // 时间
+          var timeDisplay = formatTime(msg.time);
+          var timeEl = document.createElement('div');
+          timeEl.className = 'chat-time';
+          timeEl.textContent = timeDisplay;
+          if (timeDisplay) wrapper.appendChild(timeEl);
+
+          wrapper.insertBefore(bubble, wrapper.firstChild);
+          row.appendChild(avatar);
+          row.appendChild(wrapper);
+          chatMessages.appendChild(row);
+        });
+
+        // 滚动到底部（最新消息）
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      /**
+       * HTML转义
+       */
+      function escapeHtml(str) {
+        if (window.DomSafe && typeof DomSafe.escapeHtml === 'function') return DomSafe.escapeHtml(str);
+        if (str === null || str === undefined) return '';
+        return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      // 支持 URL 参数 ?phone=xxx 自动填入并查询
+      (function autoFromUrl() {
+        const params = new URLSearchParams(window.location.search);
+        const phoneFromUrl = params.get('phone');
+        if (phoneFromUrl) {
+          phoneInput.value = decodeURIComponent(phoneFromUrl);
+          window.doSearch();
+        }
+      })();
+    })();
+  </script>
+</body>
+</html>

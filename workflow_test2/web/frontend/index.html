@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>WhatsApp 客户跟进管理</title>
+  <link rel="stylesheet" href="css/main.css?v=20261130-3">
+  <link rel="prefetch" href="email.html" as="document">
+</head>
+<body>
+<div class="app-container">
+  <div class="header">
+    <h1>📋 客户跟进工作台</h1>
+    <div style="display: flex; align-items: center; gap: 12px; position: relative;">
+      <button class="notification-btn" id="autoClaimBtn" title="自动捞起公海（每24小时一次）" style="background:#e8f7ee;color:#166534;display:none;">
+        🎣 自动捞起公海
+      </button>
+      <button class="notification-btn" id="aiAlertBtn" title="AI 提醒（需要人工处理的消息）" style="background:#eef2ff;color:#3730a3;position:relative;">
+        🤖 AI提醒
+        <span class="notification-badge" id="aiAlertBadge" style="display:none;background:#ef4444;">0</span>
+      </button>
+      <div class="ai-alert-dropdown" id="aiAlertDropdown" style="display:none;"></div>
+      <button class="notification-btn" id="notificationBtn" title="系统提醒通知">
+        🔔 提醒通知
+        <span class="notification-badge" id="notificationBadge" style="display:none;">0</span>
+      </button>
+      <button class="notification-btn" id="emailBtn" title="企业邮箱" onclick="handleEmailBtnClick()" style="background:#f0f0f0;color:#333;position:relative;">
+        📧 邮箱
+        <span class="notification-badge" id="emailBadge" style="display:none;">0</span>
+      </button>
+      <button class="notification-btn" title="客户管理" onclick="window.open(CHAT_API_BASE + '/customer', '_blank')" style="background:#f0f0f0;color:#333;">
+        👥 客户管理
+      </button>
+      <button class="notification-btn" id="viewSwitchBtn" title="切换视角（管理员）" style="display:none;background:#fef3c7;color:#92400e;position:relative;">
+        👁 视角
+        <span class="notification-badge" id="viewSwitchName" style="background:#f59e0b;color:white;display:inline;">-</span>
+      </button>
+      <div class="view-switch-dropdown" id="viewSwitchDropdown" style="display:none;"></div>
+      <div class="user-badge">
+        <span class="user-icon">👤</span>
+        <span id="userDisplayName">elian.zhu</span>
+      </div>
+      <button class="notification-btn" id="logoutBtn" title="退出登录" style="background:#fef2f2;color:#dc2626;">
+        🚪 退出
+      </button>
+      <div class="notification-dropdown" id="notificationDropdown" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- 6个标签页 -->
+  <div class="tabs-container" id="tabContainer">
+    <button class="tab active" data-tab="follow" title="跟进客户：正在跟进的客户列表">📌 跟进客户 <span class="badge" id="followCount">0</span><span class="badge unread-tab-badge" id="followUnread" style="display:none;">0</span></button>
+    <button class="tab" data-tab="activate" title="激活客户：已激活/有回应的客户">⚡ 激活客户 <span class="badge" id="activateCount">0</span><span class="badge unread-tab-badge" id="activateUnread" style="display:none;">0</span></button>
+    <button class="tab" data-tab="pressure" title="逼单客户：需要推进成交的客户">🎯 逼单客户 <span class="badge" id="pressureCount">0</span><span class="badge unread-tab-badge" id="pressureUnread" style="display:none;">0</span></button>
+    <button class="tab" data-tab="deal" title="成交客户：已下单成交的客户">✅ 成交客户 <span class="badge" id="dealCount">0</span><span class="badge unread-tab-badge" id="dealUnread" style="display:none;">0</span></button>
+    <button class="tab" data-tab="important" title="重点客户：标记为重要的客户">⭐ 重点客户 <span class="badge" id="importantCount">0</span><span class="badge unread-tab-badge" id="importantUnread" style="display:none;">0</span></button>
+    <button class="tab" data-tab="notarget" title="无效客户：暂时没需求的客户">🚫 无效客户 <span class="badge" id="notargetCount">0</span></button>
+  </div>
+
+  <div class="main-layout" id="mainLayout">
+    <!-- 左侧客户名单 -->
+    <div class="customer-list-panel" id="customerListContainer">
+      <div class="list-title">
+        <span>📞 客户列表</span>
+        <span class="status-badge" id="currentStateLabel">状态0</span>
+      </div>
+
+      <!-- 搜索栏 -->
+      <div class="search-bar-container">
+        <div class="search-input-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" class="search-input" id="customerSearchInput" placeholder="搜索电话或备注...">
+          <button class="search-clear-btn" id="searchClearBtn" title="清除搜索">✕</button>
+        </div>
+      </div>
+
+      <!-- 标签筛选区域 -->
+      <div class="filter-tags-container" id="filterTagsContainer">
+        <select class="filter-select" id="followStatusFilter">
+          <option value="all">📋 跟进状态: 全部</option>
+        </select>
+        <select class="filter-select" id="starRatingFilter">
+          <option value="all">⭐ 客户星级: 全部</option>
+        </select>
+      </div>
+
+      <button class="btn-create-customer" id="btnCreateCustomer" title="创建新客户">➕ 创建客户</button>
+
+      <div id="customerList"></div>
+    </div>
+
+    <!-- 可拖拽分隔条：左侧面板 ↔ 中间面板 -->
+    <div class="resize-handle" id="resizeHandleLeft" title="拖动调整左侧面板宽度"></div>
+
+    <!-- 中间聊天记录窗口 -->
+    <div class="chat-history-panel" id="chatHistoryPanel">
+      <div class="chat-history-header">
+        <div class="chat-header-left">
+          <span>💬 聊天记录</span>
+          <button class="btn-fetch-all-chat btn-company-research" id="companyResearchBtn" title="查看该客户的公司背景调研" style="display:none;">🏢 公司背景</button>
+        </div>
+        <div class="chat-header-center">
+          <button class="btn-fetch-all-chat" id="chatSearchBtn" title="搜索聊天记录（当前客户或全部客户）">🔍</button>
+          <button class="btn-fetch-all-chat" id="fetchAllChatBtn" title="从本地服务器获取聊天记录">💾</button>
+          <button class="btn-fetch-all-chat" id="sendHandshakeBtn" title="发送🤝给客户（暂停 AI 自动回复）">🤝 暂停AI</button>
+          <button class="btn-fetch-all-chat btn-ai-switch" id="aiSwitchBtn" title="点击接入：会给客户发 🤝🤝 并恢复 AI 自动回复" style="display:none;">🤝🤝 接入AI</button>
+          <!-- AI 开关状态（只读，不点） -->
+          <span class="ai-state-pill" id="aiStatePill" style="display:none;">✅ AI 已接入</span>
+          <!-- 谁来接待这个客户：报价前AI / 跟踪反馈AI / 成交后AI -->
+          <select class="agent-mode-select" id="agentModeSelect"
+                  title="选择由哪个 AI 接待这个客户"
+                  style="display:none;">
+            <option value="turing">🅣 报价前AI</option>
+            <option value="followup">🎯 跟踪反馈AI</option>
+            <option value="post_deal">🛎 成交后AI</option>
+          </select>
+          <!-- 选了 Agent 之后必须点这个按钮才算真正切换（避免下拉框一改就生效） -->
+          <button class="btn-fetch-all-chat btn-agent-confirm" id="agentModeConfirmBtn"
+                  title="确认把 AI 切换成上面选中的 Agent"
+                  style="display:none;">✅ 确认切换</button>
+          <button class="btn-fetch-all-chat btn-followup" id="followupBtn"
+                  title="先在上方 AI 画像里点「确认画像正确」，再开启跟踪反馈"
+                  style="display:none;" hidden>🎯 跟踪反馈AI</button>
+        </div>
+        <span class="chat-phone" id="chatHistoryPhone"></span>
+        <span class="chat-owner" id="chatOwnerLabel" title="负责业务员"></span>
+      </div>
+      <div class="chat-history-empty" id="chatHistoryEmpty">
+        👈 点击左侧客户查看聊天记录
+      </div>
+      <div class="chat-loading" id="chatHistoryLoading" style="display:none;">
+        ⏳ 加载中...
+      </div>
+      <div class="chat-load-more" id="chatLoadMore" style="display:none;">
+        ⏳ 加载更多...
+      </div>
+      <div class="chat-history-messages" id="chatHistoryMessages" style="display:none;"></div>
+
+      <!-- 聊天输入栏 -->
+      <div class="chat-quote-bar" id="chatQuoteBar" style="display:none;">
+  <div class="chat-quote-inner">
+    <span class="chat-quote-icon">↩</span>
+    <div class="chat-quote-text" id="chatQuoteText"></div>
+    <button class="chat-quote-close" id="chatQuoteClose" title="取消引用">✕</button>
+  </div>
+</div>
+<div class="chat-input-bar" id="chatInputBar">
+        <button class="chat-emoji-btn" id="chatEmojiBtn" title="表情">😀</button>
+        <button class="chat-attach-btn" id="chatAttachBtn" title="发送文件（也可拖拽文件到此处）">📎</button>
+        <textarea class="chat-input-field" id="chatMessageInput" placeholder="输入消息，或拖拽文件到此处..." maxlength="4096" rows="1"></textarea>
+        <select class="chat-translate-lang" id="translateLangSelect" title="翻译成哪种语言"></select>
+        <button class="chat-translate-btn" id="chatTranslateBtn" title="翻译">译</button>
+        <button class="chat-send-btn" id="chatSendBtn" title="发送消息">➤</button>
+        <input type="file" id="chatFileInput" style="display:none;" multiple />
+
+        <!-- 表情选择面板 -->
+        <div class="emoji-picker" id="emojiPicker" style="display:none;">
+          <div class="emoji-picker-tabs" id="emojiTabs"></div>
+          <div class="emoji-picker-grid" id="emojiGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 可拖拽分隔条：中间面板 ↔ 右侧详情窗口 -->
+    <div class="resize-handle" id="resizeHandleRight" title="拖动调整右侧面板宽度"></div>
+
+    <!-- 右侧详情窗口 -->
+    <div class="detail-panel" id="detailPanel">
+      <div class="empty-detail" id="emptyPlaceholder">👈 请从左侧选择一个客户</div>
+
+      <!-- 动态内容区域 (非无效客户时展示) -->
+      <div id="actionDetailContent" style="display: none; flex-direction: column; gap: 18px; height: 100%;">
+        <div class="info-card">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span style="font-weight: 500; color: #475569;">📱 客户电话</span>
+            <span class="phone-display" id="selectedPhoneDisplay">---</span>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
+            <span style="font-weight: 500; color: #475569;">👤 负责业务员</span>
+            <span class="owner-display" id="selectedOwnerDisplay">---</span>
+          </div>
+          <div class="reminder-row" id="reminderRow">
+            <span style="font-weight: 500; color: #475569; font-size: 0.85rem;">⏰ 提醒时间</span>
+            <span class="reminder-date-text empty" id="reminderDateText">未设置</span>
+            <button class="btn-reminder" id="setReminderBtn" title="设置提醒：到时间提醒你跟进这个客户">📅 设置提醒</button>
+            <button class="btn-reminder-clear" id="clearReminderBtn" style="display:none;" title="清除提醒">✕ 清除</button>
+          </div>
+        </div>
+
+        <!-- 客户详情扩展区域 (user_info / project_info / country) -->
+        <div class="info-card client-info-section" id="clientInfoSection">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <span style="font-weight: 600; color: #475569; font-size: 0.85rem;">📝 客户资料</span>
+            <button class="btn-edit-client-info" id="btnEditClientInfo" title="编辑客户信息" style="display:none;">✏️ 编辑</button>
+          </div>
+          <div class="client-info-item" id="userInfoItem">
+            <div class="client-info-label">👤 客户信息</div>
+            <div class="client-info-value empty" id="userInfoValue">点击左侧客户加载...</div>
+          </div>
+          <div class="client-info-item" id="projectInfoItem">
+            <div class="client-info-label">📋 项目信息</div>
+            <div class="client-info-value empty" id="projectInfoValue">点击左侧客户加载...</div>
+          </div>
+          <div class="client-info-item" id="countryInfoItem">
+            <div class="client-info-label">🌍 国家地区</div>
+            <div class="client-info-value empty" id="countryInfoValue">点击左侧客户加载...</div>
+          </div>
+          <div class="client-info-loading" id="clientInfoLoading" style="display:none;">⏳ 加载中...</div>
+        </div>
+
+        <!-- 状态转换按钮放在对话框上面 -->
+        <div class="action-buttons" id="stateButtonsContainer">
+          <!-- 动态状态按钮会通过js生成 -->
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px; margin-top: 6px;">
+          <div style="font-weight: 600; color: #334155;">🤖 AI 生成话术 (可编辑)</div>
+          <button class="btn-import-chat" id="btnImportChat" title="手动导入 WhatsApp 聊天记录，适用于系统无聊天记录的老客户">📋 导入聊天</button>
+          <button class="btn-import-chat" id="btnExpandAiChatBox" title="放大编辑（悬浮窗，可拖动）">⛶ 放大</button>
+          <button class="btn-import-chat" id="btnClearAiScript" title="清空当前客户的话术（同时清掉缓存，刷新不会恢复）">🗑 清空</button>
+          <span class="import-chat-indicator" id="importChatIndicator" style="display:none;">✅ 已导入</span>
+        </div>
+        <!-- 隐藏的存储文本框：手动导入的聊天内容持久化在这，供 doGenerateAiScript 读取 -->
+        <textarea id="manualChatContent" style="display:none;"></textarea>
+        <div class="ai-chat-area" id="aiChatBox" contenteditable="true"></div>
+      <!-- 到点会原样发送的计划表（由 /agents/Malice 的 plan 字段渲染） -->
+      <div class="ai-plan-host" id="aiPlanHost"></div>
+
+        <!-- 客户类型标签 -->
+        <div id="customerTypeTagsContainer">
+          <div class="customer-type-label">🏷️ 客户类型（点击自动带入）：</div>
+          <div class="customer-type-tags" id="customerTypeTags"></div>
+        </div>
+
+        <!-- 生成AI和发送消息按钮放在对话框下面 -->
+        <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+          <button class="btn btn-outline" id="generateAiBtn" title="AI 生成话术：根据聊天记录生成回复建议">✨ 生成AI话术</button>
+          <button class="btn btn-feedback" id="feedbackBtn" disabled title="反馈：告诉 AI 这句话哪里不好，让它重新生成">📝 话术反馈改进</button>
+          <button class="btn btn-image-gen" id="toggleImageGenBtn" title="展开/收起 AI 生图面板">🎨 文生图</button>
+        </div>
+
+        <!-- 成交感谢标签（仅成交客户显示） -->
+        <div id="dealThanksTagsContainer">
+          <div class="customer-type-label">🎉 成交感谢（点击自动生成话术）：</div>
+          <div class="customer-type-tags" id="dealThanksTags"></div>
+        </div>
+
+        <!-- 反馈建议输入区域（默认隐藏） -->
+        <div class="feedback-container" id="feedbackContainer" style="display: none;">
+          <div class="feedback-label">💡 人工建议（请输入改进意见）</div>
+          <textarea
+            class="feedback-textarea"
+            id="feedbackTextarea"
+            placeholder="例如：语气更亲切一些、加上产品价格信息、缩短到3句话以内..."></textarea>
+        </div>
+  
+
+        <!-- 文生图区域 -->
+        <div class="image-gen-section" id="imageGenSection" style="display: none;">
+          <div style="font-weight: 600; color: #6b21a8; margin-bottom: 10px;">🎨 AI 文生图</div>
+          <div class="image-gen-input-row">
+            <input type="text" class="image-gen-input" id="imagePromptInput" placeholder="输入图片描述，例如：一只可爱的猫咪在草地上...">
+            <button class="btn btn-image-gen" id="generateImageBtn" title="AI 生成图片：根据描述生成产品效果图">🖼️ 生成图片</button>
+          </div>
+          <div id="imageGenLoading" style="display: none; text-align: center; padding: 20px; color: #7c3aed;">
+            ⏳ 正在生成图片，预计需要20秒左右...
+          </div>
+          <div class="image-preview-container" id="imagePreviewContainer" style="display: none;">
+            <img class="image-preview" id="imagePreview" src="" alt="生成的图片">
+            <div class="image-preview-actions">
+              <button class="btn btn-primary" id="sendImageBtn" title="把生成的图片发送给客户">📨 发送图片给客户</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 非目标客户视图 (state=5) -->
+      <div id="notargetDetailContent" style="display: none; flex-direction: column; gap: 18px;">
+        <div class="info-card">
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <span class="phone-display" id="notargetPhoneDisplay">---</span>
+            <span style="background: #fef3c7; color: #92400e; padding: 4px 12px; border-radius: 20px;">🚫 非目标客户</span>
+          </div>
+        </div>
+        <div style="text-align: center; padding: 16px; background: #fffbeb; border-radius: 12px; border: 1px solid #fde68a;">
+          <div style="font-size: 0.9rem; color: #92400e; line-height: 1.6;">
+            ⚠️ 该客户的需求不是我们的目标客户<br>如需恢复，请点击下方按钮变更状态
+          </div>
+        </div>
+        <div class="action-buttons" id="notargetStateButtonsContainer">
+          <!-- 动态状态按钮会通过js生成 -->
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- JS 文件按依赖顺序加载 -->
+<script src="js/tooltip.js"></script>
+  <script src="js/resize.js"></script>
+<script src="js/api-client.js"></script>
+<script src="js/task-registry.js"></script>
+<script src="js/dom-safe.js"></script>
+  <script src="js/config.js"></script>
+<script src="js/app-version.js?v=20261127-3"></script>
+<script src="js/customer-state.js?v=20261126-1"></script>
+<script src="js/customer-activity.js?v=20261127-1"></script>
+  <script src="js/alerts.js?v=20261127-1"></script>
+<script src="js/utils.js?v=20261127-8"></script>
+<script src="js/media-viewer.js?v=20261130-2"></script>
+<script src="js/chatdb.js?v=20261127-2"></script>
+<script src="js/api.js?v=20261127-1"></script>
+<script src="js/ws-policy.js?v=20261125-1"></script>
+<script src="js/message-model.js?v=20261127-3"></script>
+<script src="js/websocket.js?v=20261127-16"></script>
+<script src="js/customer-list.js?v=20261130-2"></script>
+<script src="js/customer-detail.js?v=20261127-1"></script>
+<script src="js/company-research.js"></script>
+  <script src="js/chat-search.js?v=20261127-2"></script>
+<script src="js/ai-switch.js?v=20261130-1"></script>
+<script src="js/followup.js?v=20261130-3"></script>
+<script src="js/templates.js?v=20261130-3"></script>
+<script src="js/message-store.js?v=20261127-2"></script>
+<script src="js/chat-loader.js?v=20261125-1"></script>
+<script src="js/conversation-session.js?v=20261126-1"></script>
+<script src="js/customer-list-loader.js?v=20261130-2"></script>
+<script src="js/app.js?v=20261130-1"></script>
+<script src="js/auto-claim.js?v=20261130-6"></script>
+</body>
+</html>

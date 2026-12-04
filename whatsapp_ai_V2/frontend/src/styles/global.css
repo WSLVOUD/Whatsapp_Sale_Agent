@@ -1,0 +1,91 @@
+/* ============================================================
+   询盘云系统 - 全局样式
+   保留原始 CSS 变量体系，Ant Design 主题通过 ConfigProvider 覆盖
+   ============================================================ */
+
+:root {
+  --primary: #4f6ef7;
+  --primary-hover: #3b5de7;
+  --primary-light: #eef1fe;
+  --sidebar-width: 200px;
+  --sidebar-bg: #1e293b;
+  --sidebar-text: #cbd5e1;
+  --page-bg: #f1f5f9;
+  --card-bg: #fff;
+  --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --card-radius: 8px;
+  --table-border: #e2e8f0;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --input-border: #cbd5e1;
+  --input-focus-border: var(--primary);
+  --input-radius: 6px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  color: var(--text-primary);
+  background: var(--page-bg);
+}
+
+#root {
+  height: 100%;
+}
+
+/* ============================================================
+   表格：列宽 / 高度 可拖拽（useResizableTable）
+   ============================================================ */
+
+/* 表头右侧的列宽拖拽手柄 */
+.col-resizer {
+  position: absolute;
+  top: 0;
+  right: -3px;
+  width: 7px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 3;
+  user-select: none;
+  touch-action: none;
+}
+.col-resizer::after {
+  content: "";
+  position: absolute;
+  top: 20%;
+  left: 3px;
+  width: 1px;
+  height: 60%;
+  background: transparent;
+  transition: background 0.15s;
+}
+.col-resizer:hover::after,
+.col-resizer:active::after {
+  background: var(--primary);
+}
+
+/* 表格底部的整体高度拖拽条 */
+.table-v-resizer {
+  height: 8px;
+  margin-top: 2px;
+  cursor: row-resize;
+  border-radius: 4px;
+  background: linear-gradient(to bottom, transparent 3px, var(--table-border) 3px, var(--table-border) 5px, transparent 5px);
+  user-select: none;
+}
+.table-v-resizer:hover {
+  background: linear-gradient(to bottom, transparent 2px, var(--primary) 2px, var(--primary) 6px, transparent 6px);
+}
+

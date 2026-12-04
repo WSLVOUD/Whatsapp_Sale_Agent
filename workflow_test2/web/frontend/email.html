@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>企业邮箱</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f1f5f9; color: #1e293b; min-height: 100vh; }
+    .app-container { max-width: 1200px; margin: 0 auto; padding: 16px; }
+    .header { background: white; border-radius: 12px; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 16px; }
+    .header h1 { font-size: 1.3rem; display: flex; align-items: center; gap: 8px; }
+    .header-actions { display: flex; gap: 10px; align-items: center; }
+    .btn { padding: 8px 18px; border-radius: 8px; border: none; cursor: pointer; font-size: .9rem; font-weight: 500; transition: all .2s; }
+    .btn-outline { background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
+    .btn-outline:hover { background: #e2e8f0; }
+    .btn-primary { background: #3b82f6; color: white; }
+    .btn-primary:hover { background: #2563eb; }
+    .btn-danger { background: #ef4444; color: white; }
+    .btn:disabled { opacity: .5; cursor: not-allowed; }
+
+    .tabs { display: flex; gap: 4px; margin-bottom: 16px; background: white; border-radius: 10px; padding: 4px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .tab { flex: 1; padding: 10px 20px; text-align: center; border-radius: 8px; cursor: pointer; font-weight: 500; font-size: .9rem; border: none; background: transparent; transition: all .2s; }
+    .tab.active { background: #3b82f6; color: white; }
+    .tab:hover:not(.active) { background: #f1f5f9; }
+
+    .panel { background: white; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .panel-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; }
+    .panel-title { font-weight: 600; font-size: 1rem; }
+
+    /* Inbox */
+    .email-list { min-height: 400px; }
+    .email-item { display: grid; grid-template-columns: 200px 1fr 160px; gap: 12px; padding: 12px 16px; border-bottom: 1px solid #f1f5f9; cursor: pointer; transition: background .15s; align-items: center; }
+    .email-item:hover { background: #f8fafc; }
+    .email-item.unseen { font-weight: 600; }
+    .email-item.unseen::before { content: '●'; color: #3b82f6; font-size: .7rem; position: absolute; left: 6px; }
+    .email-from { font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #334155; }
+    .email-subject { font-size: .9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .email-date { font-size: .8rem; color: #94a3b8; text-align: right; white-space: nowrap; }
+    .email-empty { text-align: center; padding: 60px 20px; color: #94a3b8; font-size: 1rem; }
+
+    .pagination { display: flex; justify-content: flex-end; align-items: center; gap: 8px; margin-top: 16px; padding-top: 12px; border-top: 1px solid #f1f5f9; }
+    .page-btn { padding: 6px 12px; border-radius: 6px; border: 1px solid #e2e8f0; background: white; cursor: pointer; font-size: .85rem; }
+    .page-btn:hover { background: #f1f5f9; }
+    .page-btn.active { background: #3b82f6; color: white; border-color: #3b82f6; }
+    .page-btn:disabled { opacity: .4; cursor: not-allowed; }
+    .page-info { font-size: .85rem; color: #64748b; }
+
+    /* Detail Modal */
+    .modal-overlay { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,.4); z-index: 100; justify-content: center; align-items: center; padding: 40px; }
+    .modal-overlay.show { display: flex; }
+    .modal { background: white; border-radius: 16px; width: 100%; max-width: 750px; max-height: 85vh; display: flex; flex-direction: column; box-shadow: 0 20px 60px rgba(0,0,0,.2); }
+    .modal-header { padding: 20px 24px; border-bottom: 1px solid #e2e8f0; display: flex; justify-content: space-between; align-items: flex-start; }
+    .modal-header h3 { font-size: 1.1rem; margin-bottom: 4px; }
+    .modal-meta { font-size: .8rem; color: #64748b; }
+    .modal-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #94a3b8; padding: 4px 8px; }
+    .modal-body { overflow-y: auto; flex: 1; }
+    .modal-body-iframe { width: 100%; height: 100%; min-height: 400px; border: none; }
+    .modal-body-text { padding: 20px 24px; font-size: .9rem; line-height: 1.7; white-space: pre-wrap; }
+    .modal-attachments { padding: 12px 24px; border-top: 1px solid #e2e8f0; font-size: .85rem; color: #64748b; }
+
+    /* Send Form */
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-weight: 500; margin-bottom: 6px; font-size: .9rem; color: #475569; }
+    .form-group input, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: .9rem; font-family: inherit; outline: none; transition: border-color .2s; }
+    .form-group input:focus, .form-group textarea:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,.1); }
+    .form-group textarea { min-height: 200px; resize: vertical; }
+    .attachment-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .attachment-tag { background: #f1f5f9; padding: 4px 12px; border-radius: 20px; font-size: .8rem; display: flex; align-items: center; gap: 6px; }
+    .attachment-tag .remove { cursor: pointer; color: #ef4444; font-weight: bold; }
+    .send-status { margin-top: 12px; padding: 10px 16px; border-radius: 8px; font-size: .9rem; display: none; }
+    .send-status.success { display: block; background: #f0fdf4; color: #166534; border: 1px solid #86efac; }
+    .send-status.error { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    .loading { text-align: center; padding: 40px; color: #94a3b8; }
+
+    /* Reply Form */
+    .modal-reply { padding: 16px 24px; border-top: 1px solid #e2e8f0; background: #f8fafc; }
+    .modal-reply-header { font-weight: 600; font-size: .95rem; margin-bottom: 12px; color: #1e293b; }
+    .modal-reply .form-group { margin-bottom: 10px; }
+    .modal-reply .form-group label { display: block; font-weight: 500; margin-bottom: 4px; font-size: .8rem; color: #475569; }
+    .modal-reply .form-group input, .modal-reply .form-group textarea { width: 100%; padding: 8px 12px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: .85rem; font-family: inherit; outline: none; box-sizing: border-box; transition: border-color .2s; }
+    .modal-reply .form-group input:focus, .modal-reply .form-group textarea:focus { border-color: #3b82f6; box-shadow: 0 0 0 2px rgba(59,130,246,.1); }
+    .modal-reply .form-group textarea { min-height: 140px; resize: vertical; }
+    .modal-reply .form-group input[readonly] { background: #f1f5f9; color: #64748b; }
+    .user-badge { display: flex; align-items: center; gap: 6px; font-size: .9rem; color: #475569; }
+    .unread-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #3b82f6; margin-left: 4px; }
+
+    @media (max-width: 768px) {
+      .email-item { grid-template-columns: 1fr 100px; }
+      .email-subject { grid-column: 1 / -1; }
+      .modal { max-width: 95vw; }
+    }
+  </style>
+</head>
+<body>
+<div class="app-container">
+  <div class="header">
+    <h1>📧 企业邮箱</h1>
+    <div class="header-actions">
+      <span class="user-badge" id="emailAddress">---</span>
+      <button class="btn btn-outline" onclick="window.location.href='index.html'">📋 返回工作台</button>
+      <button class="btn btn-outline" id="monitorToggle" onclick="toggleMonitor()">🔌 连接中</button>
+      <button class="btn btn-outline" id="logoutBtn">🚪 退出</button>
+    </div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="tab active" data-tab="inbox" onclick="switchTab('inbox')">📥 收件箱</button>
+    <button class="tab" data-tab="send" onclick="switchTab('send')">✉️ 发送邮件</button>
+  </div>
+
+  <!-- Inbox Panel -->
+  <div class="panel" id="inboxPanel">
+    <div class="panel-header">
+      <span class="panel-title">收件箱（最新150封）</span>
+      <span style="font-size:.85rem;color:#94a3b8;" id="inboxCount"></span>
+    </div>
+    <div class="email-list" id="emailList"><div class="loading">⏳ 加载中...</div></div>
+    <div class="pagination" id="pagination"></div>
+  </div>
+
+  <!-- Send Panel -->
+  <div class="panel" id="sendPanel" style="display:none;">
+    <div class="panel-header"><span class="panel-title">✉️ 发送邮件</span></div>
+    <form id="sendForm" autocomplete="off">
+      <div class="form-group">
+        <label>收件人</label>
+        <input type="email" id="sendTo" placeholder="recipient@example.com" required>
+      </div>
+      <div class="form-group">
+        <label>主题</label>
+        <input type="text" id="sendSubject" placeholder="邮件主题" required>
+      </div>
+      <div class="form-group">
+        <label>正文</label>
+        <textarea id="sendBody" placeholder="邮件正文..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>附件</label>
+        <input type="file" id="fileInput" multiple style="padding:8px;">
+        <div class="attachment-list" id="attachmentList"></div>
+      </div>
+      <button type="submit" class="btn btn-primary" id="sendBtn">📨 发送邮件</button>
+      <div class="send-status" id="sendStatus"></div>
+    </form>
+  </div>
+</div>
+
+<!-- Detail Modal -->
+<div class="modal-overlay" id="detailModal">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <h3 id="modalSubject"></h3>
+        <div class="modal-meta" id="modalMeta"></div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="btn btn-outline" id="replyBtn" style="font-size:.85rem;padding:6px 14px;" onclick="showReplyForm()">↩ 回复</button>
+        <button class="modal-close" onclick="closeDetail()">✕</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-attachments" id="modalAttachments" style="display:none;"></div>
+    <!-- 回复表单（默认隐藏） -->
+    <div class="modal-reply" id="modalReply" style="display:none;">
+      <div class="modal-reply-header">↩ 回复邮件</div>
+      <div class="form-group">
+        <label>收件人</label>
+        <input type="text" id="replyTo" readonly>
+      </div>
+      <div class="form-group">
+        <label>主题</label>
+        <input type="text" id="replySubject" readonly>
+      </div>
+      <div class="form-group">
+        <label>正文</label>
+        <textarea id="replyBody" placeholder="输入回复内容..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>附件（可选）</label>
+        <input type="file" id="replyFiles" multiple>
+        <div class="attachment-list" id="replyAttachmentList"></div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button class="btn btn-primary" id="replySendBtn">📨 发送回复</button>
+        <button class="btn btn-outline" id="replyCancelBtn">取消</button>
+        <div class="send-status" id="replyStatus"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/api-client.js"></script>
+<script src="js/dom-safe.js"></script>
+<script>
+// ===== 全局状态 =====
+const __AUTH__ = (() => {
+  try { return JSON.parse(localStorage.getItem('auth_token') || '{}'); } catch(e) { return {}; }
+})();
+// 管理员切换视角：RECIPIENT 使用当前视角账号；普通账号用自己
+const CURRENT_VIEW = (__AUTH__.is_admin && __AUTH__.current_view) ? __AUTH__.current_view : (__AUTH__.user || '');
+const VIEW_ACCOUNT = (__AUTH__.is_admin && Array.isArray(__AUTH__.accounts))
+  ? (__AUTH__.accounts.find(a => a.name === CURRENT_VIEW) || null)
+  : null;
+
+const RECIPIENT = (() => {
+  const p = new URLSearchParams(window.location.search);
+  const urlUser = p.get('user');
+  return urlUser || CURRENT_VIEW || '';
+})();
+
+const EMAIL_USER = (() => {
+  return (VIEW_ACCOUNT && VIEW_ACCOUNT.email_user) || __AUTH__.email_user || '';
+})();
+
+const BASE_URL = window.location.origin;
+
+// 自动给后端 API 请求注入 token
+(function() {
+  const originalFetch = window.fetch;
+  window.fetch = function(url, options = {}) {
+    if (typeof url === 'string' && (
+      url === BASE_URL || url.startsWith(BASE_URL + '/') || url.startsWith(BASE_URL + '?')
+    )) {
+      let authToken = '';
+      try {
+        const auth = JSON.parse(localStorage.getItem('auth_token') || '{}');
+        authToken = auth.token || '';
+      } catch(e) {}
+      if (authToken) {
+        const separator = url.includes('?') ? '&' : '?';
+        url = url + separator + 'token=' + encodeURIComponent(authToken);
+      }
+    }
+    return originalFetch.call(window, url, options);
+  };
+})();
+
+let currentTab = 'inbox';
+let currentPage = 1;
+let inboxData = null;
+let inboxLoaded = false;  // 是否已从服务器加载过
+let selectedFiles = [];
+
+// ===== Auth Check =====
+(function() {
+  const authRaw = localStorage.getItem('auth_token');
+  let authData = null;
+  try { authData = JSON.parse(authRaw); } catch(e) {}
+  if (!authData || !authData.token || !authData.user || authData.expires < Date.now()) {
+    window.location.href = '/login.html';
+  }
+  document.getElementById('emailAddress').textContent = '📮 ' + (EMAIL_USER || '未配置邮箱');
+})();
+
+// ===== Tab =====
+function switchTab(tab) {
+  currentTab = tab;
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelector(`.tab[data-tab="${tab}"]`).classList.add('active');
+  document.getElementById('inboxPanel').style.display = tab === 'inbox' ? '' : 'none';
+  document.getElementById('sendPanel').style.display = tab === 'send' ? '' : 'none';
+  // 只在首次切到收件箱时加载，后续直接显示缓存
+  if (tab === 'inbox' && !inboxLoaded) loadInbox(currentPage);
+}
+
+// ===== Inbox =====
+const INBOX_CACHE_KEY = `email_inbox_${RECIPIENT}`;  // localStorage 键名
+
+async function loadInbox(page = 1) {
+  currentPage = page;
+  const list = document.getElementById('emailList');
+  const isFirstPage = (page === 1);
+
+  // 首页优先显示 localStorage 缓存（瞬时渲染），后台刷新
+  if (isFirstPage) {
+    try {
+      const cached = localStorage.getItem(INBOX_CACHE_KEY);
+      if (cached) {
+        const data = JSON.parse(cached);
+        renderInboxList(data);
+        renderPagination(data);
+        inboxData = data;
+        inboxLoaded = true;
+      }
+    } catch (_) {}
+  }
+
+  // 已显示缓存但无数据 → 显示加载指示
+  if (!inboxLoaded) {
+    list.innerHTML = '<div class="loading">⏳ 加载中...</div>';
+  }
+
+  try {
+    const url = `${BASE_URL}/email/inbox?recipient=${encodeURIComponent(RECIPIENT)}&page=${page}&page_size=30`;
+    const resp = await apiFetch(url);
+    const data = await resp.json();
+
+    if (data.status === 'error') {
+      if (!inboxLoaded || page !== currentPage) {
+        list.innerHTML = `<div class="email-empty">❌ ${escapeHtml(data.message)}</div>`;
+        document.getElementById('pagination').innerHTML = '';
+      }
+      return;
+    }
+
+    inboxData = data;
+    inboxLoaded = true;
+
+    // 首页→更新 localStorage
+    if (isFirstPage) {
+      try { localStorage.setItem(INBOX_CACHE_KEY, JSON.stringify(data)); } catch (_) {}
+    }
+
+    document.getElementById('inboxCount').textContent = `共 ${data.total} 封`;
+
+    if (!data.emails.length) {
+      list.innerHTML = '<div class="email-empty">📭 收件箱为空</div>';
+      document.getElementById('pagination').innerHTML = '';
+      return;
+    }
+
+    renderInboxList(data);
+    renderPagination(data);
+  } catch (err) {
+    if (!inboxLoaded) {
+      list.innerHTML = '<div class="email-empty">❌ 加载失败，请检查网络</div>';
+    }
+    console.error(err);
+  }
+}
+
+function renderInboxList(data) {
+  const list = document.getElementById('emailList');
+  // Phase 33：不再把 uid 拼进内联 onclick（引号可逃逸成脚本），改用 data-* + 事件委托。
+  list.innerHTML = data.emails.map(e => `
+    <div class="email-item ${e.seen ? '' : 'unseen'}" data-uid="${escapeHtml(e.uid)}" style="position:relative;padding-left:${e.seen ? '16px' : '22px'};">
+      <span class="email-from">${escapeHtml(e.from)}</span>
+      <span class="email-subject">${escapeHtml(e.subject)}</span>
+      <span class="email-date">${formatDate(e.date)}</span>
+    </div>
+  `).join('');
+  list.querySelectorAll('.email-item').forEach(el => {
+    el.addEventListener('click', () => openDetail(el.dataset.uid));
+  });
+}
+
+function renderPagination(data) {
+  const pg = document.getElementById('pagination');
+  if (data.total_pages <= 1) { pg.innerHTML = ''; return; }
+
+  let html = `<button class="page-btn" onclick="loadInbox(1)" ${data.page===1?'disabled':''}>«</button>`;
+  html += `<button class="page-btn" onclick="loadInbox(${data.page-1})" ${data.page===1?'disabled':''}>‹</button>`;
+
+  const start = Math.max(1, data.page - 2);
+  const end = Math.min(data.total_pages, data.page + 2);
+  for (let i = start; i <= end; i++) {
+    html += `<button class="page-btn ${i===data.page?'active':''}" onclick="loadInbox(${i})">${i}</button>`;
+  }
+
+  html += `<button class="page-btn" onclick="loadInbox(${data.page+1})" ${data.page===data.total_pages?'disabled':''}>›</button>`;
+  html += `<button class="page-btn" onclick="loadInbox(${data.total_pages})" ${data.page===data.total_pages?'disabled':''}>»</button>`;
+  html += `<span class="page-info">${data.page}/${data.total_pages} 页</span>`;
+
+  pg.innerHTML = html;
+}
+
+// ===== Email Detail =====
+async function openDetail(uid) {
+  const overlay = document.getElementById('detailModal');
+  document.getElementById('modalSubject').textContent = '⏳ 加载中...';
+  document.getElementById('modalMeta').textContent = '';
+  document.getElementById('modalBody').textContent = '';
+  document.getElementById('modalAttachments').style.display = 'none';
+  // 重置回复表单
+  document.getElementById('modalReply').style.display = 'none';
+  document.getElementById('replyBody').value = '';
+  document.getElementById('replyStatus').style.display = 'none';
+  replyFiles = [];
+  document.getElementById('replyAttachmentList').innerHTML = '';
+  document.getElementById('replyFiles').value = '';
+  overlay.classList.add('show');
+
+  try {
+    const url = `${BASE_URL}/email/detail?recipient=${encodeURIComponent(RECIPIENT)}&uid=${encodeURIComponent(uid)}`;
+    const resp = await apiFetch(url);
+    const data = await resp.json();
+
+    if (data.status !== 'success') {
+      document.getElementById('modalBody').textContent = '❌ 加载失败';
+      return;
+    }
+
+    const e = data.email;
+    // 保存当前邮件信息供回复使用
+    currentDetailUid = uid;
+    currentDetailFrom = e.from || '';
+    currentDetailSubject = e.subject || '';
+
+    document.getElementById('modalSubject').textContent = e.subject;
+    document.getElementById('modalMeta').innerHTML = `
+      <strong>发件人:</strong> ${escapeHtml(e.from)} &nbsp;|&nbsp;
+      <strong>收件人:</strong> ${escapeHtml(e.to)} &nbsp;|&nbsp;
+      <strong>时间:</strong> ${formatDate(e.date)}
+    `;
+
+    // 隐藏回复表单（每次打开新邮件时重置）
+
+    // 渲染邮件正文：有 HTML 用 iframe 隔离样式，否则纯文本
+    const bodyEl = document.getElementById('modalBody');
+    bodyEl.innerHTML = '';
+    if (e.body_html) {
+      // 用 iframe sandbox 渲染 HTML 邮件，隔离邮件自带 CSS，不影响页面
+      const iframe = document.createElement('iframe');
+      iframe.className = 'modal-body-iframe';
+      iframe.sandbox = 'allow-same-origin';
+      iframe.srcdoc = e.body_html;
+      iframe.onload = function() {
+        // 自适应高度
+        try {
+          const h = iframe.contentDocument.body.scrollHeight;
+          iframe.style.height = Math.max(400, h + 40) + 'px';
+        } catch(_) {}
+      };
+      bodyEl.appendChild(iframe);
+    } else {
+      const pre = document.createElement('div');
+      pre.className = 'modal-body-text';
+      pre.textContent = e.body_text || '(无正文)';
+      bodyEl.appendChild(pre);
+    }
+
+    if (e.has_attachments && e.attachments.length) {
+      const attDiv = document.getElementById('modalAttachments');
+      attDiv.style.display = '';
+      const links = e.attachments.map((a, i) => {
+        const url = `${BASE_URL}/email/attachment?recipient=${encodeURIComponent(RECIPIENT)}&uid=${encodeURIComponent(uid)}&index=${i}`;
+        return `<a href="${url}" target="_blank" style="color:#3b82f6;text-decoration:none;margin-right:16px;" download>📎 ${escapeHtml(a.filename)} (${formatSize(a.size)})</a>`;
+      }).join('');
+      attDiv.innerHTML = '<span style="font-weight:500;">📎 附件: </span>' + links;
+    }
+
+    // 移除列表中该邮件的未读高亮
+    const item = document.querySelector(`.email-item[data-uid="${uid}"]`);
+    if (item) {
+      item.classList.remove('unseen');
+      item.style.paddingLeft = '16px';
+    }
+  } catch (err) {
+    document.getElementById('modalBody').textContent = '❌ 加载失败';
+  }
+}
+
+// 当前查看的邮件信息（供回复使用）
+let currentDetailUid = '';
+let currentDetailFrom = '';
+let currentDetailSubject = '';
+
+function closeDetail() {
+  document.getElementById('detailModal').classList.remove('show');
+  // 关闭时隐藏回复表单
+  document.getElementById('modalReply').style.display = 'none';
+  document.getElementById('replyStatus').style.display = 'none';
+  document.getElementById('replyStatus').className = 'send-status';
+}
+document.getElementById('detailModal').addEventListener('click', function(e) {
+  if (e.target === this) closeDetail();
+});
+
+// ===== Reply =====
+function showReplyForm() {
+  const replyDiv = document.getElementById('modalReply');
+  if (replyDiv.style.display === 'none' || !replyDiv.style.display) {
+    replyDiv.style.display = 'block';
+    document.getElementById('replyTo').value = currentDetailFrom;
+    document.getElementById('replySubject').value = 'Re: ' + currentDetailSubject.replace(/^Re:\s*/i, '');
+    document.getElementById('replyBody').focus();
+  } else {
+    replyDiv.style.display = 'none';
+  }
+}
+
+// 回复附件处理
+let replyFiles = [];
+document.getElementById('replyFiles').addEventListener('change', function() {
+  replyFiles = Array.from(this.files);
+  const div = document.getElementById('replyAttachmentList');
+  div.innerHTML = replyFiles.map((f, i) => `
+    <span class="attachment-tag">📎 ${escapeHtml(f.name)} (${formatSize(f.size)})
+      <span class="remove" onclick="removeReplyAttachment(${i})">×</span>
+    </span>
+  `).join('');
+});
+function removeReplyAttachment(i) {
+  replyFiles.splice(i, 1);
+  const dt = new DataTransfer();
+  replyFiles.forEach(f => dt.items.add(f));
+  document.getElementById('replyFiles').files = dt.files;
+  document.getElementById('replyFiles').dispatchEvent(new Event('change'));
+}
+
+// 取消回复
+document.getElementById('replyCancelBtn').addEventListener('click', () => {
+  document.getElementById('modalReply').style.display = 'none';
+  replyFiles = [];
+  document.getElementById('replyAttachmentList').innerHTML = '';
+  document.getElementById('replyFiles').value = '';
+  document.getElementById('replyBody').value = '';
+  document.getElementById('replyStatus').style.display = 'none';
+});
+
+// 发送回复
+document.getElementById('replySendBtn').addEventListener('click', async () => {
+  const body = document.getElementById('replyBody').value.trim();
+  if (!body) { alert('请输入回复内容'); return; }
+
+  const btn = document.getElementById('replySendBtn');
+  const status = document.getElementById('replyStatus');
+  btn.disabled = true; btn.textContent = '⏳ 发送中...';
+  status.style.display = 'none';
+
+  const formData = new FormData();
+  formData.append('recipient', RECIPIENT);
+  formData.append('uid', currentDetailUid);
+  formData.append('body', body);
+  replyFiles.forEach(f => formData.append('files', f));
+
+  try {
+    const resp = await apiFetch(`${BASE_URL}/email/reply`, { method: 'POST', body: formData });
+    const data = await resp.json();
+    if (data.status === 'success') {
+      status.className = 'send-status success';
+      status.textContent = '✅ ' + data.message;
+      // 清空回复表单
+      document.getElementById('replyBody').value = '';
+      replyFiles = [];
+      document.getElementById('replyAttachmentList').innerHTML = '';
+      document.getElementById('replyFiles').value = '';
+      setTimeout(() => { document.getElementById('modalReply').style.display = 'none'; status.style.display = 'none'; }, 1500);
+    } else {
+      status.className = 'send-status error';
+      status.textContent = '❌ ' + data.message;
+    }
+  } catch (err) {
+    status.className = 'send-status error';
+    status.textContent = '❌ 发送失败，请检查网络';
+  } finally {
+    btn.disabled = false; btn.textContent = '📨 发送回复';
+  }
+});
+
+// ===== Send =====
+document.getElementById('fileInput').addEventListener('change', function() {
+  selectedFiles = Array.from(this.files);
+  renderAttachmentList();
+});
+
+function renderAttachmentList() {
+  const div = document.getElementById('attachmentList');
+  div.innerHTML = selectedFiles.map((f, i) => `
+    <span class="attachment-tag">📎 ${escapeHtml(f.name)} (${formatSize(f.size)})
+      <span class="remove" onclick="removeAttachment(${i})">×</span>
+    </span>
+  `).join('');
+}
+
+function removeAttachment(i) {
+  selectedFiles.splice(i, 1);
+  renderAttachmentList();
+  const dt = new DataTransfer();
+  selectedFiles.forEach(f => dt.items.add(f));
+  document.getElementById('fileInput').files = dt.files;
+}
+
+document.getElementById('sendForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('sendBtn');
+  const status = document.getElementById('sendStatus');
+  btn.disabled = true; btn.textContent = '⏳ 发送中...';
+  status.style.display = 'none';
+
+  const formData = new FormData();
+  formData.append('recipient', RECIPIENT);
+  formData.append('to', document.getElementById('sendTo').value.trim());
+  formData.append('subject', document.getElementById('sendSubject').value.trim());
+  formData.append('body', document.getElementById('sendBody').value.trim());
+  selectedFiles.forEach(f => formData.append('files', f));
+
+  try {
+    const resp = await apiFetch(`${BASE_URL}/email/send_with_files`, { method: 'POST', body: formData });
+    const data = await resp.json();
+    if (data.status === 'success') {
+      status.className = 'send-status success';
+      status.textContent = '✅ ' + data.message;
+      document.getElementById('sendForm').reset();
+      selectedFiles = [];
+      renderAttachmentList();
+    } else {
+      status.className = 'send-status error';
+      status.textContent = '❌ ' + data.message;
+    }
+  } catch (err) {
+    status.className = 'send-status error';
+    status.textContent = '❌ 发送失败，请检查网络';
+  } finally {
+    btn.disabled = false; btn.textContent = '📨 发送邮件';
+  }
+});
+
+// ===== WebSocket =====
+let ws = null;
+let wsReconnectTimer = null;
+let wsReconnectAttempt = 0;
+function connectWS() {
+  if (ws && ws.readyState === WebSocket.OPEN) return;
+  if (ws && ws.readyState === WebSocket.CONNECTING) {
+    ws.onclose = null;
+    ws.close();
+  }
+  const generation = (connectWS._gen = (connectWS._gen || 0) + 1);
+  // 从 localStorage 读取 token（认证通行证）
+  let authToken = '';
+  try {
+    const auth = JSON.parse(localStorage.getItem('auth_token') || '{}');
+    authToken = auth.token || '';
+  } catch(e) {}
+  const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+  const socket = new WebSocket(`${protocol}//${window.location.host}/ws/chat/${RECIPIENT}?token=${encodeURIComponent(authToken)}`);
+  ws = socket;
+  socket.onopen = () => {
+    if (generation !== connectWS._gen) return;
+    wsReconnectAttempt = 0;
+    console.log('[WS] 已连接');
+    updateMonitorBtn(true);
+  };
+  socket.onmessage = (event) => {
+    if (generation !== connectWS._gen) return;
+    try {
+      const data = JSON.parse(event.data);
+      if (data.type === 'new_email') {
+        console.log('[WS] 新邮件:', data.email.subject);
+        if (currentTab === 'inbox') loadInbox(currentPage);
+      }
+    } catch(e) { console.error('[WS] 解析失败:', e); }
+  };
+  socket.onclose = () => {
+    if (generation !== connectWS._gen) return;   // 旧连接关闭不影响新连接
+    updateMonitorBtn(false);
+    wsReconnectAttempt += 1;
+    // Phase 33：指数退避 + 30 秒封顶，避免断网时的重连风暴
+    const delay = Math.min(30000, 5000 * Math.pow(1.6, wsReconnectAttempt - 1));
+    clearTimeout(wsReconnectTimer);
+    wsReconnectTimer = setTimeout(connectWS, delay);
+  };
+  socket.onerror = () => {
+    if (generation !== connectWS._gen) return;
+    updateMonitorBtn(false);
+  };
+}
+
+// ===== Monitor =====
+async function toggleMonitor() {
+  const status = await apiFetch(`${BASE_URL}/email/monitor_status?recipient=${encodeURIComponent(RECIPIENT)}`).then(r => r.json());
+  if (status.monitoring) {
+    await apiFetch(`${BASE_URL}/email/stop_monitor?recipient=${encodeURIComponent(RECIPIENT)}`);
+    updateMonitorBtn(false);
+  } else {
+    await apiFetch(`${BASE_URL}/email/start_monitor?recipient=${encodeURIComponent(RECIPIENT)}`);
+    updateMonitorBtn(true);
+  }
+}
+
+function updateMonitorBtn(connected) {
+  const btn = document.getElementById('monitorToggle');
+  btn.textContent = connected ? '🟢 监听中' : '🔴 未连接';
+  btn.style.color = connected ? '#166534' : '#991b1b';
+}
+
+// ===== Utils =====
+function escapeHtml(str) {
+  // Phase 33：属性上下文需要转义引号，textContent→innerHTML 的写法不够。
+  if (window.DomSafe && typeof DomSafe.escapeHtml === 'function') return DomSafe.escapeHtml(str);
+  if (str === null || str === undefined) return '';
+  return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+function formatDate(d) {
+  if (!d) return '';
+  try { return new Date(d).toLocaleString('zh-CN'); } catch(e) { return d; }
+}
+function formatSize(bytes) {
+  if (!bytes) return '0 B';
+  const k = 1024;
+  const sizes = ['B', 'KB', 'MB', 'GB'];
+  const i = Math.floor(Math.log(bytes) / Math.log(k));
+  return parseFloat((bytes / Math.pow(k, i)).toFixed(1)) + ' ' + sizes[i];
+}
+
+// ===== Logout =====
+document.getElementById('logoutBtn').addEventListener('click', () => {
+  if (confirm('确定退出登录？')) {
+    localStorage.removeItem('auth_token');
+    window.location.href = '/login.html';
+  }
+});
+
+// ===== Init =====
+(async function init() {
+  // 如果 localStorage 里没有 email_user（旧版 token），从后端兜底获取
+  if (!EMAIL_USER) {
+    try {
+      const resp = await apiFetch(`${BASE_URL}/email/config?recipient=${encodeURIComponent(RECIPIENT)}`);
+      const cfg = await resp.json();
+      if (cfg.status === 'success' && cfg.email_user) {
+        // 更新 localStorage
+        const authRaw = localStorage.getItem('auth_token');
+        if (authRaw) {
+          try {
+            const authData = JSON.parse(authRaw);
+            authData.email_user = cfg.email_user;
+            localStorage.setItem('auth_token', JSON.stringify(authData));
+          } catch(e) {}
+        }
+        document.getElementById('emailAddress').textContent = '📮 ' + cfg.email_user;
+      }
+    } catch(e) {}
+  }
+
+  // 打开邮箱页面时，清除 index.html 上的邮件未读 badge
+  localStorage.setItem(`new_email_${RECIPIENT}`, '0');
+
+  // 确保后端邮件监听已启动
+  apiFetch(`${BASE_URL}/email/start_monitor?recipient=${encodeURIComponent(RECIPIENT)}`).catch(()=>{});
+  apiFetch(`${BASE_URL}/email/monitor_status?recipient=${encodeURIComponent(RECIPIENT)}`)
+    .then(r => r.json()).then(s => updateMonitorBtn(s.monitoring)).catch(()=>{});
+
+  loadInbox(1);
+  connectWS();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,237 @@
+##
+Display Type:Interactive Flat Panel
+1.IFP_TxxOmni‑A_N_Display_Parameters
+Product Model: Omni T65~T110‑A/N
+2.
+- Core Question: What are the core display parameters?
+- Answer: Resolution:4K(3840×2160); Aspect Ratio:16:9; Response Time:6ms; Color Gamut:‑; Contrast Ratio:1200:1/1300:1/5000:1; Viewing Angle:178°(H)/178°(V); Backlight:‑; Brightness:‑; Frame Rate:60Hz(65‑98 inch)/120Hz(110Inch); Lifespan:>50000 hrs
+3.
+- Core Question: What touch functions are supported?
+- Answer: Infrared+electromagnetic double touch control; Zero Bonding Technology; 1mm precision writing; Max 40‑point touch; 3mm Anti‑Glare high‑strength scratch‑resistant glass; Supports fingers and stylus writing
+4.
+- Core Question: What system and hardware configurations are available?
+- Answer: Android System RK3588; Memory&Storage:4GB DDR4/32G (128G Optional),8GB+64GB Optional; Wi‑Fi 2.4GHz/5GHz; Bluetooth 5.0/5.2 Version; Support optional OPS module(OPS‑i5/i7); Interfaces:USB2.0,USB3.0,Touch USB,AUDIO OUT,HDMI OUT,RS232,OPTICAL
+5.
+- Core Question: What built‑in audio and video devices are there?
+- Answer: Built‑in 48 million high‑definition AI camera,support gesture switching image AI mode,AI Face Tracking,sound source localization; 8‑array microphones,8m pickup distance 0°~180°,echo cancellation,background noise suppression,gain compensation; TNR‑2 noise reduction technology for conference audio
+6.
+- Core Question: What special functions are available?
+- Answer: Anti‑blue light eye‑protection technology; Built‑in multi‑functional whiteboard software; Wireless multi‑screen interaction,one‑click screen casting for PC/phone/tablet; One‑click meeting access,remote desktop sharing,writing synchronization; NFC Function(Optional); Gesture operation:panorama mode,split screen,speaker tracking & sound source localization
+7.
+- Core Question: What is the power consumption and working environment?
+- Answer: Max Power:65 Inch:350W,75 Inch:400W,86 Inch:450W,98 inch: 550W,110 inch: 850W; Power supply:100‑240V‑, Max 90‑264V‑ 50/60Hz; Working Humidity:10%~90%RH; Operating altitude <5000m
+8.
+- Core Question: What are the main physical parameters?
+- Answer:
+Product dimension:65 Inch: 1483.4×916.4×114.8mm,75 Inch,86 Inch,98 inch,110 inch:TBD;
+Gross Weight:65 Inch:41.2±1KG,75 Inch,86 Inch:66±1KG,98 inch:64.5±1KG,110 inch:TBD;
+Accessories:‑.
+
+##
+Display Type:OPS Module
+1.OPS_i5-i7_Processor_Memory
+Product Model: OPS‑i5, OPS‑i7
+- Core Question: What are the core processor and memory parameters?
+- Answer: OPS‑i5‑11320H:Core i5 11320H,4Core 8Threads,DDR4 support max 32G; OPS‑i7‑1165G7:Core i7‑1165G7,4Core 8Threads,DDR4 support max32G; M.2 2280 SSD solid‑state drive
+2.
+- Core Question: What display and interface functions are supported?
+- Answer: Graphics:CPU integrated graphics; Output:DP‑Max3840 x 2160 4K@60Hz,HDMI‑Max3840 x 2160; Interface:M.2 PCIe 2230; WIFI5; 1x10/100/1000Mbps Gigabit LAN; USB3.0,USB2.0,Type‑C; JAE TX25 80‑PIN dedicated connector; 128‑bit independent display
+3.
+- Core Question: What are the physical and heat dissipation features?
+- Answer: Material:All aluminum integrated housing,double copper tubes + double radiators,wide‑groove heat‑dissipation surface design; Size: 180x 195x 30MM(180x 195x 42MM optional); Heat dissipation:5V Dual Fan Cooling,intelligent fan speed regulation; Turbo on low CPU temperature; Fully enclosed anti‑fouling,dust‑proof body
+4.
+- Core Question: What is the working environment and power supply?
+- Answer: Power Input: DC‑IN 19V‑5A; Operating Temperature:0‑40°C; Working Humidity: 10%‑90%RH non‑condensing
+5.
+- Core Question: What operating systems are supported?
+- Answer: Windows 7 / Windows 10 / Windows11; Development Kit compatible with Windows series
+
+##
+Display Type:Video Wall h series
+1.VideoWall_H_Series_Display_Specs
+Product Model: H4930LN-O, HG5530LN, HG5518LN/HN, HG5510LN/HN, HG6530LM
+- Core Question: What are the core display specs?
+- Answer: Size:49''/55''/65''; Aspect Ratio:16:9; Resolution:1920x1080@60Hz (49/55/65 inch 3.5mm models), 3840x2160@60Hz (65 inch HG6530LM); Panel:LG / BOE; Backlight:D-LED; Color Depth:10bit; Viewing Angle:178°/178°; Contrast:1200:1; Response Time:8ms(Gray to Gray); Brightness:500cd/m², or 500/700cd/m² optional on 55 inch models
+2.
+- Core Question: What is the splicing gap and material?
+- Answer: Bezel:0.88mm(HG5510LN/HN), 1.8mm(HG5518LN/HN), 3.5mm(H4930LN-O / HG5530LN / HG6530LM); Material:Sheet Metal; Installation Method:Wall mounting; IPS hard-screen panel
+3.
+- Core Question: What working performance and lifespan?
+- Answer: Operation Hours:7x24h continuous-run design; Service Life:50000h; Machine Power Consumption:≤140W(49 inch), ≤188W(HG5530LN 55 inch), ≤260W(HG5518LN/HN, HG5510LN/HN, HG6530LM); Power Input:AC 100-240V~50Hz/60Hz; Use Humidity:20%-80%; Operating Temperature:0°C~40°C
+4.
+- Core Question: What are the physical dimensions and weight?
+- Answer:
+  49 inch H4930LN-O: Bare Dimension 1077.6x611.7x607.8mm, Package 1245x618x763mm, Net Weight 13kg single / 45kg two units including packaging
+  55 inch HG5530LN: Bare 1213.4x117.4x684.2mm, Package 1300x350x735mm, 27kg single / 58kg two units including packaging
+  55 inch HG5518LN/HN: Bare 1212.2x117.4x683mm, Package 1300x350x735mm, 27kg single / 58kg two units including packaging
+  55 inch HG5510LN/HN: Bare 1210.5x111.6x681.2mm, Package 1300x350x735mm, 27kg single / 58kg two units including packaging
+  65 inch HG6530LM: Bare 1433.2x152.9x807.9mm, Package 1500x345x900mm, 15kg single (the weight line for the 65 inch model is partly unclear in the source table, confirm with the team before stating it)
+5.
+- Core Question: What interfaces are supported?
+- Answer: Input:USB x1, DP x1 (Max 3840x2160 @ 60Hz), HDMI x1 (Max 3840x2160 @ 60Hz), DVI x1 (Option1 Max 3840x2160 @ 30Hz, Option2 Max 3840x2160 @ 60Hz), VGA x1 (Max 1920x1080 @ 60Hz), RS232 x1, AUDIO x1; Output:RS232 (Option1 looping x1, Option2 x2), HDMI 2.0 (Option1 x1 3840x2160 @ 30Hz, Option2 x2); Support HDMI/DVI digital loop-through
+6.
+- Core Question: What special functions are available?
+- Answer: Anti-burn-in protection & auto standby screen-protection function; Automatic color and image enhancement processor; USB flash disk quick firmware upgrade; Anti-interference metal shell, no radiation, excellent heat dissipation; RoHS compliant; Low power consumption and low heat output
+
+2.VideoWall_H_Series_High_Brightness_OHL_Models
+Product Model: H4930LN-OHL, HG5530LN-OHL
+- Core Question: What are the core display specs?
+- Answer: Size:49''(H4930LN-OHL)/55''(HG5530LN-OHL); Aspect Ratio:16:9; Resolution:1920x1080@60Hz; Panel:LG; Backlight:D-LED; Color Depth:10bit; Viewing Angle:178°/178°; Contrast:1200:1; Response Time:8ms; Brightness:450cd/m²
+- Core Question: What is the splicing gap and material?
+- Answer: Bezel:3.5mm; Material:Sheet Metal & Plastic; Open Cell; Installation Method:Wall mounting
+- Core Question: What working performance and lifespan?
+- Answer: Operation Hours:7x24h; Service Life:>30000h; Machine Power Consumption:<120W(49 inch H4930LN-OHL), <150W(55 inch HG5530LN-OHL); Power Input:AC 100-240V~50Hz/60Hz; Use Humidity:20%-80%; Operating Temperature:0°C~+40°C
+- Core Question: What are the physical dimensions and weight?
+- Answer:
+  49 inch H4930LN-OHL: Bare Dimension 1078.5x95.1x608.7mm, Package 1220x280x730mm, Net Weight 14.5kg single / 34kg two units including packaging
+  55 inch HG5530LN-OHL: Bare 1213.6x79.9x684.4mm, Package 1300x260x870mm, Net Weight 20kg single / 48kg two units including packaging
+- Core Question: What interfaces are supported?
+- Answer: Input:USB x1, DP x1 (Max 3840x2160 @ 60Hz), HDMI x1 (Max 3840x2160 @ 60Hz), DVI x1 (Max 3840x2160 @ 30Hz), VGA x1 (Max 1920x1080 @ 60Hz), RS232 x1, AUDIO x1; Output:RS232 (Option1 looping x1, Option2 x2), HDMI 2.0 (Option1 x1 3840x2160 @ 30Hz, Option2 x2)
+
+##
+Display Type:Professional Display
+1.ProDisplay_P_Series_Display_Parameters
+Product Model: P43/P49/P55/P65/P75/P86/P98/P110
+- Core Question: What are the core display parameters?
+- Answer: Size:43''/49''/55''/65''/75''/86''/98''/110''; Resolution: FHD(1920x1080)/UHD(3840x2160); Backlight:ELED/DLED,Anti‑Glare optional; Brightness:350‑450cd/m²(Typ); Viewing Angle:178°(H/V); Grayscale Response Time: <8ms
+2.
+- Core Question: What is the lifespan and working performance?
+- Answer: LED backlight lifespan:100,000hr; Designed for 24/7 continuous operation; Smart energy‑saving function,standby power consumption:0.5W; Aluminum narrow‑bezel frame(bezel 28mm,custom color available); PC expansion slots for convenient audio‑video signal input/output
+3.
+- Core Question: What interfaces and audio are supported?
+- Answer: Input: HDMI IN×1‑4, VGA IN×1, VGA AUDIO IN×1, AV IN×1,RS232×1,USB(Media)×1; Output: AV OUT×1, Earphone×1, SPDIF×1; Sound Power: 5W×2 /15W×2 speakers,subwoofer optional
+4.
+- Core Question: What power and physical specs?
+- Answer: Power Supply: AC110‑240V 50/60Hz; Max Power Consumption:100W(P43) up to 720W(P110); Working Humidity:10‑90% Non‑Condensing; Application Scenarios:exhibition centers,financial centers,courts,airports and other commercial‑grade scenes
+5.
+- Core Question: What heat dissipation advantages?
+- Answer: Optimized air‑duct and fan structure; Thermal imager test:screen & front‑frame temperature reduced 7.6℃; rear‑case near‑fan position temperature reduced 10.2℃
+
+##
+Display Type:Rear Projection Video Wall
+1.Projection_RGB70‑DLP60_Display_Specs
+Product Model: RGB‑70, DLP‑60
+- Core Question: What are the core display specs?
+- Answer: Size: DLP‑60(60''), RGB‑70(70''); Aspect Ratio:16:9; Resolution:1920×1080P; Brightness:1500ANSI(DLP‑60),2500ANSI(RGB‑70); Contrast:3000:1; Brightness Uniformity:≥95%; Viewing Angle:‑; Screen seam:0.1mm~1.0mm
+2.
+- Core Question: What light source and lifespan features?
+- Answer: DLP‑60:LED light‑source; RGB‑70:Original RGB laser module,125,000hrs standard‑mode light‑source lifespan; Lens service life >10 years; Whole unit lifespan >100000h; Adopt TI DLP industrial chip:no dead pixels,no ghosting,no screen‑burn
+3.
+- Core Question: What special functions and design?
+- Answer: Industry‑leading IP6x dust‑proof grade for core internal components; Redundant design for light source,power supply and signal input; Front‑maintenance design,save installation space; Intelligent brightness & chroma adjustment; Built‑in magnetic levitation ultra‑quiet fan,unit noise <20dB
+4.
+- Core Question: What interfaces and power?
+- Answer: Control Signal Input:RS‑232C D‑Sub 9×1,RJ45×1; Power Consumption:180W; Power Input:‑
+5.
+- Core Question: What core hardware configuration?
+- Answer: TI latest 1920 x 1080P LVDS DMD chip + DNP brand projection screen; Operating Temperature:‑; Working Humidity:‑
+
+##
+Display Type:Digital Signage Wall Mounted
+1.Signage_DS‑TW_Display_Touch
+Product Model: DS‑TW Series
+- Core Question: What display and touch specs?
+- Answer: Resolution:1920*1080 /3840*2160 optional; Aspect Ratio:16:9; Viewing Angle:178°; Response Time: ≤15ms; Working Frequency:60Hz; Brightness: ≤400cd/m²; Touch:Infrared touch,max 20 touch‑points,driver‑free;Touch resolution 32768*32768;Touch accuracy ≤2mm;Support fingers/touch‑pen / ≥5mm non‑transparent objects
+2.
+- Core Question: What physical and installation features?
+- Answer: Size:49''/55''/65''/75''/86''; Machine Size:1143*663.8* 68.5/93mm ~1934.8*1120.5*89.6/119.7mm; Net/Gross Weight:19KG/23KG ~55KG/68KG; 4mm ordinary explosion‑proof glass; Installation:horizontal wall‑mount,vertical wall‑mount,ceiling‑mount,embedded installation; VESA 300*300 /400*400 /600*400
+3.
+- Core Question: What working performance and functions?
+- Answer: Support 7×24‑hour continuous‑run; Low power consumption,good heat dissipation; Built‑in stereo speakers; Optional built‑in camera; Easy maintenance,simple control; Custom content playback; Interface:RJ45,USB*2,VGA,AV IN/OUT,SPDIF OUT,RS232 UART,OPS optional
+4.
+- Core Question: What power supply and other specs?
+- Answer: Input Voltage:AC100‑240V 50/60Hz; Standby Power ≤3W; Cursor Speed:120 Dot/s; Service Life >60000 Hour
+
+##
+Display Type:Digital Signage Floor‑Standing
+1.Signage_DS‑P_Display_Specs
+Product Model: DS‑P Series (43''/49''/55''/65'')
+- Core Question: What core display specs?
+- Answer: Aspect Ratio:16:9; Backlight:ELED; Resolution:1920×1080 / 3840×2160(optional); Contrast:1200:1; Brightness:280‑350cd/m²; Viewing Angle:178°; Response Time:6.5ms; Display Color:8bit /16.7 Million colors
+2.
+- Core Question: What working performance and lifespan?
+- Answer: Support 7×24‑hour playback; Screen Life ≥50000Hours; Power Consumption:110W‑250W; Dolby sound‑effects; Functions:HD display,smart split‑screen,remote publishing,multi‑format media playback
+3.
+- Core Question: What touch and physical features?
+- Answer: Optional Touch:Infrared Touch / Capacitive Touch;support multi‑user gesture interaction(zoom in/out); Product Size:1785*593*31mm ~2055*870*31mm; Display Area:943*532mm ~1430.5*806mm; Support LOGO replacement
+
+##
+Display Type:Digital Signage Transparent OLED
+1.Signage_OL55_Display_Specs
+Product Model: OL55 Panel OT55
+- Core Question: What core display specs?
+- Answer: Size:55''; Aspect Ratio:‑; Resolution:‑; High‑transparency screen,high‑contrast,high‑color‑saturation; ultra‑thin fashion appearance; wide viewing perspective
+2.
+- Core Question: What physical and power specs?
+- Answer: Product Size:‑; Working Power:‑; Ultra‑thin lightweight cabinet; screen becomes transparent glass state when powered off
+3.
+- Core Question: What functions and application?
+- Answer: Fast content update,multiple release modes; optional high‑interactive touch function; low‑energy consumption; Scenarios:retail shop windows,shopping mall exhibition,commercial advertising
+
+##
+Display Type:Digital Signage Outdoor Wall&Hang
+1.Signage_DS‑OD_Protection_Material
+Product Model: DS‑OD Series (55''/65'')
+2.
+- Core Question: What protection and material features?
+- Answer: Shell:1.5mm galvanized sheet,anti‑corrosion >5‑years; Waterproof grade:IP55; Front protective glass:5mm ultra‑clear tempered anti‑glare glass,fire‑proof,dust‑proof
+3.
+- Core Question: What display and working specs?
+- Answer: Resolution:1920x1080p(3840x2160p optional); Aspect Ratio:16:9; Viewing Angle:178°; Brightness:2000nits,support ambient‑light automatic brightness adjustment; 7*24h operation; Lifespan ≥50000 hours; Rain‑proof,wind‑proof,lightning‑proof
+4.
+- Core Question: What power and working environment?
+- Answer: Working Humidity:0~90%RH; Power supply:‑
+5.
+- Core Question: What installation and functions?
+- Answer: Installation:Wall‑mounted & Hanging; Built‑in speakers; dynamic multimedia content playback
+
+##
+Display Type:Digital Signage Outdoor Floor‑Stand
+1.Signage_DS‑OF_Protection_Material
+Product Model: DS‑OF Series (75'')
+2.
+- Core Question: What protection and material features?
+- Answer: Shell:1.5mm galvanized sheet,anti‑corrosion >5‑years; Waterproof grade:IP55(IP65 optional); Front glass:5mm ultra‑clear tempered anti‑glare glass
+3.
+- Core Question: What display and working specs?
+- Answer: Size:75''; Resolution:1920x1080p(3840x2160p optional); Viewing Angle:178°(H)/178°(V); Brightness:2000nits,intelligent ambient‑light brightness adjustment; Lifespan ≥50000 hours; Rain‑proof,wind‑proof,Level‑3 lightning‑protection
+4.
+- Core Question: What power and working environment?
+- Answer: Cooling system:intelligent direct‑ventilation heat‑dissipation + heating system; Working Humidity:10~90%RH
+5.
+- Core Question: What installation and functions?
+- Answer: Installation:Floor‑standing; Support dynamic multimedia playback
+
+##
+Display Type:Digital Signage Rotary Floor‑Stand
+1.Signage_DS‑S55_Display_Specs
+Product Model: DS‑S55 Series
+- Core Question: What core display specs?
+- Answer: Panel Size:55''; Aspect Ratio:16:9; Resolution:Full HD1920*1080P; Response Time:6ms; Display Color:8 bit /16.7 Million colors; Brightness:‑
+2.
+- Core Question: What working performance and power?
+- Answer: 7×24‑hour continuous‑run; Lifespan ≥50000hour; Power Consumption:‑; Input Voltage:AC100‑240V 50/60Hz; Built‑in speakers
+3.
+- Core Question: What physical and working environment?
+- Answer: Installation:Floor‑Standing Without Wheels; Operating Temperature:0°C‑40°C; Operating Humidity:10‑90%RH; Plug‑and‑play; free split‑screen playback; good heat‑dissipation; low‑power consumption
+
+##
+Display Type:Accessory‑Bracket
+1.Bracket_VideoWall_FloorStand
+Product Model: ST22A,ST22B,ST23A,ST33A,ST33B
+- Core Question: What are the parameters for video wall floor stand?
+- Answer: Color:Black; Material:Steel /Aluminum alloy; Suggest applicable screen size:46''‑55''; Orientation:Landscape; VESA Standard:Max. 800*400mm Landscape
+2.
+- Core Question: What are the parameters for pop‑out video wall mount?
+- Answer: Structure:Single‑frame seamless steel‑pipe welding; customized hydraulic‑rods; high‑quality self‑locking accessories with closing‑prompt sound; anti‑fall screw‑lock; embedded flat‑seam steel pipe to improve stability
+3.
+- Core Question: What are the parameters for IFP moving floor stand?
+- Answer: Product Model:FL101,FL102,FL201,FL202; Size for 65‑86 inch:1150 x 665 x 1603mm; Size for 86‑110 inch:1250 x 782 x 1750mm; Max load:65‑86:100kg;86‑110:130kg; Color:silver‑gray/black; Universal brake pulley,double‑row‑hole thickened hanging‑rod,cable‑management design
+##
+Display Type:CMS System
+1.CMS_Content_Management_System
+Product Model:Integrated Digital Signage CMS
+- Core Question: What architecture & core function?
+- Answer: B/S system architecture; Realize remote device management,program edit&publish,material upload&storage,publish‑statistics,task‑management,peripheral‑module setting; Support multi‑screen batch management,preview,size adjustment,coordinate positioning;text,animation,clock,temp‑humidity display effects supported
+- Core Question: What are the two playback modes?
+- Answer: Sync Player‑HD Show:support material edit,multi‑program plan,area layout,playback‑control,screen‑management; Asynchronous Player‑HD Player:no need IP setting for controlling PC,auto‑connect control‑card,three‑layer program‑page‑content‑area structure,visual drag‑adjust play‑order

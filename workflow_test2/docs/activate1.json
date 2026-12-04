@@ -1,0 +1,24 @@
+[
+{
+    "type":"价格唤醒",
+    "description":"产品价格更新",
+    "content":"My friend, our prices have just been updated today. I will send this to you to see if it helps."
+},
+{
+    "type":"展会唤醒",
+    "description":"我明天参加展会，收集资料给您",
+    "content":"My friend, I will be accompanying my client to see the XX exhibition tomorrow.\nIf you are interested, I will help you to look around and collect information. "
+},
+{
+    "type":"案例唤醒",
+    "description":"发送案例资料给客户",
+    "content":["Hello, we haven't had a deep conversation since adding each other. Would you mind introducing your main business?\nI have many project cases that our company has done over the past 12 years.\nIf you have any targeted market, I can share project cases with you.",
+"Hello, we have been friends for such a long time, but you have not replied to me.\nI have compiled a collection of videos of different industry project cases that our company has done before and various latest industry solution information. I will send you a copy.\nPlease see if there are any projects in the same industry as yours. If you need information in this section, I can also share it with you."]
+},
+{
+    "type":"自荐唤醒",
+    "description":"向客户介绍我们有丰富的项目经验，能应对各种情况",
+    "content":"I have been working in the command center solution industry for 5 years. I have worked on hundreds of projects, big and small, and almost all the solutions on the market.\nIf you encounter some strange bids and don't know who they are from, or don't know what solution to use to bid, we can discuss and I will share you the solution."
+}
+
+]

@@ -1,0 +1,19 @@
+.layout {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sider {
+  background: #1e293b !important;
+}
+
+.sider :global(.ant-layout-sider-trigger) {
+  background: #1e293b !important;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #f1f5f9;
+}

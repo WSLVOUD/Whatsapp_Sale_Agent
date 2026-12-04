@@ -1,0 +1,883 @@
+[
+  {
+    "Type": "Color Light",
+    "Item": "LED Control System(Receiving Card)",
+    "Specs": {
+      "MRC08": {
+        "Model": "MRC08",
+        "Max_pixel": "8 ports",
+        "Price_FOB": 9.73,
+        "Description": ""
+      },
+      "MRC12": {
+        "Model": "MRC12",
+        "Max_pixel": "12 ports",
+        "Price_FOB": 11.43,
+        "Description": ""
+      },
+      "MRC32": {
+        "Model": "MRC32",
+        "Max_pixel": "16 ports",
+        "Price_FOB": 13.28,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "LED Control System(Sending Card)",
+    "Specs": {
+      "MPC2 Card": {
+        "Model": "MPC2 Card",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 87.0,
+        "Description": "2* network port output, maximum width 2560, maximum height 2560, 3.5mm audio input*1, DVI*1 input，'Box+40USD"
+      },
+      "MPC4": {
+        "Model": "MPC4",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 231.0,
+        "Description": "4* network port outputs, maximum width 4096, maximum height 2560, 3.5mm audio input*1, HDMI1.4 input*1, DVI input*1, HDMI loop*1"
+      },
+      "MPC6": {
+        "Model": "MPC6",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 355.0,
+        "Description": "6* network port outputs, maximum width 4096, maximum height 2560, 3.5mm audio input*1, HDMI1.4 input*1, DVI input*1, HDMI loop*1, DVI loop*1, optional optical fiber*3 output"
+      },
+      "MPC20": {
+        "Model": "MPC20",
+        "Max_pixel": "8.85million",
+        "Price_FOB": 850.0,
+        "Description": "20* network port output, maximum width 8192, maximum 8192, supports 3D function, DP1.2*1 input, HDMI2.0*1 input"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "LED All-in-One Processor(Processor + Sending System)",
+    "Specs": {
+      "VPC2S": {
+        "Model": "VPC2S",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 92.0,
+        "Description": "Input supports 1x HDMI and 2x DVI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 4096 pixels, or the maximum height can be 2560 pixels.\nSupport 2x Gigabit network port output"
+      },
+      "VPC4S": {
+        "Model": "VPC4S",
+        "Max_pixel": "2.6million",
+        "Price_FOB": 170.0,
+        "Description": "Input supports 1x HDMI and 2x DVI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 4096 pixels, or the maximum height can be 2560 pixels.\nSupport 4x Gigabit network port output"
+      },
+      "VPC6": {
+        "Model": "VPC6",
+        "Max_pixel": "3.9million",
+        "Price_FOB": 386.0,
+        "Description": "Input supports 1x HDMI and 2x DVI and 1x SDI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 8192 pixels, or the maximum height can be 4096 pixels.\nSupport 6x Gigabit network port output"
+      },
+      "VPC7": {
+        "Model": "VPC7",
+        "Max_pixel": "5.2million",
+        "Price_FOB": 463.0,
+        "Description": "Input supports 1x HDMI and 2x DVI and 1x SDI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 8192 pixels, or the maximum height can be 4096 pixels.\nSupport 8x Gigabit network port output"
+      },
+      "VPC8E": {
+        "Model": "VPC8E",
+        "Max_pixel": "5.24million",
+        "Price_FOB": 927.0,
+        "Description": "Input supports 1x DP1.2, 1x HDMI 2.0, 2x HDMI1.4 and 2x DVI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 16384 pixels, or the maximum height can be 8192 pixels.\nSupport 8x Gigabit network port output"
+      },
+      "VPC12": {
+        "Model": "VPC12",
+        "Max_pixel": "7.2million",
+        "Price_FOB": 618.0,
+        "Description": "Input supports 3x HDMI and 1x DVI and 1x SDI, maximum input resolution 1920×1200@60Hz\nThe maximum width can be 8192 pixels, or the maximum height can be 4096 pixels.\nSupport 12x Gigabit network port output"
+      },
+      "VPC16E": {
+        "Model": "VPC16E",
+        "Max_pixel": "10.48million",
+        "Price_FOB": 1328.0,
+        "Description": "Input supports 1x DP1.2, 1x HDMI 2.0, 2x HDMI1.4 and 2x DVI, maximum input resolution 3840x2160@60Hz\nThe maximum width can be 16384 pixels, or the maximum height can be 8192 pixels.\nSupport 16x Gigabit network port output"
+      },
+      "VPC20": {
+        "Model": "VPC20",
+        "Max_pixel": "13.0million",
+        "Price_FOB": 1452.0,
+        "Description": "Input supports 1x DP1.2, 1x HDMI 2.0, 2x HDMI1.4 and 2x DVI, maximum input resolution 3840x2160@60Hz\nThe maximum width can be 16384 pixels, or the maximum height can be 8192 pixels.\nSupport 20x Gigabit network port output"
+      },
+      "VPC26M": {
+        "Model": "VPC26M",
+        "Max_pixel": "17.03million",
+        "Price_FOB": 1776.0,
+        "Description": "Input supports 1x DP1.2, 1x HDMI 2.0, 2x HDMI1.4 and 2x DVI and 1x USB, maximum input resolution 3840x2160@60Hz\nThe maximum width can be 16384 pixels, or the maximum height can be 8192 pixels.\nSupport 26x Gigabit network port output or 3x 10G optical output port"
+      },
+      "VPC40M": {
+        "Model": "VPC40M",
+        "Max_pixel": "26.21million",
+        "Price_FOB": 3057.0,
+        "Description": "Input supports 1x DP1.2, 1x HDMI 2.0, 2x HDMI1.4 and 2x DVI and 1x USB, maximum input resolution 3840x2160@60Hz\nThe maximum width can be 16384 pixels, or the maximum height can be 8192 pixels.\nSupport 40x Gigabit network port output or 4x 10G optical output port"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "Cloud Media Player(Web Based)",
+    "Specs": {
+      "WPC3P": {
+        "Model": "WPC3P",
+        "Max_pixel": "0.65million",
+        "Price_FOB": 95.0,
+        "Description": "Single network port,  maximum 3840 points, maximum width 4096 points, asynchronous display",
+        "Remark": "4G Module \n+80USD"
+      },
+      "WPC100": {
+        "Model": "WPC100",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 247.0,
+        "Description": "2* network ports,  maximum height 2560 points, maximum width 4096 points, synchronous and asynchronous display",
+        "Remark": "4G Module \n+80USD"
+      },
+      "WPC200": {
+        "Model": "WPC200",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 340.0,
+        "Description": "4* network ports,  maximum height 2560 points, maximum width 4096 points, synchronous and asynchronous display",
+        "Remark": "4G Module \n+80USD"
+      },
+      "WP2K": {
+        "Model": "WP2K",
+        "Max_pixel": "HDMI Out",
+        "Price_FOB": 155.0,
+        "Description": "CPU: 4 Core Processor/1.8Ghz\nRAM: 2GB, ROM: 8GB, System:  Android \nOutput: 1xHDMI 1.3, 1xAudio\nInput:1xUSB 3.0\nResolution with maximum: 1920x1200@60Hz\nNetwork Communication: LAN,WiFi,4G(Option)",
+        "Remark": "4G Module \n+80USD"
+      },
+      "WP4K": {
+        "Model": "WP4K",
+        "Max_pixel": "HDMI Out",
+        "Price_FOB": 308.0,
+        "Description": "CPU: 6 Core Processor/1.8Ghz\nRAM: 2GB, ROM: 8GB, System:  Android \nOutput:1xHDMI 2.0, 1xAudio\nInput:1xUSB 3.0, 2xUSB 2.0\nResolution with maximum: 3840x2160@60Hz\nNetwork Communication: LAN,WiFi,4G(Option)",
+        "Remark": "4G Module \n+80USD"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "Chassis",
+    "Specs": {
+      "VKX2": {
+        "Colorlight_Model": "X100Pro-2U",
+        "Model": "VKX2",
+        "Function": "Main Chassis",
+        "Price_FOB": 500.0,
+        "Description": "2U,2x input slots, 4x output slots, Not Support Redundant Power Supply"
+      },
+      "VKX4": {
+        "Colorlight_Model": "X100Pro-4U",
+        "Model": "VKX4",
+        "Function": "Main Chassis",
+        "Price_FOB": 786.0,
+        "Description": "4U,4x input slots, 4x output slots, 1+1 Optional Redundant Power Supply"
+      },
+      "VKX7": {
+        "Colorlight_Model": "X100Pro-7U",
+        "Model": "VKX7",
+        "Function": "Main Chassis",
+        "Price_FOB": 1490.0,
+        "Description": "7U,8x input slots, 8x output slots, 1+1 Optional Redundant Power Supply"
+      },
+      "VKX11": {
+        "Colorlight_Model": "X100Pro-11U",
+        "Model": "VKX11",
+        "Function": "Main Chassis",
+        "Price_FOB": 1650.0,
+        "Description": "11U,16x input slots, 18x output slots, 1+1 Optional Redundant Power Supply"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "Input Card",
+    "Specs": {
+      "VKX-QDVI-IN": {
+        "Colorlight_Model": "4xDVI input card",
+        "Model": "VKX-QDVI-IN",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "DVI"
+      },
+      "VKX-QHDMI-IN": {
+        "Colorlight_Model": "4xHDMI input card",
+        "Model": "VKX-QHDMI-IN",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "HDMI1.3"
+      },
+      "VKX-DHDDP4K-IN": {
+        "Colorlight_Model": "1xHDMI2.0+1xDP1.2 input card",
+        "Model": "VKX-DHDDP4K-IN",
+        "Function": "2 channels",
+        "Price_FOB": 911.0,
+        "Description": "HDMI2.0+DP1.2"
+      },
+      "VKX-SHD4K-IN": {
+        "Colorlight_Model": "1xHDMI 2.0 input card",
+        "Model": "VKX-SHD4K-IN",
+        "Function": "1 channel",
+        "Price_FOB": 660.0,
+        "Description": "HDMI2.0"
+      },
+      "VKX-SDP4K-IN": {
+        "Colorlight_Model": "1xDP1.2 input card",
+        "Model": "VKX-SDP4K-IN",
+        "Function": "1 channel",
+        "Price_FOB": 660.0,
+        "Description": "DP1.2"
+      },
+      "VKX-SSDI-IN": {
+        "Colorlight_Model": "1x12G SDI input card",
+        "Model": "VKX-SSDI-IN",
+        "Function": "1 channel",
+        "Price_FOB": 660.0,
+        "Description": "12G SDI"
+      },
+      "VKX-QSDI-IN": {
+        "Colorlight_Model": "4x3G SDI input card",
+        "Model": "VKX-QSDI-IN",
+        "Function": "4 channels",
+        "Price_FOB": 911.0,
+        "Description": "3G SDI"
+      },
+      "VKX-DVGCV-IN": {
+        "Colorlight_Model": "2xCVBS+2xVGA input card",
+        "Model": "VKX-DVGCV-IN",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "CVBS+VGA"
+      },
+      "VKX-QVGA-IN": {
+        "Colorlight_Model": "4xVGA input card",
+        "Model": "VKX-QVGA-IN",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "VGA"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "Output Card",
+    "Specs": {
+      "VKX-QDVI-OC": {
+        "Colorlight_Model": "4xDVI output card",
+        "Model": "VKX-QDVI-OC",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "DVI"
+      },
+      "VKX-QHDMI-OC": {
+        "Colorlight_Model": "4xHDMI output card",
+        "Model": "VKX-QHDMI-OC",
+        "Function": "4 channels",
+        "Price_FOB": 440.0,
+        "Description": "HDMI1.3"
+      },
+      "VKX-SHD4K-OC": {
+        "Colorlight_Model": "1xHDMI2.0 output card",
+        "Model": "VKX-SHD4K-OC",
+        "Function": "1 channel",
+        "Price_FOB": 660.0,
+        "Description": "HDMI2.0"
+      },
+      "VKX-8R-OC": {
+        "Colorlight_Model": "8xRJ45 sending card",
+        "Model": "VKX-8R-OC",
+        "Function": "5.2 million pixels",
+        "Price_FOB": 495.0,
+        "Description": "8x RJ45 Ethernet ports"
+      },
+      "VKX-10R-OC": {
+        "Colorlight_Model": "10xRJ45 sending card",
+        "Model": "VKX-10R-OC",
+        "Function": "6.5 million pixels",
+        "Price_FOB": 535.0,
+        "Description": "10x RJ45 Ethernet ports"
+      },
+      "VKX-PRE-OC": {
+        "Colorlight_Model": "2xHDMI preview card",
+        "Model": "VKX-PRE-OC",
+        "Function": "/",
+        "Price_FOB": 565.0,
+        "Description": "2x HDMI 1.3"
+      },
+      "VKX-SFI-OC": {
+        "Colorlight_Model": "1xFiber output card",
+        "Model": "VKX-SFI-OC",
+        "Function": "/",
+        "Price_FOB": 500.0,
+        "Description": "1x 10G LC Fiber output +1 back up, Max 2km, 1310nm"
+      }
+    }
+  },
+  {
+    "Type": "Color Light",
+    "Item": "PSU",
+    "Specs": {
+      "VKX-PSU": {
+        "Colorlight_Model": "RPSU",
+        "Model": "VKX-PSU",
+        "Function": "/",
+        "Price_FOB": 158.0,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED Control System(Receiving Card)_MR Series",
+    "Specs": {
+      "MR208": {
+        "Model": "MR208",
+        "Max_pixel": "8 ports",
+        "Price_FOB": 10.66,
+        "Description": ""
+      },
+      "MR412": {
+        "Model": "MR412",
+        "Max_pixel": "12 ports",
+        "Price_FOB": 12.51,
+        "Description": ""
+      },
+      "MR416": {
+        "Model": "MR416",
+        "Max_pixel": "16 ports",
+        "Price_FOB": 13.9,
+        "Description": ""
+      },
+      "MR532": {
+        "Model": "MR532",
+        "Max_pixel": "16 ports",
+        "Price_FOB": 14.83,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED Control System(Receiving Card)_AXS Series",
+    "Specs": {
+      "A5S PLUS": {
+        "Model": "A5S PLUS",
+        "Max_pixel": "512*384",
+        "Price_FOB": 10.2,
+        "Description": ""
+      },
+      "A7S PLUS": {
+        "Model": "A7S PLUS",
+        "Max_pixel": "512*512",
+        "Price_FOB": 14.83,
+        "Description": ""
+      },
+      "A8S-N": {
+        "Model": "A8S-N",
+        "Max_pixel": "512*384, 22bit",
+        "Price_FOB": 21.62,
+        "Description": ""
+      },
+      "A8S Pro": {
+        "Model": "A8S Pro",
+        "Max_pixel": "512*512, 22bit,Full Gray",
+        "Price_FOB": 29.34,
+        "Description": ""
+      },
+      "A10S PLUS-N": {
+        "Model": "A10S PLUS-N",
+        "Max_pixel": "512*512,22bit",
+        "Price_FOB": 29.34,
+        "Description": ""
+      },
+      "A10S Pro": {
+        "Model": "A10S Pro",
+        "Max_pixel": "512*512,22bit,Full Gray",
+        "Price_FOB": 42.5,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED Control System(Sending Card)_MP Series",
+    "Specs": {
+      "MP300": {
+        "Model": "MP300",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 143.0,
+        "Description": "1xSL-DVI, 1xAudio\nResolution with maximum width:3840x340@60Hz, height: 512x2560@60Hz\n2xRJ45 Maximum loading capacity of a single port: 650000 pixels\nColor bit depth: 8bit"
+      },
+      "MP700": {
+        "Model": "MP700",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 255.0,
+        "Description": "1xSL-DVI, 1xHDMI 1.3 ,HDCP1.4, 1xAudio\nResolution with maximum width:3840x600@60Hz, height: 822x2560@60Hz\n6xRJ45 Maximum loading capacity of a single port: 650000 pixels,average loading capacity of a single port: 480000 pixels\nColor bit depth: 8bit"
+      },
+      "MP1600\n(Chinese Market)": {
+        "Model": "MP1600\n(Chinese Market)",
+        "Max_pixel": "8.3million",
+        "Price_FOB": 1050.0,
+        "Description": "4xSL-DVI or 2xDL-DVI, 1xDP1.2 ,HDCP1.3, Support 3D\nResolution with maximum width:7680x1080@60Hz, height: 1080x7680@60Hz\n16xRJ45 Maximum loading capacity of a single port: 650000 pixels,average loading capacity of a single port: 550000 pixels\nColor bit depth: 8/10/12bit"
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED Control System(Sending Card)_Novastar",
+    "Specs": {
+      "MCTRL4K\n(International Market)": {
+        "Model": "MCTRL4K\n(International Market)",
+        "Max_pixel": "8.3million",
+        "Price_FOB": 3320.0,
+        "Description": "1×DP1.2,1×HDMI2.0,2×Dual DVI, Support 3D, HDR\nResolution with maximum width:7680x1080@60Hz, height: 1080x7680@60Hz\n16xRJ45 Maximum loading capacity of a single port: 650000 pixels,average loading capacity of a single port: 550000 pixels\nColor bit depth: 8/10/12bit"
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED All-in-One Processor(Processor + Sending System)_VP Series",
+    "Specs": {
+      "VP760": {
+        "Model": "VP760",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 98.0,
+        "Description": "1xSL-DVI, 1xVGA, 1xHDMI, 1xCVBS, 1xUSB\nResolution with maximum width:3840x600@60Hz, height:  600x1920@60Hz\n2xRJ45 Maximum loading capacity of a single port: 650000 pixels\nColor bit depth: 8bit"
+      },
+      "VP960": {
+        "Model": "VP960",
+        "Max_pixel": "2.6million",
+        "Price_FOB": 170.0,
+        "Description": "1xSL-DVI, 1xVGA, 1xHDMI, 1xCVBS, 1xUSB\n1xAudio input ,1xAudio output\nResolution with maximum width:3840x340@60Hz, height: 680x1920@60Hz\n4xRJ45 Maximum loading capacity of a single port: 650000 pixels\nColor bit depth: 8bit"
+      },
+      "VP1060": {
+        "Model": "VP1060",
+        "Max_pixel": "3.9million",
+        "Price_FOB": 402.0,
+        "Description": "1xSL-DVI, 2xHDMI 1.3, HDCP1.4, 1x3G-SDI\n1xAudio input,1xAudio output\nResolution with maximum width:1024x256@60Hz,height:320x8192@60Hz\n6xRJ45 Maximum loading capacity of a single port: 650000 pixels\n1xHDMI MVR, 3xWindows+1xOSD\nColor bit depth: 8bit"
+      },
+      "VP1160": {
+        "Model": "VP1160",
+        "Max_pixel": "6.5million",
+        "Price_FOB": 633.0,
+        "Description": "1xSL-DVI, 2xHDMI 1.4, HDCP1.4, 1x3G-SDI, 1xAudio input, 1xAudio output\nResolution with maximum width:10240x600@60Hz, height:780x8192@60Hz\n10xRJ45 Maximum loading capacity of a single port: 650000 pixels\n1xHDMI MVR, 3xWindows+1xOSD\nColor bit depth: 8bit"
+      },
+      "VP1260": {
+        "Model": "VP1260",
+        "Max_pixel": "10.4million",
+        "Price_FOB": 1405.0,
+        "Description": "4xHDMI1.3, HDCP1.4, 2xHDMI 2.0, HDCP2.2 HDR Support, 1x3G-SDI\nResolution with maximum width:16384x600@60Hz, height:1250x8192@60Hz\n16xRJ45 Maximum loading capacity of a single port: 650000 pixels\n4x 10G OPT output, 1xHDMI MVR, 5xWindows+1xOSD\nColor bit depth: 8/10/12bit"
+      },
+      "VP2460": {
+        "Model": "VP2460",
+        "Max_pixel": "15.6million",
+        "Price_FOB": 1868.0,
+        "Description": "4xHDMI1.3, HDCP1.4, 2xHDMI 2.0, HDCP2.2 HDR Support, 1xDP1.2 HDCP1.3\n1xAudio input ,1xAudio output\nResolution with maximum width:16384x950@60Hz, height:1900x8192@60Hz\n24xRJ45 Maximum loading capacity of a single port: 650000 pixels\n1xHDMI MVR, 6xWindows+1xOSD\nColor bit depth: 8/10/12bit"
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "LED All-in-One Processor(Processor + Sending System)_Novastar",
+    "Specs": {
+      "VX400": {
+        "Model": "VX400",
+        "Max_pixel": "2.6million",
+        "Price_FOB": 850.0,
+        "Description": "Max width: 10240 pixels,  Max height: 8192 pixels\nInput:1x 3G-SDI,2x HDMI 1.3,1x DVI,1x OPT1\nOutput: 4x Ethernet Ports, 1x HDMI1.3,1x HDMI1.3 LOOP,1x DVI LOOP,1x 3G-SDI LOOP,2x OPT"
+      },
+      "VX600": {
+        "Model": "VX600",
+        "Max_pixel": "3.9million",
+        "Price_FOB": 911.0,
+        "Description": "Max width: 10240 pixels,  Max height: 8192 pixels\nInput:1x 3G-SDI,2x HDMI 1.3,1x DVI,1x OPT1\nOutput: 6x Ethernet Ports,1x HDMI1.3,1x HDMI1.3 LOOP,1x DVI LOOP,1x 3G-SDI LOOP,2x OPT"
+      },
+      "VX1000 Pro": {
+        "Model": "VX1000 Pro",
+        "Max_pixel": "6.5million",
+        "Price_FOB": 1426.0,
+        "Description": "Max width: 10240 pixels,  Max height: 8192 pixels\nInput:1x 3G-SDI,2x HDMI 1.4,2x DVI(HDMI 1.4),1x OPT1\nOutput: 10x Ethernet Ports,1x HDMI1.3,1x HDMI1.4 LOOP,1x DVI LOOP,1x 3G-SDI LOOP,2x OPT"
+      },
+      "NovaPro UHD JR": {
+        "Model": "NovaPro UHD JR",
+        "Max_pixel": "10.4million",
+        "Price_FOB": 5404.0,
+        "Description": "The maximum width is 16K and maximum height is 8K, HDR\nInput:1× DP 1.2, 4 × DVI, 1 × HDMI 2.0 with loop output and 2 × 12G-SDI with loop output\nOutput: 16 × Neutrik Ethernet output and 4 × optical fiber output, with loading capacity up to 10,400,000 pixels"
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "Cloud Media Player(Web Based)_WP Series",
+    "Specs": {
+      "WP30": {
+        "Model": "WP30",
+        "Max_pixel": "0.65million",
+        "Price_FOB": 217.0,
+        "Description": "CPU: 4 Core Processor/1.8Ghz\nRAM: 1GB, ROM: 16GB, System:  Android 11\nOutput:1xRJ45,  1xAudio\nInput:1xUSB 3.0\nResolution with maximum wight: 4096x160@60Hz height:160x4096@60Hz\nNetwork Communication: LAN,WiFi,4G(Option)",
+        "Remark": "4G Module \n+60USD"
+      },
+      "WP50": {
+        "Model": "WP50",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 294.0,
+        "Description": "CPU: 4 Core Processor/1.8Ghz\nRAM: 1GB, ROM: 16GB, System:  Android 11\nOutput:2xRJ45, 1xHDMI 1.3, 1xAudio\nInput: 1xHDMI 1.3, 1xUSB 3.0\nResolution with maximum wight: 4096x320@60Hz height:320x4096@60Hz\nNetwork Communication: LAN,WiFi,4G(Option)",
+        "Remark": "4G Module \n+60USD"
+      },
+      "WP60": {
+        "Model": "WP60",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 371.0,
+        "Description": "CPU: 4 Core Processor/1.8Ghz\nRAM: 1GB, ROM: 16GB, System:  Android 11\nOutput:4xRJ45, 1xHDMI 1.4, 1xAudio\nInput:1xHDMI 1.4, 1xUSB 3.0\nResolution with maximum wight: 4096x560@60Hz height:560x4096@60Hz\nNetwork Communication: LAN,WiFi,4G(Option)",
+        "Remark": "4G Module \n+60USD"
+      }
+    }
+  },
+  {
+    "Type": "Nova Star",
+    "Item": "Media Server",
+    "Specs": {
+      "ET1S-500": {
+        "Model": "ET1S-500",
+        "Max_pixel": "1 x4k or 4 x2k",
+        "Price_FOB": 740.0,
+        "Description": ""
+      },
+      "ET2S": {
+        "Model": "ET2S",
+        "Max_pixel": "1 x8k or 2 x4k",
+        "Price_FOB": 1350.0,
+        "Description": ""
+      },
+      "ET4S(A4)": {
+        "Model": "ET4S(A4)",
+        "Max_pixel": "1 x8k or 4 x4k",
+        "Price_FOB": 4680.0,
+        "Description": ""
+      },
+      "ET16S(2A4)": {
+        "Model": "ET16S(2A4)",
+        "Max_pixel": "2 x8k or 8 x4k",
+        "Price_FOB": 11500.0,
+        "Description": ""
+      },
+      "ET16S(3A4)": {
+        "Model": "ET16S(3A4)",
+        "Max_pixel": "3 x8k or 12 x4k",
+        "Price_FOB": 16800.0,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "VKH Video Wall Processor",
+    "Item": "Chassis",
+    "Specs": {
+      "H2": {
+        "Model": "H2",
+        "Function": "Main Chassis",
+        "Features": "2U",
+        "Description": "2x input slots, 2x output slots",
+        "Price_FOB": 456.0
+      },
+      "H5": {
+        "Model": "H5",
+        "Function": "Main Chassis",
+        "Features": "5U",
+        "Description": "10x input slots, 3x output slots",
+        "Price_FOB": 1006.0
+      },
+      "H9": {
+        "Model": "H9",
+        "Function": "Main Chassis",
+        "Features": "9U",
+        "Description": "15x input slots, 5x output slots",
+        "Price_FOB": 1509.0
+      },
+      "H9 Enhence": {
+        "Model": "H9 Enhence",
+        "Function": "Main Chassis",
+        "Features": "9U",
+        "Description": "15x input slots, 10x output slots",
+        "Price_FOB": 2043.0
+      },
+      "H15": {
+        "Model": "H15",
+        "Function": "Main Chassis",
+        "Features": "15U",
+        "Description": "30x input slots, 10x output slots",
+        "Price_FOB": 4243.0
+      },
+      "H15 Enhence": {
+        "Model": "H15 Enhence",
+        "Function": "Main Chassis",
+        "Features": "15U",
+        "Description": "30x input slots, 16x output slots",
+        "Price_FOB": 4900.0
+      }
+    }
+  },
+  {
+    "Type": "VKH Video Wall Processor",
+    "Item": "Input Card",
+    "Specs": {
+      "H_4xDVI input card": {
+        "Model": "H_4xDVI input card",
+        "Function": "4 channels",
+        "Features": "DVI",
+        "Description": "DVI",
+        "Price_FOB": 597.0
+      },
+      "H_4xHDMI input card": {
+        "Model": "H_4xHDMI input card",
+        "Function": "4 channels",
+        "Features": "HDMI1.3",
+        "Description": "HDMI1.3",
+        "Price_FOB": 597.0
+      },
+      "H_1xHDMI2.0+1xDP1.2 input card": {
+        "Model": "H_1xHDMI2.0+1xDP1.2 input card",
+        "Function": "2 channels",
+        "Features": "HDMI2.0+DP1.2",
+        "Description": "HDMI2.0+DP1.2",
+        "Price_FOB": 1179.0
+      },
+      "H_1xHDMI 2.0 input card": {
+        "Model": "H_1xHDMI 2.0 input card",
+        "Function": "1 channel",
+        "Features": "HDMI2.0",
+        "Description": "HDMI2.0",
+        "Price_FOB": 739.0
+      },
+      "H_2xHDMI 2.0 input card": {
+        "Model": "H_2xHDMI 2.0 input card",
+        "Function": "2 channels",
+        "Features": "HDMI2.0",
+        "Description": "HDMI2.0",
+        "Price_FOB": 1194.0
+      },
+      "H_1x12G SDI input card": {
+        "Model": "H_1x12G SDI input card",
+        "Function": "1 channel",
+        "Features": "12G SDI",
+        "Description": "12G SDI",
+        "Price_FOB": 1194.0
+      },
+      "H_2xRJ45 IP input card": {
+        "Model": "H_2xRJ45 IP input card",
+        "Function": "2 channels",
+        "Features": "2x RJ45 Ethernet ports",
+        "Description": "2x RJ45 Ethernet ports",
+        "Price_FOB": 1053.0
+      },
+      "H_4x3G SDI input card": {
+        "Model": "H_4x3G SDI input card",
+        "Function": "4 channels",
+        "Features": "3G SDI",
+        "Description": "3G SDI",
+        "Price_FOB": 1194.0
+      },
+      "H_2xCVBS+2xVGA input card": {
+        "Model": "H_2xCVBS+2xVGA input card",
+        "Function": "4 channels",
+        "Features": "CVBS+VGA",
+        "Description": "CVBS+VGA",
+        "Price_FOB": 597.0
+      },
+      "H_4xVGA input card": {
+        "Model": "H_4xVGA input card",
+        "Function": "4 channels",
+        "Features": "VGA",
+        "Description": "VGA",
+        "Price_FOB": 597.0
+      },
+      "H_2xDP1.1 input card": {
+        "Model": "H_2xDP1.1 input card",
+        "Function": "2 channels",
+        "Features": "DP1.1",
+        "Description": "DP1.1",
+        "Price_FOB": 597.0
+      }
+    }
+  },
+  {
+    "Type": "VKH Video Wall Processor",
+    "Item": "Output Card",
+    "Specs": {
+      "H_4xDVI output card": {
+        "Model": "H_4xDVI output card",
+        "Function": "4 channels",
+        "Features": "DVI",
+        "Description": "DVI",
+        "Price_FOB": 597.0
+      },
+      "H_4xHDMI output card": {
+        "Model": "H_4xHDMI output card",
+        "Function": "4 channels",
+        "Features": "HDMI1.3",
+        "Description": "HDMI1.3",
+        "Price_FOB": 597.0
+      },
+      "H_1xHDMI2.0 output card": {
+        "Model": "H_1xHDMI2.0 output card",
+        "Function": "1 channel",
+        "Features": "HDMI2.0",
+        "Description": "HDMI2.0",
+        "Price_FOB": 740.0
+      },
+      "H_16xRJ45+2xfiber sending card": {
+        "Model": "H_16xRJ45+2xfiber sending card",
+        "Function": "1040W",
+        "Features": "16x RJ45 Ethernet ports+2x OPT ports",
+        "Description": "16x RJ45 Ethernet ports+2x OPT ports",
+        "Price_FOB": 1194.0
+      },
+      "H_20xRJ45 sending card": {
+        "Model": "H_20xRJ45 sending card",
+        "Function": "1300W",
+        "Features": "20x RJ45 Ethernet ports",
+        "Description": "20x RJ45 Ethernet ports",
+        "Price_FOB": 1335.0
+      },
+      "H_2xRJ45+1xHDMI1.3 preview card": {
+        "Model": "H_2xRJ45+1xHDMI1.3 preview card",
+        "Function": "/",
+        "Features": "2x RJ45 Ethernet ports+1x HDMI 1.3",
+        "Description": "2x RJ45 Ethernet ports+1x HDMI 1.3",
+        "Price_FOB": 880.0
+      }
+    }
+  },
+  {
+    "Type": "VKH Video Wall Processor",
+    "Item": "PSU",
+    "Specs": {
+      "H_800W": {
+        "Model": "H_800W",
+        "Function": "/",
+        "Features": "PSU 800w",
+        "Description": "800w",
+        "Price_FOB": 142.0
+      }
+    }
+  },
+  {
+    "Type": "Huidu",
+    "Item": "LED Control System(Receiving Card)MOQ=50 units",
+    "Specs": {
+      "HD-R708": {
+        "Model": "HD-R708",
+        "Max_pixel": "8 ports",
+        "Price_FOB": 8.34,
+        "Description": ""
+      },
+      "HD-R712": {
+        "Model": "HD-R712",
+        "Max_pixel": "12 ports",
+        "Price_FOB": 9.12,
+        "Description": ""
+      },
+      "HD-R732": {
+        "Model": "HD-R732",
+        "Max_pixel": "16 ports",
+        "Price_FOB": 10.66,
+        "Description": ""
+      }
+    }
+  },
+  {
+    "Type": "Huidu",
+    "Item": "LED All-in-One Processor(Processor + Sending System)MOQ=5 units",
+    "Specs": {
+      "HD-KV210": {
+        "Model": "HD-KV210",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 54.0,
+        "Description": "1.3 million pixels@60Hz, Max wide is 3840 and max height is 2500\nSupport 2x Gigabit network port output"
+      },
+      "HD-KV410": {
+        "Model": "HD-KV410",
+        "Max_pixel": "2.3million",
+        "Price_FOB": 87.0,
+        "Description": "2.6 million pixels@60Hz, Max wide is 3840 and max height is 2500\nSupport 4x Gigabit network port output"
+      },
+      "HD-VP620": {
+        "Model": "HD-VP620",
+        "Max_pixel": "3.9million",
+        "Price_FOB": 264.0,
+        "Description": "3.9 million pixels@60Hz, Max wide is 8000 and max height is 4000\nSupport 6x Gigabit network port output"
+      },
+      "HD-VP820": {
+        "Model": "HD-VP820",
+        "Max_pixel": "5.2million",
+        "Price_FOB": 390.0,
+        "Description": "5.2 million pixels@60Hz, Max wide is 8000 and max height is 4000\nSupport 8x Gigabit network port output"
+      },
+      "HD-VP1240A": {
+        "Model": "HD-VP1240A",
+        "Max_pixel": "7.8million",
+        "Price_FOB": 630.0,
+        "Description": "7.8 million pixels@60Hz, Max wide is 16000 and max height is 4000\nSupport 12x Gigabit network port output"
+      },
+      "HD-VP1640A": {
+        "Model": "HD-VP1640A",
+        "Max_pixel": "10.4million",
+        "Price_FOB": 740.0,
+        "Description": "7.8 million pixels@60Hz, Max wide is 16000 and max height is 4000\nSupport 16x Gigabit network port output"
+      }
+    }
+  },
+  {
+    "Type": "Huidu",
+    "Item": "Cloud Media Player(Web Based)MOQ=5 units",
+    "Specs": {
+      "HD-A3L": {
+        "Model": "HD-A3L",
+        "Max_pixel": "0.65million",
+        "Price_FOB": 56.0,
+        "Description": "0.65 million pixels,(1280*512), Max width is 8192, max height is 3840\nInput:RJ45*1, USB*2, SENSOR*1;\nOutput:RJ45*1, AUDIO*1",
+        "Remark": ""
+      },
+      "HD-A4L": {
+        "Model": "HD-A4L",
+        "Max_pixel": "0.65million",
+        "Price_FOB": 104.0,
+        "Description": "0.65 million pixels,(1280*512), Max width is 16384, max height is 4096\nInput:HDMI*1, RJ45*1, USB*2, SENSOR*2;\nOutput:RJ45*2,AUDIO*1",
+        "Remark": "4G Module \n+55USD"
+      },
+      "HD-A5L": {
+        "Model": "HD-A5L",
+        "Max_pixel": "1.3million",
+        "Price_FOB": 147.0,
+        "Description": "1.3 million pixels,(1280*1024), Max width is 16384, max height is 4096\nInput:HDMI*1, RJ45*1, USB*2, SENSOR*2;\nOutput:RJ45*2, AUDIO*1",
+        "Remark": "4G Module \n+55USD"
+      },
+      "HD-A6L": {
+        "Model": "HD-A6L",
+        "Max_pixel": "2.6million",
+        "Price_FOB": 224.0,
+        "Description": "2.6 million pixels,(1920*1200), Max width is 16384, max height is 4096\nInput:HDMI*1, RJ45*1, USB*2, SENSOR*2;\nOutput:RJ45*4, AUDIO*1, HDMI OUT*1, HDMI LOOP*1",
+        "Remark": "4G Module \n+55USD"
+      },
+      "HD-A7": {
+        "Model": "HD-A7",
+        "Max_pixel": "5.2 million",
+        "Price_FOB": 1066.0,
+        "Description": "5.2 million pixels, Max width is 15360, max height is 2160\nInput:HDMI*5, DP*1, RJ45*1, USB*4, SENSOR*2;\nOutput:RJ45*8, AUDIO*1",
+        "Remark": "4G Module \n+55USD"
+      },
+      "HD-A8": {
+        "Model": "HD-A8",
+        "Max_pixel": "8.29 million",
+        "Price_FOB": 1514.0,
+        "Description": "8.29 million pixels, Max width is 15360, max height is 2160\nSynchronous mode support up to 10.4 million pixels\nInput:HDMI*5, DP*1, RJ45*1, USB*4, SENSOR*2;\nOutput:RJ45*16, AUDIO*1",
+        "Remark": "4G Module \n+55USD"
+      }
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+{
+    "type":"节日节点逼单",
+    "description":"我方节日，如国庆节",
+    "content":"My friend, our National Day/New Year holiday is coming soon. In order to deliver the goods before the holiday, the production line will be very busy.\n Shall I put your order in the production sequence first, so that it will not be late for the shipment and delay the delivery of your project? Or waiting for your confirmation?"
+},
+{
+    "type":"节日节点逼单",
+    "description":"对方节日，如圣诞节",
+    "content":"My friend, the Christmas holiday is coming in two months. Does your project need to be installed and delivered before the holiday? \n If so, according to our current delivery and transportation time, you may need to confirm the order as soon as possible, or shall I arrange it in the production sequence first. Or waiting for your confirmation?"
+},
+{
+    "type":"同行逼单",
+    "description":"你国家也有一家公司也在联系我的同事，寻求项目合作和品牌经销，我们在一个国家代理最多三家",
+    "content":"My friend, a company in your country has also contacted my colleagues these days, seeking project cooperation and brand distribution.\nWe can represent up to three companies in a country, and the first one will receive the most support.\nIf you are interested in cooperating with us, we must grab the first one so that we can get the best resources."
+},
+{
+    "type":"生产原料价格",
+    "description":"原材料价格上涨，销售价格可能会上调,催促顾客尽快下单",
+    "content":"My friend, today our purchasing department notified us that due to the recent increase in raw material prices, the sales price may be raised. The projects that have been quoted should speed up communication with customers to avoid affecting the price and delivery time.\nWhat do you think about this project? We have been communicating for so long, I believe you can feel that every time I communicate, I am very sincere.\nIt is not for the purpose of pushing you place order, but I am confident that I can help you with this project. I hope you can give me a reply regardless of whether you decide to buy or not."
+},
+{
+    "type":"好评案例",
+    "description":"把我们真实的好评客户案例告诉对方",
+    "content":"Friends, this is a project we recently completed. The customer was very happy after the installation. He followed our video instructions to install the product and was very satisfied with the product after installation. He also sent us on-site pictures and good reviews.\nIf display products are not installed carefully, they are easy to be damaged and scrapped. Our products are equipped with a full set of installation and application training videos.\nIf you confirm the order now, I can send these contents to you first, let your engineer take a look, understand the installation and use methods in advance, and prepare the relevant tools, so that the on-site installation will be smoother."
+
+},
+{
+    "type":"产品优势",
+    "description":"告诉客户我们的产品在市场上的竞争力和独特卖点",
+    "content":"Friends, we have several products that sell very well in China. We beat our competitors in the market and they have become our company's star products.\nOur product team worked overtime to finally launch the international version, opening up all the selling points and features. In order to promote the overseas market, we also made great discounts on the price and gave up the profits to support our partners.\nThis is the product brochure and video. I think it is very suitable for your project application. Would you like me to demonstrate it to you?"
+},
+{
+    "type":"长期合作",
+    "description":"一个和我们合作5年的老客户案例",
+    "content":"Friends, I listened to the sharing of one of our top salesmen at the morning meeting today. One of his clients has been cooperating with us for 5 years, and our company also fully supports the client to conduct business locally. In the past 5 years, the client has developed rapidly, done many benchmark projects, and become a leading company in the local area.\nI think the situation of your company now is very similar to that of his client. Each project is a step-by-step process. I hope that we can start from the first project cooperation and develop into strategic partners to help you do better and better business and make more and more money"
+}
+]

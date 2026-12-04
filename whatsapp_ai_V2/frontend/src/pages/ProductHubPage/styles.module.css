@@ -1,0 +1,80 @@
+.page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.content {
+  flex: 1;
+  padding: 32px 28px;
+  overflow: auto;
+  background: #f1f5f9;
+}
+
+.row {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.categoryCard {
+  border-radius: 12px;
+  transition: box-shadow 0.25s, transform 0.25s;
+}
+
+.categoryCard:hover {
+  box-shadow: 0 6px 24px rgba(79, 110, 247, 0.18);
+  transform: translateY(-3px);
+}
+
+.cardBody {
+  text-align: center;
+  padding: 16px 0;
+}
+
+.iconWrap {
+  margin-bottom: 14px;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cardDesc {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.comingSoon {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  color: #fff;
+  background: #94a3b8;
+  padding: 2px 8px;
+  border-radius: 10px;
+}

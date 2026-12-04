@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>聊天记录查询 | 公海</title>
+  <link rel="stylesheet" href="css/public-sea.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- 顶部标题栏 -->
+    <div class="header">
+      <h1>💬 公海聊天记录查询</h1>
+      <div class="subtitle">查询指定客户与业务员的WhatsApp聊天记录</div>
+    </div>
+
+    <!-- 查询表单 -->
+    <div class="search-form">
+      <div class="form-group">
+        <label for="phoneInput">客户电话号码</label>
+        <input type="text" id="phoneInput" placeholder="例: 8613527840476" maxlength="20">
+      </div>
+      <div class="form-group">
+        <label for="recipientSelect">业务员</label>
+        <select id="recipientSelect"></select>
+      </div>
+      <button class="btn-search" id="btnSearch" onclick="doSearch()">🔍 查询</button>
+    </div>
+
+    <!-- 聊天区域 -->
+    <div class="chat-body">
+      <div class="chat-header" id="chatHeader" style="display:none;">
+        <div class="chat-info">
+          <span class="chat-title" id="chatPhoneDisplay"></span>
+        </div>
+        <span class="chat-meta" id="chatRecipientDisplay"></span>
+      </div>
+      <div class="placeholder" id="placeholder">
+        请输入客户电话并选择业务员，点击查询
+      </div>
+      <div class="loading" id="loading" style="display:none;">⏳ 加载中...</div>
+      <div class="chat-messages" id="chatMessages" style="display:none;"></div>
+    </div>
+  </div>
+
+  <script src="js/api-client.js"></script>
+  <script src="js/dom-safe.js"></script>
+  <script src="js/config.js"></script>
+  <script>
+    (function() {
+      const phoneInput = document.getElementById('phoneInput');
+      const recipientSelect = document.getElementById('recipientSelect');
+      const chatHeader = document.getElementById('chatHeader');
+      const chatPhoneDisplay = document.getElementById('chatPhoneDisplay');
+      const chatRecipientDisplay = document.getElementById('chatRecipientDisplay');
+      const placeholder = document.getElementById('placeholder');
+      const loading = document.getElementById('loading');
+      const chatMessages = document.getElementById('chatMessages');
+
+      // 动态填充业务员下拉列表
+      PUBLIC_SEA_RECIPIENTS.forEach(function(name) {
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name;
+        recipientSelect.appendChild(opt);
+      });
+
+      // 回车键触发查询
+      phoneInput.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') doSearch();
+      });
+
+      // 支持 URL 参数 ?phone=xxx&recipient=xxx 自动填入并查询
+      (function autoFromUrl() {
+        const params = new URLSearchParams(window.location.search);
+        const phoneFromUrl = params.get('phone');
+        const recipientFromUrl = params.get('recipient');
+        if (phoneFromUrl && recipientFromUrl) {
+          phoneInput.value = decodeURIComponent(phoneFromUrl);
+          // 等待 recipient 下拉选项渲染后再设置
+          setTimeout(() => {
+            const exists = Array.from(recipientSelect.options).some(o => o.value === recipientFromUrl);
+            if (exists) {
+              recipientSelect.value = recipientFromUrl;
+            }
+            window.doSearch();
+          }, 50);
+        }
+      })();
+
+      window.doSearch = async function() {
+        const phone = phoneInput.value.trim();
+        const recipient = recipientSelect.value;
+
+        if (!phone) {
+          placeholder.innerHTML = '⚠️ 请输入客户电话号码';
+          placeholder.style.display = 'flex';
+          loading.style.display = 'none';
+          chatMessages.style.display = 'none';
+          chatHeader.style.display = 'none';
+          return;
+        }
+
+        // 切换到加载状态
+        placeholder.style.display = 'none';
+        loading.style.display = 'flex';
+        chatMessages.style.display = 'none';
+        chatHeader.style.display = 'none';
+
+        const url = `${BASE_URL}/follower/public_sea_chat?phone_number=${encodeURIComponent(phone)}&recipient=${encodeURIComponent(recipient)}`;
+
+        try {
+          const response = await apiFetch(url, { method: 'GET' });
+          const data = await response.json();
+
+          loading.style.display = 'none';
+
+          if (data.status === 'success' && data.messages && data.messages.length > 0) {
+            chatHeader.style.display = 'flex';
+            chatPhoneDisplay.textContent = '💬 与 ' + phone + ' 的聊天';
+            chatRecipientDisplay.textContent = '业务员: ' + recipient;
+            chatMessages.style.display = 'flex';
+            renderChatHistory(data.messages);
+          } else {
+            placeholder.innerHTML = '📭 暂无聊天记录';
+            placeholder.style.display = 'flex';
+            chatMessages.style.display = 'none';
+            chatHeader.style.display = 'none';
+          }
+        } catch (err) {
+          console.error('加载聊天记录失败:', err);
+          loading.style.display = 'none';
+          placeholder.innerHTML = '❌ 加载失败，请检查网络';
+          placeholder.style.display = 'flex';
+          chatMessages.style.display = 'none';
+          chatHeader.style.display = 'none';
+        }
+      };
+
+      function isMediaUrl(str) {
+        return /ultramsgmedia/i.test(str);
+      }
+
+      function safeMediaUrl(str) {
+        if (window.DomSafe && typeof DomSafe.safeUrl === 'function') return DomSafe.safeUrl(str);
+        return /^https?:\/\//i.test(String(str || '')) ? String(str) : '';
+      }
+
+      function buildMediaNode(url, bubble) {
+        // Phase 33：不再把 msg.chat 拼进 src/onclick/onerror（可被引号逃逸执行脚本），
+        // 改为 DOM API + 协议白名单。
+        const isVideo = /\.(mp4|mov|avi|mkv|webm)(\?.*)?$/i.test(url);
+        if (isVideo) {
+          const a = document.createElement('a');
+          a.href = url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = '🎬 点击查看视频';
+          bubble.appendChild(a);
+          return;
+        }
+        const img = document.createElement('img');
+        img.src = url;
+        img.alt = '图片';
+        img.loading = 'lazy';
+        img.addEventListener('click', function () {
+          window.open(url, '_blank', 'noopener');
+        });
+        img.addEventListener('error', function () {
+          img.remove();
+          const a = document.createElement('a');
+          a.href = url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = '📷 点击查看视频/文档';
+          bubble.appendChild(a);
+        });
+        bubble.appendChild(img);
+      }
+
+      function renderChatHistory(messages) {
+        chatMessages.innerHTML = '';
+
+        messages.forEach(msg => {
+          const isReceived = msg.role === 'user';
+          const rowClass = isReceived ? 'received' : 'sent';
+          const avatarIcon = isReceived ? '👤' : '💼';
+
+          const row = document.createElement('div');
+          row.className = `chat-bubble-row ${rowClass}`;
+
+          const avatar = document.createElement('div');
+          avatar.className = 'chat-avatar';
+          avatar.textContent = avatarIcon;
+
+          const bubble = document.createElement('div');
+          bubble.className = 'chat-bubble';
+
+          if (isMediaUrl(msg.chat)) {
+            const url = safeMediaUrl(msg.chat);
+            if (url) buildMediaNode(url, bubble);
+            else bubble.textContent = String(msg.chat || '');
+          } else {
+            bubble.textContent = String(msg.chat || '');
+          }
+
+          row.appendChild(avatar);
+          row.appendChild(bubble);
+          chatMessages.appendChild(row);
+        });
+
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+    })();
+  </script>
+</body>
+</html>

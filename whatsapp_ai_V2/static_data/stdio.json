@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "user-manager": {
+      "command": "python",
+      "args": ["/path/to/your/server.py"],
+      "env": {}
+    }
+  }
+}

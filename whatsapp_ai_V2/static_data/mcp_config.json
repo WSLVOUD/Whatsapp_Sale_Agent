@@ -1,0 +1,39 @@
+{
+  "name": "user-manager-service",
+  "version": "1.0.0",
+  "description": "用户管理服务",
+  "mcpServers": {
+    "user-manager": {
+      "url": "http://172.17.0.1:8000/mcp",
+      "metadata": {
+        "version": "1.0.0",
+        "description": "提供用户管理的MCP服务",
+        "author": "Noah"
+      }
+    }
+  },
+  "endpoints": {
+    "discovery": "http://172.17.0.1:8000/mcp",
+    "tools": "http://172.17.0.1:8000/mcp/tools"
+  },
+  "tools": [
+    {
+      "name": "insert_user_info",
+      "description": "插入指定用户新的用户信息",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "userID": {
+            "type": "string",
+            "description": "用户的手机号码"
+          },
+          "user_info": {
+            "type": "string",
+            "description": "需要插入的用户信息"
+          }
+        },
+        "required": ["userID", "user_info"]
+      }
+    }
+  ]
+}

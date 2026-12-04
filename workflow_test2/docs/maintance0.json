@@ -1,0 +1,28 @@
+[
+{
+    "type":"日常问候",
+    "content": ["Hello, friend, it's the weekend today. Do you have any plans?", 
+    "Hello, friend, I haven't heard from you recently. What are you busy with? Don't work too hard. Pay attention to the balance between work and rest."]
+},
+{
+    "type":"节日问候",
+    "content":["XX Festival is coming soon. This is the Xth festival I have spent with you from a distance this year. My blessing to you will always be N+1 \n I hope my good friend will be happy not only on festivals but also every day. I won’t disturb you too much on the occasion of family reunion. I wish you all the best and everything goes well!"]
+},
+{
+    "type": "客情维护",
+    "description": "结合客户地区特色",
+    "content":"My friend, the weather is getting hotter and hotter. You have many tourist attractions and there must be many tourists. \nI envy you for being able to enjoy such beautiful scenery so often."
+},
+{
+    "type":"客情维护",
+    "description":"成交后的客户",
+    "content":["Friends, have you received the goods for the last XX order? Have you installed it? How is it used? What is the feedback from the end customers? Do they have any follow-up projects?", 
+"Friends, there is a new XXX product/solution design that can bring XXXX convenience to customers.,Our company has also launched this product. Are you busy? Let me introduce to you.",
+"My friend, how is the market environment in your area? Now the market in many places is downgraded, and customers are becoming more and more sensitive to prices.If you also encounter this situation, I recommend this new cost-effective product. If you are not busy, let me introduce to you."]
+},
+{
+    "type":"客情维护",
+    "description":"付了款万一你们做的产品我不满意怎么办",
+    "content":"You can pay a 70% deposit, and then when the goods are ready, ask your Chinese friends or freight forwarders to come to our company to inspect the goods, or we can inspect the goods via live video. After you are satisfied, pay the remaining 30% balance and we ship the goods."
+}
+]

@@ -1,0 +1,406 @@
+## Category: CATALOG OVERVIEW
+When to recommend: use this block to answer "what else do you supply" or "can you also do ..." for an existing customer.
+Reading rule: one `## Category:` block per product family. Pass the English or Chinese name, or a keyword (matrix, recording, AV-over-IP, video wall, player, switch, KVM, camera, CP800, NPK, NPL), to get that family's full specs.
+Families in this catalogue:
+1. Video Wall Controller - VKI / VKL / VK-THC1U, modular 4K@60 processing for video walls
+2. Media Server (T-HEAD Videocon) - creative and irregular LED stages, events, pre-programmed playback
+3. Central Control Processor CP800 - one-touch room control for control room, meeting room, showroom
+4. AV-over-IP NPK Nodes - distributed signal over network, KVM seats, 5-in-1 / 9-in-1 / 12-in-1 / 13-in-1 integrated hosts
+5. Distributed Platform Servers - central management, transcoding, recording, IoT monitoring
+6. Recording and Streaming - classroom and meeting recording, live streaming
+7. AV Accessories - KVM camera, Android touch panel, rack bracket, fingerprint reader
+8. Multi-viewer with KVM - several PCs on one screen
+9. Media Player Box - digital signage content playback, 4K loop
+10. Matrix Switcher - many sources to many screens, seamless and 4K options
+11. AV-over-IP NPL KVM Codec - ultra low latency KVM over IP, LED direct drive
+12. GS Gigabit AV Switch - the network switch a distributed system needs
+
+## Category: Video Wall Controller
+When to recommend: an existing LED or LCD customer who needs multi-window processing, a control room, a meeting room, a command centre, or an exhibition hall.
+Series: VKI series (modular 4K@60, 3U/7U/14U), VKL series (pure hardware FPGA, 2U/3U/6U/12U), VK-THC1U (1U all-in-one, up to 12 screens)
+
+### VKI Series: VKI-3U, VKI-7U, VKI-14U
+Shared features: 4K@60Hz input and output, dual control card backup, redundant power (not on VKI-3U), signal preview and echo, mixed input and output slots, WEB browser control, up to 4 screen groups, 1000 scene presets, seamless switching, 90 degree rotation, irregular splicing, audio embedding and de-embedding, up to 8 layers per output channel, LED output up to 8K x 1K, multi-user online operation.
+
+VKI-3U
+- Chassis height: 3U
+- Max inputs: 32 channels
+- Max outputs: 24 channels
+- Dimensions: 480 x 140 x 350 mm
+- Net weight: 7.7 kg, gross 13.5 kg
+- Max input resolution: 8192x1080@60Hz, 3840x2160@60Hz
+- Power: 100-240V~, 50/60Hz, 150W
+- Operating temperature: 0 to 45 C
+- Irregular splicing: supported
+- Screen groups: 4
+- Max decoding: 512
+- Max layers: 48
+- Network port streaming: supported
+- Preview and echo: supported
+- Dual control backup: supported
+- Redundant power: not supported
+- Input cards: DVI, HDMI, DP1.2, HDMI2.0, VGA, IP decode card, central control card
+- Output cards: DVI, HDMI, HDMI1.4, HDMI2.0, network video output card, preview card
+
+VKI-7U
+- Chassis height: 7U
+- Max inputs: 60 channels
+- Max outputs: 36 channels
+- Dimensions: 482.6 x 348.8 x 317.3 mm
+- Net weight: 14.8 kg, gross 18.7 kg
+- Max input resolution: 8192x1080@60Hz, 3840x2160@60Hz
+- Power: 100-240V~, 50/60Hz, 320W
+- Operating temperature: 0 to 45 C
+- Irregular splicing: supported
+- Screen groups: 4
+- Max decoding: 900
+- Max layers: 72
+- Network port streaming: supported
+- Preview and echo: supported
+- Dual control backup: supported
+- Redundant power: supported
+- Input cards: DVI, HDMI, DP1.2, HDMI2.0, VGA, IP decode card, central control card
+- Output cards: DVI, HDMI, HDMI1.4, HDMI2.0, network video output card, preview card
+
+VKI-14U
+- Chassis height: 14U
+- Max inputs: 124 channels
+- Max outputs: 72 channels
+- Dimensions: 482.6 x 393.0 x 638.5 mm
+- Net weight: 27.7 kg, gross 34.6 kg
+- Max input resolution: 8192x1080@60Hz, 3840x2160@60Hz
+- Power: 100-240V~, 50/60Hz, 800W
+- Operating temperature: 0 to 45 C
+- Irregular splicing: supported
+- Screen groups: 4
+- Max decoding: 1984
+- Max layers: 144
+- Network port streaming: supported
+- Preview and echo: supported
+- Dual control backup: supported
+- Redundant power: supported
+- Input cards: DVI, HDMI, DP1.2, HDMI2.0, VGA, IP decode card, central control card
+- Output cards: DVI, HDMI, HDMI1.4, HDMI2.0, network video output card, preview card
+
+### VKL Series: VKL-2U, VKL-3U, VKL-6U, VKL-12U
+Shared features: pure hardware FPGA array architecture, modular hot-swap boards, no operating system, RS232 and LAN control, compatible with third party control systems, roaming, overlay, scaling, picture in picture, signal cropping, scrolling text, background image, up to 128 scenes, 2 or 4 windows per screen, up to 4 screen groups, power backup on 3U and above, WEB and PC software control, 24/7 continuous operation.
+
+Common hardware parameters
+- Architecture: pure hardware FPGA
+- Boot time: under 8 seconds
+- No CPU and no operating system
+- Boards: pure hardware, pluggable and hot-swappable
+- Input signal types: DVI, HDMI, 4K HDMI, DP, VGA, CVBS, SDI, Audio
+- Output signal types: DVI, HDMI, 4K HDMI, Audio, RJ45, RS232
+- Max input resolution: 3840x2160@60Hz
+- Max output resolution: 3840x2160@30Hz
+- Windows per screen: 2 or 4
+- Max scenes: 128
+- Control: RS232 and network, third party control compatible
+- Signal preview: optional
+- Scrolling text: optional
+- Power: N+1 redundant on 3U and above
+- Management: C/S, WEB, iPad
+- Operating temperature: -15 to 60 C
+- Storage temperature: -30 to 75 C
+- Working humidity: 10-90 percent non condensing
+- Storage humidity: 5-95 percent non condensing
+
+VKL-2U: 2U chassis, 2-window mode 8 inputs and 12 outputs, 4-window mode 4 inputs and 6 outputs
+VKL-3U: 3U chassis, 2-window mode 20 inputs and 16 outputs, 4-window mode 10 inputs and 8 outputs
+VKL-6U: 6U chassis, 2-window mode 36 inputs and 36 outputs, 4-window mode 18 inputs and 18 outputs
+VKL-12U: 12U chassis, 2-window mode 76 inputs and 76 outputs, 4-window mode 38 inputs and 38 outputs
+
+### VK-THC1U Series: THC1U0412 Compact All-in-One Controller
+Features: FPGA plus embedded architecture, 1U all-in-one, supports up to 12 displays, up to 9 windows per screen, 9*N layer overlay on the whole wall, end to end latency under 40 ms, audio de-embedding and switching, WEB / Android tablet / iPad WEB control, IR remote, 1000 plus scene presets and scene polling, custom LED resolution supported.
+- Dimensions: 440 x 280 x 44.45 mm
+- Power consumption: 30W
+- Input resolution: 1920x1080P@60/50, 1920x1080P@30/25, 720P@60/50, 1024x768
+- Output: HDMI1.3, up to 1920x1080P@60, custom resolution supported
+- Audio output: one 3.5 mm jack, full audio de-embedding
+- Max displays driven: 12
+- Max windows per screen: 9
+- Latency: under 40 ms
+- Noise: under 40 dB, 2U version under 60 dB
+- Power: external adapter
+
+## Category: Media Server
+When to recommend: stage, event, exhibition or creative and irregular LED shape where the customer needs pre-programmed playback and pixel-accurate mapping.
+Series: T-HEAD Videocon
+
+### T-HEAD Videocon
+- Use: LED screens and irregular large walls, stage and event virtual screens, pre-edited playback.
+- Processor: 12th gen Intel Core i7, turbo up to 4.90 GHz
+- Memory: 16GB or 32GB
+- GPU: Pascal architecture, PCI Express 3.0 x16, memory bandwidth up to 200 GB/s
+- Video output: 4 channels DP, point to point large wall display, 8K hardware decoding, 16K long scrolling text
+- Functions: any output port split and recombined for irregular screens, visual simulation layout, projection geometric warping, scheduled playlists with one click scene switching, MIDI keyboard and DMX device control, LTC and MTC timecode receiving, built-in video transcoder, unlimited channels, automatic splicing and blending, creative geometric deformation, multi device connection
+
+## Category: Central Control Processor
+When to recommend: control room, meeting room, showroom or smart building where the customer wants one-touch scene control of several devices.
+Series: CP800
+
+### CP800
+- Use: command centre, meeting room, exhibition hall, smart home
+- Processor: i.MX ARM Cortex-A7 528M
+- System: Linux platform, Google V8 core, AI neural network graphical control algorithm
+- Programming: local plus cloud drag and drop web programming, no software install needed, remote debugging, JavaScript script extension
+- Interface: HTML5 dynamic vector graphics, accessible from browser, Android or iPad, one-to-many and many-to-many screen control, dual hot standby with automatic failover
+- IO: 8 digital inputs, LAN port, expandable serial port, relay and IR peripherals
+- Chassis height: 45 mm without feet
+
+## Category: AV-over-IP Encoder Decoder Nodes
+When to recommend: the customer has many screens spread over a long distance, wants KVM seats, or needs one integrated host instead of several boxes (5-in-1, 9-in-1, 12-in-1, 13-in-1).
+Series: NPK-FHD-E, NPK-FHD, NPK-DFHD, NPK-UHD-E, NPK-UHD, NPK-8K, NPK-51 (5-in-1), NPK-91 (9-in-1), NPK-121 (12-in-1), NPK-121P (13-in-1 card frame)
+
+### NPK common platform features
+Embedded Linux, no virus risk, web switch between encode and decode mode, KVM seats, LED and LCD splicing, both centralised and decentralised deployment, H.264 and H.265 codec, audio AAC, G.711A, G.711U, G.722, Opus at 48 kHz 24 bit, EDID and HDCP recognition, multicast, unicast, RTSP/RTP, DHCP, cross subnet communication.
+
+### NPK-FHD-E
+- Dimensions: 220 x 124 x 30 mm, package 560 x 408 x 135 mm
+- Decode mode: 1x HDMI output 1920x1200@60Hz 4:2:0, custom resolution supported; audio 1x 3.5 mm, 1x HDMI audio, 2x Line Out
+- Encode mode: 1x HDMI input 1920x1200@60Hz 4:2:0; audio 1x 3.5 mm, 1x HDMI audio, 2x Line In
+- Other: PoE and external power mutual backup, video IO redundancy, optical and electrical link backup, 2 units side by side or 8 units in a rack, web upgrade
+
+### NPK-FHD
+- Dimensions: 220 x 190 x 45 mm, package 560 x 408 x 135 mm
+- Video: 2x HDMI in, 2x HDMI out, decode up to 8K@60, output 1920x1200@60 (optionally 3840x2160@60), HDMI backup in and out
+- Audio: 1x 3.5 mm in, balanced MIC in with phantom power, balanced LINE in, balanced LINE out, 2x HDMI embedded audio out
+- Network: 1x gigabit optical, 1x gigabit copper with PoE, DC12V 2A, power under 12W
+- Extra: LCD info display, subtitle overlay (text, time, IP, adjustable colour opacity position), 90/180/270/360 degree rotation, banner display, window roaming, web switch between encode and decode
+
+### NPK-DFHD (dual node)
+- Dimensions: 220 x 190 x 45 mm
+- Video: 8K@60 decoding, output 1920x1200@60, HDMI IN1 and IN2, HDMI OUT1 and OUT2
+- Audio: 1x MIC IN, LINE IN stereo, LINE OUT stereo, 3.5 mm jack, AAC / G.711A / G.711U / G.722 / Opus at 48 kHz 24 bit
+- Interfaces: ground terminal, relay, IO, IR, RS232, RS485, debug port, USB3.0-A, USB2.0-A, force upgrade and reset button, Type-C upgrade, SFP gigabit optical, PoE gigabit, 12VDC; HDCP supported
+
+### NPK-UHD-E
+- Dimensions: 220 x 124 x 30 mm, package 560 x 408 x 135 mm
+- Decode mode: HDMI output 3840x2160@60Hz 4:2:0, custom resolution; audio 1x 3.5 mm, 1x HDMI audio, 2x Line Out
+- Encode mode: HDMI input 3840x2160@30Hz 4:2:0; audio 1x 3.5 mm, 1x HDMI audio, 2x Line In
+- Other: PoE and external power mutual backup, video IO redundancy, optical and electrical link backup, 2 units side by side or 8 in a rack, web upgrade
+
+### NPK-UHD
+- Dimensions: 220 x 190 x 45 mm, package 560 x 408 x 135 mm
+- Video: 2x HDMI in, 2x HDMI out, decode up to 8K@60, decode output 3840x2160@60Hz 4:4:4, HDMI backup in and out
+- Audio: balanced MIC with phantom power, balanced LINE in and out, 3.5 mm jack, 2x HDMI embedded audio out
+- Network: 1x gigabit optical plus 1x gigabit copper with PoE, DC12V 2A, power under 12W
+- Extra: LCD info display, subtitle overlay, rotation, KVM seats, window roaming, web switch
+
+### NPK-8K
+- Dimensions: 220 x 190 x 45 mm, package 560 x 408 x 135 mm
+- Three working modes:
+  1. 8K decode: 1x HDMI 8K@60Hz 4:2:0 output plus 1x HDMI backup output
+  2. Dual 4K encode: 2x 3840x2160@30 encoding plus 2x 4K@30 loop out
+  3. Dual 4K decode: 2x HDMI 4K@60Hz 4:4:4 output
+- Audio: 3.5 mm jack, HDMI embedded, Line Out, AAC / G.711 series / Opus at 48 kHz 24 bit
+- Network: gigabit optical, gigabit PoE copper, DC12V 2A, power under 12W, 2 units side by side in 1U rack
+- Extra: LCD info display, subtitle overlay, rotation, KVM seats
+
+### NPK-51 (5-in-1 integrated host)
+- 1U rack, dimensions 436.8 x 45 x 318 mm, package 560 x 135 x 408 mm, net 5 kg, gross 6.3 kg, AC100-220V 50-60Hz
+- Integrated: 4K60 video matrix, digital audio processor, digital amplifier, PoE gigabit switch, central control
+- Video encoding: 1 channel (main 1080P@60 plus CIF preview), 3 local HDMI inputs selectable for encoding to the NPK platform, 1 HDMI decode output, bitrate 512Kbps to 16Mbps
+- Video in: 3x HDMI up to 4K@60 with embedded audio; video out: 3x HDMI up to 4K@60 with embedded audio
+- Audio in: 6x Phoenix terminals (48V phantom mic or line); audio out: 2x L/R Phoenix stereo; amplifier 2x100W at 8 ohm or 2x150W at 4 ohm
+- Audio algorithms: AEC, AGC, ANC, ANS, AFC, AM, Ducker
+- Protocols: audio G.711/G711A/G711U/G.722/AAC; video H.264/H.265
+- Control: 2x RS-232, 2x RS-485, 2x Relay, 2x IO, 2x IR
+- Camera: 2x IPC RTSP streams
+- Third party: RTMP push, RTSP playback
+- Composition: 2 network streams plus 1 local HDMI composited output, auto multi view switching, subtitle overlay, optional 10.1 inch PoE touch panel, standby wake, soft and hard power switch
+
+### NPK-91 (9-in-1 integrated host)
+- 1U rack, dimensions 436.8 x 45 x 318 mm, package 560 x 135 x 408 mm, AC100-240V 50-60Hz, 2TB internal disk, USB expandable to 12TB
+- Integrated: remote video conferencing, local recording, audio reinforcement, video matrix, peripheral central control, touch, distributed codec, IPC access
+- Codec: up to 4K60; 4x 1080P60 encode plus 4x 1080P60 decode, or 8x 1080P30 plus 8x 1080P30; bitrate 512Kbps to 16Mbps, max 16 channels of 1080P
+- Audio in: 8x Phoenix (48V phantom mic), 4x HDMI embedded; audio out: 4x Line Out, amplifier 2x100W at 8 ohm or 2x150W at 4 ohm, 2x HDMI embedded out
+- Audio algorithms: AEC, AGC, ANC, ANS, AFC, AM, Ducker, PLC packet loss compensation
+- Video in: 4x HDMI (HDMI1 and HDMI3 up to 4K30, HDMI2 and HDMI4 up to 1080P@60), 16x IPC cameras
+- Video out: 2x HDMI up to 4K30
+- Protocols: SIP, H.323, H.239, BFCP, RTSP, RTMP, TCP/IP, HTTP, FTP, NTP, RTP, RTCP, Telnet, TLS
+- Mixing: local, HDMI and RTSP network audio; SIP dual stream, up to 6 parties on one unit
+- Streaming: push to at least 8 live platforms; multicast live and on demand up to 10 channels
+- Recording: up to 4 local streams or 1 channel of 4K, MP4, automatic USB copy
+- NPK system: works as an NPK distributed node, network standby wake, one button on and off
+
+### NPK-121 (12-in-1 integrated host)
+- 1U rack, dimensions 436.8 x 89 x 320 mm, package 620 x 160 x 605 mm, net 9.3 kg, gross 12 kg, AC100-240V 50-60Hz, 2TB internal disk, USB up to 12TB
+- Integrated: remote conferencing, recording, audio reinforcement, matrix switching, peripheral central control, touch, distributed codec, IPC, PoE switch
+- Codec: 4x 1080P60 encode plus 4x 1080P60 decode, or 8x 1080P30 plus 8x 1080P30; bitrate 512Kbps to 16Mbps, max 16 channels of 1080P
+- Audio in: 8x Phoenix (48V phantom mic), 4x HDMI embedded, optional OPS audio, optional wireless casting audio, optional wireless mic audio
+- Audio out: 4x Line Out, amplifier 2x100W at 8 ohm or 2x150W at 4 ohm, 2x HDMI embedded out
+- Video in: 4x HDMI (HDMI1 and HDMI3 up to 4K30, HDMI2 and HDMI4 up to 1080P60), 16x IPC
+- Video out: 6x HDMI total, OUT1 up to 4K30, OUT2 to OUT6 up to 1080P@60 and same source, internal OPS video only on OUT1
+- Audio algorithms: AEC, AGC, ANC, ANS, AFC, AM, Ducker, PLC
+- Protocols: SIP, H.323, H.239, BFCP, RTSP, RTMP, TCP/IP, HTTP, FTP, NTP, RTP, RTCP, Telnet, TLS
+- Mixing and conferencing: local, HDMI and RTSP audio; SIP dual stream up to 6 parties; push to at least 8 platforms; multicast up to 10 channels; record 4 streams or 1 channel of 4K in MP4 with USB copy; network standby wake
+
+### NPK-121P (13-in-1 card frame host)
+- Modular card chassis, dimensions 436.8 x 89 x 320 mm, package 620 x 160 x 605 mm, net 9.3 kg, gross 12 kg, AC100-240V
+- Network: 1 WAN, 5 LAN, 4 of them PoE
+- Optional cards: OPS computer board, wireless casting card, wireless mic module, video input and output cards
+- Audio, video, codec, conferencing and recording specifications are the same as NPK-121
+
+## Category: Distributed Platform Servers
+When to recommend: a distributed AV-over-IP project needs a central management server, IoT monitoring, transcoding or recording server.
+Series: KMCU-10P, KMCU-10, KIOT-12, KTMS-109, KRS-10
+
+### KMCU-10P distributed central server (X86)
+- Role: core command and scheduling server of the distributed platform
+- Manages codec nodes, audio processors, central control hosts, hyper converged nodes, network monitoring, matrix and recording devices in one place
+- Schedules computer, surveillance, conference and high resolution signals; controls IR, cameras, PTZ and IO peripherals
+- Supports cascading of several central servers, multi server hot backup and disaster recovery, dual NIC cross subnet management, dual redundant power, power under 300W
+- Manages NPK nodes and IPC cameras; interfaces GB28181-2016 and Hikvision SDK; interfaces Huawei and Polycom MCU; manages matrix and keeps LCD / LED / DLP walls in sync, supports wall banner and logo display
+
+### KMCU-10 distributed central server (X86, fanless, 1U)
+- Hardware: fanless silent design, 1U rack, 3 gigabit ports with PoE, LED sync splicing, 128GB mSATA
+- Node management: up to 1024 NPK nodes, auto discovery, add, edit, delete, batch import and export
+- Remote KVM for 512 computers with cross screen mouse roaming
+- Manages 256 walls, dynamic configuration of 256 sub screens, 100000 level media source tree
+- Audio codec AAC / G.711 / G.722
+
+### KIOT-12 IoT operation and monitoring server
+- Industrial grade OS, avoids Windows viruses, tree structure area management bound to physical locations
+- Controls distributed platform, interface machines, audio processors, hyper converged appliances, external cameras, power modules
+- Remote reboot, wake, shutdown and sleep, batch operations
+- Alarms: device status, online and offline, temperature anomaly, licence expiry, port traffic; maintenance log, manual fault report, alarm handling marks
+- Open API for secondary development; VGA output; 2x gigabit RJ45; 2x USB2.0; 1+1 dual power; fault alarm output
+
+### KTMS-109 transcoding streaming server
+- CPU Hisilicon 3536, quad core A17 at 1.4GHz, 2GB RAM, 1GB storage, embedded Linux, power under 7W, DC12V 1A
+- 48 channels of stream forwarding, 16 channels of 1080P@30 transcoding (within 256M bandwidth), up to 3840x2160@60 with downward compatibility
+- H.264 and H.265 forwarding and transcoding; audio AAC, G722, G711A, G711U, L16, U8; unicast and multicast
+- Interfaces GB/T28181 platforms and Hikvision, Dahua and other third party surveillance; acts as a stream proxy for Huawei and Polycom MCU
+- Up to 48 IPC cameras previewed on the wall from one unit, timed patrol, PTZ control
+- Dimensions 482 x 300 x 46.5 mm, net 3.16 kg, gross 4.60 kg
+
+### KRS-10 distributed recording server
+- CPU Intel Xeon Bronze 3204 6 core 1.90GHz
+- Distributed recording architecture, multi channel simultaneous recording
+- Multi site, multi channel live and on demand streaming
+- C/S client query, download, replay and preview
+- Multi room management, multi view recording
+- Up to 32 channels of 4K30 simultaneous record, live and on demand
+- IPSAN storage expansion, up to 300 concurrent streams
+- Rack chassis 480 x 580 x 43 mm
+
+## Category: Recording and Streaming
+When to recommend: education classrooms, training rooms, or a meeting room the customer wants to record and live stream.
+Series: CRS-IRS-HD07, CRS-Mini
+
+### CRS-IRS-HD07 smart recording server
+- Use: classroom recording, up to 6 video sources
+- Inputs: 4x SDI cameras or 4x 4K-HD IP cameras, 2x HDMI
+- Integrated: audio and video capture, auto tracking, auto switching, recording, live streaming, PoE switch
+- Auto tracks teacher and students, auto switches teacher close up, podium panorama, student close up and computer PPT
+- Web access from any browser, Movie mode and Resource mode, USB file copy, built in 6 port PoE switch
+- Dimensions 430 x 335 x 44.5 mm
+
+### CRS-Mini compact recording appliance
+- OS Linux, 1TB internal disk
+- Video in: 3 sources (1x HDMI, 1x UVC, 1x RTSP/RTMP network), up to 1080P@30
+- Video out: HDMI and UVC; encoding H.264 High Profile, bitrate 300Kbps to 16Mbps
+- Streaming: RTSP, RTMP, RTMPS, push to YouTube and social platforms, UVC output for Zoom and Teams
+- Audio in: 1x Line In, 1x MIC In, 1x HDMI embedded; audio out: 1x Line Out, 1x HDMI; AAC 48 kHz
+- Layouts: picture in picture, single, split, up to 10 layouts; recording format MP4
+- Control: web UI, RS232 third party API, Telnet, RS485 for PTZ
+- Physical: 1.54 inch display for IP and status, record start, pause and stop, USB download, reset, DC12V 3A
+- Interfaces: HDMI IN, UVC, HDMI OUT, gigabit RJ45, USB3.0, 3.5 mm MIC IN, 3.5 mm LINE IN, 3.5 mm LINE OUT, RS232, RS485, RESET
+- Dimensions 256 x 58 x 175 mm
+
+## Category: AV Accessories
+When to recommend: a control room or meeting room project needs small accessories to be complete - camera, touch panel, rack bracket, fingerprint reader.
+Series: KC-U5 (USB KVM camera), KTP01 (Android touch panel), KBA-08 / KBA-08P (rack bracket), KF-100 (fingerprint reader)
+
+### KC-U5 USB KVM camera
+USB2.0 camera, 1080P@30/25fps with 720P fallback, 90 degree horizontal field of view, built in microphone array with 6 m pickup and AGC noise reduction, electronic PTZ with 4x digital zoom, physical privacy shutter, starlight CMOS with 2D and 3D noise reduction and SNR at least 55 dB, two simultaneous streams (YUY2 / MJPEG / H.264), damped rotating bracket, USB powered, 1W, 153 g
+
+### KTP01 Android touch panel
+Rockchip RK3399 hexa core, capacitive touch screen, front panel IP65, 3 mm front frame for flush mounting, die cast aluminium fully sealed fanless, RTC real time clock with scheduled on and off, client can show 10 CIF video previews at once, WiFi antenna, operating temperature -20 to 70 C, TF card, DC12-36V
+
+### KBA-08 / KBA-08P rack bracket
+6U 19 inch rack bracket, dimensions 447 x 300 x 200 mm, holds 8 NPK nodes of 45 mm height, optional node power module, optional fan, AC100-240V input 350W with DC12V 2A output, each node installed and serviced independently
+
+### KF-100 fingerprint reader
+High speed DSP, RF fingerprint sensor, enrolment, matching and template storage, image resolution 256x288, interfaces USB1.1/2.0 and TTL / RS232 / RS485, supports Windows, Android, Linux and embedded systems, operating temperature -40 to 60 C
+
+## Category: Multi-viewer with KVM
+When to recommend: a small desk or security room where the customer wants several PCs on one screen with one keyboard and mouse.
+Series: TK-FHD (1080P), TK-UHD (4K)
+
+### TK-FHD multi-viewer with KVM
+4x HDMI in, 1x HDMI out, output up to 1920x1080@60Hz, quad view, left right split, top bottom split and full screen modes, 3.5 mm audio out, audio follows the mouse in split mode, seamless switching without black screen, front buttons, IR remote and keyboard hotkeys, 24/7 operation, 0.75 kg
+
+### TK-UHD multi-viewer with KVM
+4x HDMI in, 1x HDMI out, output up to 3840x2160@60Hz, quad view, left right split, top bottom split and full screen modes, 3.5 mm audio out, audio follows the mouse in split mode, seamless switching, front buttons, IR and keyboard hotkeys, no operating system, 24/7 operation, dimensions 435 x 45 x 240 mm, 3.1 kg
+
+## Category: Media Player Box
+When to recommend: digital signage or advertising screens where the customer needs a small box to play 4K content in a loop without a PC.
+Series: WP-88, WP-99
+
+### WP-88 cloud media player
+Rockchip RK3288 quad core Cortex-A17 at 1.8GHz, GPU Mali-T764, Android 7.1.2, 4K and H.265 hardware decoding, HDMI 4K output, WiFi, 4G/5G, RJ45, USB, OTG, TF card, SIM slot, audio jack, IR remote, 24/7 unattended operation
+
+### WP-99 cloud media player
+Rockchip RK3399 hexa core (dual A72 plus quad A53) at 1.8GHz, GPU Mali-T864, Android 10 optional, 4K and H.265 hardware decoding, WiFi, 4G global, RJ45, RS232, USB, OTG, TF, SIM, IR, 24/7 unattended operation
+
+## Category: Matrix Switcher
+When to recommend: a meeting room, control room or broadcast room needs many sources switched to many screens, with seamless switching or 4K support.
+Series: MT (modular hybrid, up to 160x160), HMF-2K@120, HMF-4K@30, HM0402, HM0404, HM0808, HM1616, HMS series (4K@30 seamless), HM4x4S, HM8x8S (4K@60 seamless)
+
+### MT series modular hybrid matrix
+Pure FPGA, no operating system, modular hot-swap boards, up to 160x160 switching, 4 ports per board, supports CVBS, YPbPr, VGA, DVI, HDMI, 3G-SD-HD-SDI, HDCP switch and EDID learning, HDMI1.4a with 4K after board change, at least 20 scenes, front panel buttons, external control panel, IR, RS-232 and LAN control, panel lock, 24/7 full load operation, 3C and ISO9001 certified, operating temperature -15 to 60 C
+
+### HMF-2K@120 fixed HDMI matrix (4x4, 8x8, 16x16)
+All hardware, no CPU and no operating system, 6.5G chip, HDMI1.4a up to 1080P@120Hz and 3D, HDCP decryption, timing recovery, CEC, EDID adaptive, input equalisation and output pre-emphasis, HDMI cable up to 25 m, power failure memory, aviation plug power input, buttons, IR and RS232 control
+
+### HMF-4K@30 fixed HDMI matrix (4x4, 8x8, 16x16)
+HDMI1.4a up to 4K@30Hz, 4 / 8 / 16 HDMI inputs and outputs, 1x RS-232 in and 1x RS-232 out, EDID management, HDCP parsing, colour space RGB444, YUV444, YUV422, ESD air 8KV and contact 4KV, buttons, IR, RS232 and PC software, DC12V, operating temperature 0 to 40 C
+
+### HM0402 4K@60 4x2 HDMI matrix
+HDMI2.0, HDCP2.2/1.4, 18Gbps, 4 in 2 out, 4K to 1080P downscaling, Dolby Vision, HDR10 plus, HLG, ARC audio return, de-embedded optical and analog L/R audio out, EDID management, front buttons, IR, RS-232 and LAN with built-in WEB GUI, RS232 baud rate 4800 to 115200, ESD air plus minus 8kV and contact plus minus 4kV
+
+### HM0404 4K@60 4x4 HDMI matrix
+HDMI2.0, HDCP2.2/1.4, 18Gbps, 4 HDMI in and 4 HDMI out, independent 4K to 1080P scaling per output, de-embedded L/R and coaxial audio, ARC to coaxial, WEB control, buttons, IR, RS232 and TCP/IP, pure hardware without OS, boot under 8 seconds, 24/7 operation, operating temperature -15 to 60 C
+
+### HM0808 4K@60 8x8 HDMI matrix
+HDMI2.0b, HDCP2.2/1.4, 18Gbps, up to 4K@60Hz YUV4:4:4, Dolby Vision, HDR10 plus, HLG, 8 outputs with independent 4K to 1080P scaling, L/R analog and coaxial de-embedded audio per output, ARC to coaxial, OLED front panel, buttons, IR, RS-232, LAN and WEB GUI, 1U rack, DC12V 2.5A, max 10W and standby 1.56W
+
+### HM1616 4K@60 16x16 HDMI matrix
+HDMI2.0b, HDCP2.2/1.x, 18Gbps, 4K@60Hz YUV4:4:4, HDR and Dolby Vision, independent 4K to 1080P scaling per output, coaxial de-embedded audio on 16 outputs, ARC to coaxial, OLED display, buttons, IR, RS232, LAN and WEB, 1U rack, DC24V 3.75A, 2.8 kg
+
+### HMS series 4K@30 seamless matrix (HMS4x4, HMS8x8, HMS16x16)
+HDMI1.4 up to 4K@30Hz, seamless fast switching, 7 built-in EDID plus custom EDID, 9 default output resolution combinations, power failure memory, HDMI hot plug, low standby power, bidirectional RS232, panel buttons, optional network port, 1U rack, 15 m copper or 50 m optical HDMI 1080P, DC12V 2A, operating temperature -10 to 50 C
+
+### HM4x4S 4K@60 seamless matrix
+HDMI2.0, HDCP2.2/1.4, 18Gbps, 4K@60Hz 4:4:4, 4 in 4 out, 4K to 1080P scaling per output, L/R and coaxial de-embedded audio with ARC, WEB GUI, buttons, IR, RS232 and TCP/IP
+
+### HM8x8S 4K@60 seamless matrix
+HDMI2.0b, HDCP2.2/1.4, 18Gbps, 4K@60Hz YUV4:4:4, Dolby Vision, HDR10 plus, HLG, 8 in 8 out with independent 4K to 1080P scaling per output, L/R and coaxial de-embedded audio with ARC, OLED display, buttons, IR, RS232, LAN and WEB GUI, 1U rack, DC12V 5A
+
+## Category: AV-over-IP NPL KVM Codec
+When to recommend: the customer needs ultra low latency KVM over IP, 4K@30 or 4K@60 with LED direct drive, and millisecond switching between operator seats.
+Series: NPL series
+
+### NPL series distributed KVM codec
+- Built in KVM, millisecond ultra low latency, 1Gbps network transmission
+- 4K@30 or 4K@60 input and output, LED direct drive, H.265 compression
+- Supports RTSP, ONVIF, UDP and RTP, EDID management, bidirectional IR pass through, OSD characters
+- RS232 / IR / IO expansion, portrait mode, edge compensation, signal cropping
+- RJ45 gigabit with PoE, DC12V 2A, USB2.0 keyboard and mouse
+- Operating temperature 0 to 50 C, humidity 10 to 90 percent, 1.2 kg
+
+## Category: GS Gigabit AV Switch
+When to recommend: every NPK or NPL distributed system needs a matching gigabit switch with IGMP snooping and multicast support.
+Series: GS-24P-E, GS-24P, GS-48P
+
+### GS series gigabit AV switch
+- Use: companion switch for the NPK distributed system
+- Switching capacity at least 336Gbps, forwarding rate at least 189Mpps
+- Console debug port, at least 48 copper ports, at least 6 SFP plus optical ports
+- IGMP snooping, static multicast, fast leave, IGMP querier
+- Port data isolation, Console, Telnet and SSH2.0 management
+- Models: GS-24P-E, GS-24P, GS-48P
+- AC100-240V, 370W, humidity 10 to 90 percent non condensing
